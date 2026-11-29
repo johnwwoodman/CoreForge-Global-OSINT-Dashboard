@@ -1,7 +1,16 @@
 {
-  "updated": "2026-11-28",
+  "updated": "2026-11-29",
   "description": "Changes in collected candidate data; not independently confirmed political transitions.",
   "changes": [
+    {
+      "code": "RS",
+      "country": "Serbia",
+      "field": "headOfState",
+      "previous": "Ana Brnabić",
+      "current": "Aleksandar Čupić",
+      "detected": "2026-11-29",
+      "verification": "Unverified source-data change"
+    },
     {
       "code": "BD",
       "country": "Bangladesh",
