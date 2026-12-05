@@ -1,10 +1,86 @@
 {
-  "updated": "2026-12-05T11:54:36.916259Z",
+  "updated": "2026-12-05T20:27:34.408750Z",
   "records": [
     {
-      "title": "Five killed and foreign hostages seized in militant attack on Pakistan mine",
+      "title": "Greece tax site temporarily taken offline over cyber-attack",
       "source": "BBC World",
-      "description": "Australians and South Africans are reportedly among the hostages at the Reko Diq mining project in Balochistan.",
+      "description": "Greek authorities are investigating the extent and the origins of the hack, which targeted government systems.",
+      "category": "Cyber",
+      "region": "all",
+      "regions": [],
+      "kind": "news",
+      "url": "https://www.bbc.co.uk/news/articles/c615ex72kw9ko?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-05T20:16:36Z"
+    },
+    {
+      "title": "US military executes Fort Hood attacker by firing squad",
+      "source": "BBC World",
+      "description": "The execution, the first carried out by the US military since 1961, had been the subject of a years-long legal battle.",
+      "category": "Defence",
+      "region": "all",
+      "regions": [],
+      "kind": "news",
+      "url": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-05T20:08:19Z"
+    },
+    {
+      "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+      "source": "BBC World",
+      "description": "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\".",
+      "category": "Geopolitics",
+      "region": "all",
+      "regions": [],
+      "kind": "news",
+      "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-05T19:04:15Z"
+    },
+    {
+      "title": "Indigenous treaty could add $2.3bn to the Victorian economy if it’s not scrapped, report says",
+      "source": "The Guardian World",
+      "description": "Analysis finds agreement would benefit state by reducing incarceration rates, improving health and growing jobs for Aboriginal people Get our breaking news email , free app or daily news podcast Victoria’s treaty with its First Nations people would deliver more than double its operating costs in economic returns over the next decade, an analysis has shown, challenging the new Coalition government’s push to scrap the landmark agreement . The report, conducted by economics and policy advisory firm",
+      "category": "Economics",
+      "region": "all",
+      "regions": [],
+      "kind": "news",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/06/victorias-first-nations-treaty-would-add-more-than-2bn-to-economy-over-10-years-report-says-ntwnfb",
+      "published": "2026-12-05T19:00:35Z"
+    },
+    {
+      "title": "Bob’s insurance costs have risen by 533% since 2010. He’s not the only Australian worried about their premiums",
+      "source": "The Guardian World",
+      "description": "Guardian readers say basic insurance is becoming completely unaffordable as the industry points to major payouts made in the face of extreme weather and the climate crisis Get our breaking news email , free app or daily news podcast When Bob Russell did the maths earlier this month, he found the figure in front of him hard to believe. The cost of insuring his Brisbane home and contents had increased by 533% since 2010. Despite switching insurers four times in search of a better deal, the 76-year",
+      "category": "Geopolitics",
+      "region": "Asia-Pacific",
+      "regions": [
+        "Asia-Pacific"
+      ],
+      "kind": "news",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/06/australia-home-insurance-premiums-rising-extreme-weather-climate-inflation",
+      "published": "2026-12-05T19:00:33Z"
+    },
+    {
+      "title": "Hezbollah says it is launching political movement to defend its existence",
+      "source": "BBC World",
+      "description": "It comes after days of protests by Hezbollah supporters, marking a significant escalation of political tensions in Lebanon.",
+      "category": "Geopolitics",
+      "region": "Middle East",
+      "regions": [
+        "Middle East"
+      ],
+      "kind": "news",
+      "url": "https://www.bbc.co.uk/news/articles/cklyezl0e366o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-05T18:55:01Z",
+      "lat": 33.85,
+      "lon": 35.86,
+      "place": "Lebanon",
+      "location_precision": "country-centroid",
+      "location_method": "description-lead-keyword",
+      "location_verified": false
+    },
+    {
+      "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
+      "source": "BBC World",
+      "description": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan.",
       "category": "Geopolitics",
       "region": "Middle East",
       "regions": [
@@ -12,7 +88,7 @@
       ],
       "kind": "news",
       "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-05T11:46:11Z",
+      "published": "2026-12-05T18:08:07Z",
       "lat": 30.38,
       "lon": 69.35,
       "place": "Pakistan",
@@ -21,9 +97,42 @@
       "location_verified": false
     },
     {
+      "title": "Fears of rural revolt as farmers paid to protect nature in England could see funding cut",
+      "source": "The Guardian Environment",
+      "description": "Exclusive: Under proposed changes to SFI initiative, only farmers with ‘ambitious, joined-up plans’ would get payments Payments to farmers in England for restoring nature could be cut under plans to clamp down on pollution and destruction of habitat using regulation, the Guardian has learned. Sources within the Department for Environment, Food & Rural Affairs (Defra) and Natural England said the Treasury had asked for a demonstration of value for money of the sustainable farming incentive (SFI) ",
+      "category": "Disasters",
+      "region": "all",
+      "regions": [],
+      "kind": "news",
+      "url": "https://www.theguardian.com/environment/2026/dec/05/farmers-england-nature-environment-conservation-funding",
+      "published": "2026-12-05T17:00:31Z"
+    },
+    {
+      "title": "Trump renames California forest after film star John Wayne",
+      "source": "BBC World",
+      "description": "Trump's renaming of the San Bernardino National Forest comes after the actor's name was stripped from a nearby airport.",
+      "category": "Geopolitics",
+      "region": "all",
+      "regions": [],
+      "kind": "news",
+      "url": "https://www.bbc.co.uk/news/articles/c67423j09vwzo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-05T16:59:38Z"
+    },
+    {
+      "title": "Girl, 11, dies after incident on small boat trying to cross Channel",
+      "source": "The Guardian World",
+      "description": "Police investigation has begun, officials say, into death of child who was Turkish national A girl has died after an incident on a small boat crossing the Channel. Kent police confirmed on Saturday the child was 11 years old and a Turkish national. Continue reading...",
+      "category": "Geopolitics",
+      "region": "all",
+      "regions": [],
+      "kind": "news",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/04/girl-dies-small-boat-channel",
+      "published": "2026-12-05T16:49:57Z"
+    },
+    {
       "title": "Iran may reopen strait of Hormuz if US accepts its nuclear rights, says UN secretary general",
       "source": "The Guardian World",
-      "description": "António Guterres points to Tehran’s status under NPT treaty as he calls for his successor to defend UN charter The Iran-US conflict can be settled if Iran reopens the strait of Hormuz in return for the US accepting that Iran can enrich uranium domestically, António Guterres, the outgoing UN secretary general said in Doha. It is rare for international diplomats to assert that Iran, as a signatory to the nuclear non-proliferation treaty (NPT), retains a right to enrich uranium, so long as the uran",
+      "description": "António Guterres points to Tehran’s status under NPT treaty as he calls for his successor to defend UN charter The Iran-US conflict can be settled if Iran reopens the strait of Hormuz in return for the US accepting that Iran can enrich uranium domestically, António Guterres, the outgoing UN secretary general has said. It is rare for international diplomats to assert that Iran, as a signatory to the nuclear non-proliferation treaty (NPT), retains a right to enrich uranium, as long as it is not en",
       "category": "Geopolitics",
       "region": "Middle East",
       "regions": [
@@ -31,7 +140,7 @@
       ],
       "kind": "news",
       "url": "https://www.theguardian.com/world/2026/dec/05/iran-reopen-strait-of-hormuz-us-accepts-nuclear-rights-says-un-secretary-general",
-      "published": "2026-12-05T11:39:34Z",
+      "published": "2026-12-05T16:23:16Z",
       "lat": 32.43,
       "lon": 53.69,
       "place": "Iran",
@@ -40,17 +149,88 @@
       "location_verified": false
     },
     {
-      "title": "MI6 chief warns of ‘catastrophic risks’ of AI and Russian use of cognitive warfare",
+      "title": "Russian drones target people gathering round Christmas tree in Zaporizhzhia",
       "source": "The Guardian World",
-      "description": "Blaise Metreweli says use of AI in warfare is bringing frontline of war ‘closer to home’ The head of Britain’s MI6 intelligence agency has warned of the “potentially catastrophic risks” of AI, including greater Russian use of cognitive warfare. Blaise Metreweli said war was “spreading into new dimensions”, including “into space and below ground”. She added: “The frontline has edged ever closer to home, with drones, sabotage, assassination plots, cyber and cognitive warfare designed to divide us ",
+      "description": "‘Vile, brutal and completely cynical’ attack injures five, including two children, as they pose for photo Russian drones have targeted people taking photographs of the Christmas tree in the Ukrainian city of Zaporizhzhia’s main square, injuring five including two young children. Video footage of the attack showed a group posing for pictures with Ukrainian flags in front of the 20-metre tall tree as the drone struck and then exploded, in the latest Russian strike on a civilian target. Continue re",
+      "category": "Defence",
+      "region": "Europe",
+      "regions": [
+        "Europe"
+      ],
+      "kind": "news",
+      "url": "https://www.theguardian.com/world/2026/dec/05/russian-drones-target-people-gathering-round-christmas-tree-in-zaporizhzhia",
+      "published": "2026-12-05T15:56:01Z"
+    },
+    {
+      "title": "Cuba condemns plane dropping leaflets over 'violation' of its airspace",
+      "source": "BBC World",
+      "description": "President Miguel Diaz Canel said the incident in Cuba's capital Havana was \"a clear counterrevolutionary provocation\".",
+      "category": "Geopolitics",
+      "region": "Americas",
+      "regions": [
+        "Americas"
+      ],
+      "kind": "news",
+      "url": "https://www.bbc.co.uk/news/articles/cm894q94xy08o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-05T15:55:50Z"
+    },
+    {
+      "title": "Fort Hood attacker's execution set to go ahead after Supreme Court refused to grant delay",
+      "source": "BBC Americas",
+      "description": "Nidal Hasan, who killed 13 unarmed soldiers at a Texas base in 2009, is scheduled to face a firing squad on Saturday.",
+      "category": "Geopolitics",
+      "region": "Americas",
+      "regions": [
+        "Americas"
+      ],
+      "kind": "news",
+      "url": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-05T15:11:37Z"
+    },
+    {
+      "title": "Germany returns ‘lost’ stone age artefacts stolen from Greece by Nazi official",
+      "source": "The Guardian World",
+      "description": "More than 8,000 objects, thought to be missing for decades, were excavated from cave near Thebes during occupation The German state of Saxony-Anhalt has returned more than 8,000 stone age artefacts excavated by a Nazi archaeologist from a cave in Greece near Thebes in 1941, Greek authorities have said. For decades the artefacts, which consist of 8,086 stone and three bone objects, 29 pottery shards and 677 bone fragments, were thought to be lost. Continue reading...",
       "category": "Geopolitics",
       "region": "Europe",
       "regions": [
         "Europe"
       ],
       "kind": "news",
+      "url": "https://www.theguardian.com/science/2026/dec/05/germany-returns-lost-prehistoric-artefacts-to-greece",
+      "published": "2026-12-05T14:07:48Z",
+      "lat": 51.17,
+      "lon": 10.45,
+      "place": "Germany",
+      "location_precision": "country-centroid",
+      "location_method": "headline-keyword",
+      "location_verified": false
+    },
+    {
+      "title": "MI6 chief warns of ‘catastrophic risks’ of AI and Russian use of cognitive warfare",
+      "source": "The Guardian World",
+      "description": "Blaise Metreweli says use of artificial intelligence is bringing frontline ‘ever closer to home’ and calls for humans to retain agency Why has MI6 chief issued warnings about Russian AI cyber-attacks? The head of Britain’s foreign intelligence agency has warned of the “potentially catastrophic risks” of AI, including greater Russian use of cognitive warfare. Blaise Metreweli said war was “spreading into new dimensions”, including “into space and below ground”. She added: “The frontline has edged",
+      "category": "Cyber",
+      "region": "Europe",
+      "regions": [
+        "Europe"
+      ],
+      "kind": "news",
       "url": "https://www.theguardian.com/technology/2026/dec/05/ai-warfare-mi6-chief-blaise-metreweli-warning",
-      "published": "2026-12-05T11:28:06Z"
+      "published": "2026-12-05T13:49:14Z"
+    },
+    {
+      "title": "How a ‘completely fake’ phone call is linked to MI6 chief’s warning about Russian cyber-attacks",
+      "source": "The Guardian Europe",
+      "description": "AI is being used to drive mistrust and escalate conflict between UK, France and Russia amid war in Ukraine, says Blaise Metreweli MI6 chief warns of ‘catastrophic risks’ of AI and Russian use of cognitive warfare The head of Britain’s overseas intelligence service has warned of AI being used to “accelerate conflict” and “drive mistrust”, while laying blame on Russia for its “fake story” portraying France and the UK as hostile powers in a dubious transcript of a phone call . Speaking in Doha on S",
+      "category": "Cyber",
+      "region": "Europe",
+      "regions": [
+        "Europe"
+      ],
+      "kind": "news",
+      "url": "https://www.theguardian.com/technology/2026/dec/05/why-mi6-chief-issued-warnings-russian-ai-cyber-attacks",
+      "published": "2026-12-05T13:31:47Z"
     },
     {
       "title": "Twenty-six killed in China after truck catches fire in expressway tunnel",
@@ -63,7 +243,7 @@
       ],
       "kind": "news",
       "url": "https://www.theguardian.com/world/2026/dec/05/twenty-six-killed-in-china-after-truck-catches-fire-in-expressway-tunnel",
-      "published": "2026-12-05T11:24:02Z",
+      "published": "2026-12-05T13:01:34Z",
       "lat": 35.86,
       "lon": 104.2,
       "place": "China",
@@ -72,15 +252,34 @@
       "location_verified": false
     },
     {
-      "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
-      "source": "BBC World",
-      "description": "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\".",
-      "category": "Geopolitics",
+      "title": "Fears grow that seized Russian tanker could spill oil on Jurassic Coast",
+      "source": "The Guardian Environment",
+      "description": "Exclusive: Dorset council tells ministers Unesco heritage site at risk amid storms and threat of retaliatory strike A fully laden Russia-linked oil tanker seized by Royal Marines is a threat to the stretch of British coast where it has been anchored for the last six months, ministers have been told. Nick Ireland, the leader of Dorset council, said he was concerned that a retaliatory attempt by Moscow to scuttle the ship or a battering from winter storms could cause an oil spill off the Jurassic ",
+      "category": "Disasters",
+      "region": "Europe",
+      "regions": [
+        "Europe"
+      ],
+      "kind": "news",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/05/seized-russia-tanker-oil-spill-threat-uk-coast-dorset",
+      "published": "2026-12-05T12:52:49Z",
+      "lat": 61.52,
+      "lon": 105.32,
+      "place": "Russia",
+      "location_precision": "country-centroid",
+      "location_method": "description-lead-keyword",
+      "location_verified": false
+    },
+    {
+      "title": "Community cafe tackles food poverty and isolation",
+      "source": "BBC Business",
+      "description": "New community kitchen will help those struggling with the cost of living and loneliness.",
+      "category": "Economics",
       "region": "all",
       "regions": [],
       "kind": "news",
-      "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-05T11:20:56Z"
+      "url": "https://www.bbc.co.uk/news/articles/c9ly4dnlyd5mo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-05T12:20:06Z"
     },
     {
       "title": "China’s electric vehicle price war is coming to Britain, Geely boss says",
@@ -103,29 +302,10 @@
       "location_verified": false
     },
     {
-      "title": "Fears grow that seized Russian tanker could spill oil on Jurassic Coast",
-      "source": "The Guardian Environment",
-      "description": "Exclusive: Dorset council tells ministers Unesco heritage site at risk amid storms and threat of retaliatory strike A fully laden Russia-linked oil tanker seized by Royal Marines is a threat to the stretch of British coast where it has been anchored for the last six months, ministers have been told. Nick Ireland, the leader of Dorset council, said he was concerned that a retaliatory attempt by Moscow to scuttle the ship or a battering from winter storms could cause an oil spill off the Jurassic ",
-      "category": "Disasters",
-      "region": "Europe",
-      "regions": [
-        "Europe"
-      ],
-      "kind": "news",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/05/seized-russia-tanker-oil-spill-threat-uk-coast-dorset",
-      "published": "2026-12-05T11:00:24Z",
-      "lat": 61.52,
-      "lon": 105.32,
-      "place": "Russia",
-      "location_precision": "country-centroid",
-      "location_method": "description-lead-keyword",
-      "location_verified": false
-    },
-    {
       "title": "Keep AI under human control or risk extinction, Anthropic investor warns",
-      "source": "BBC World",
+      "source": "BBC Technology",
       "description": "Billionaire Jaan Tallinn tells the BBC if governments do not act on Artifical Intelligence he expects \"human extinction in the next few years\".",
-      "category": "Geopolitics",
+      "category": "Cyber",
       "region": "all",
       "regions": [],
       "kind": "news",
@@ -331,7 +511,7 @@
     },
     {
       "title": "Rivalries, rifts and an electoral rout: the chaotic demise of Podemos",
-      "source": "The Guardian World",
+      "source": "The Guardian Europe",
       "description": "Pablo Iglesias and his anti-austerity party upended Spain’s bipartisan political system. Then everything fell apart In January 2020, a ponytailed, leftwing former university lecturer with a nice line in rallying cries – “you don’t take heaven by consensus, you take it by force” – cemented his party’s extraordinary rise from protest camps to parliament by becoming one of Spain’s deputy prime ministers. Over the course of six short years, Pablo Iglesias and his anti-austerity Podemos party had suc",
       "category": "Geopolitics",
       "region": "Europe",
@@ -416,11 +596,13 @@
     },
     {
       "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
-      "source": "BBC World",
+      "source": "BBC Americas",
       "description": "The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected.",
       "category": "Defence",
-      "region": "all",
-      "regions": [],
+      "region": "Americas",
+      "regions": [
+        "Americas"
+      ],
       "kind": "news",
       "url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-05T02:34:15Z"
@@ -438,7 +620,7 @@
     },
     {
       "title": "The biggest revelations of Jensen Huang's week in Washington",
-      "source": "BBC World",
+      "source": "BBC Americas",
       "description": "The Nvidia boss was questioned for many hours by lawmakers in public and private hearings.",
       "category": "Geopolitics",
       "region": "Americas",
@@ -454,17 +636,6 @@
       "location_precision": "city-reference",
       "location_method": "headline-keyword",
       "location_verified": false
-    },
-    {
-      "title": "US Supreme Court will not stop Fort Hood attacker's execution",
-      "source": "BBC World",
-      "description": "Nidal Hasan, who killed 13 unarmed soldiers at a Texas base in 2009, is scheduled to face a firing squad on Saturday. He has filled last-minute bid to halt the execution.",
-      "category": "Geopolitics",
-      "region": "all",
-      "regions": [],
-      "kind": "news",
-      "url": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-05T02:00:24Z"
     },
     {
       "title": "'It's unfair': South Africans voted for change and some are not happy the ANC is back",
@@ -490,11 +661,13 @@
     },
     {
       "title": "Second US judge blocks Trump's plan to build giant arch",
-      "source": "BBC World",
+      "source": "BBC Americas",
       "description": "The judge's order places a temporary ban on construction, adding to another ban already in place from a separate judge.",
       "category": "Geopolitics",
-      "region": "all",
-      "regions": [],
+      "region": "Americas",
+      "regions": [
+        "Americas"
+      ],
       "kind": "news",
       "url": "https://www.bbc.co.uk/news/articles/cwg7lymzrx1do?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-05T01:32:05Z"
@@ -540,11 +713,13 @@
     },
     {
       "title": "Trump posthumously pardons jazz legend Billie Holiday",
-      "source": "BBC World",
+      "source": "BBC Americas",
       "description": "Trump's pardon comes nearly 80 years after the jazz singer was convicted for possessing narcotics.",
       "category": "Geopolitics",
-      "region": "all",
-      "regions": [],
+      "region": "Americas",
+      "regions": [
+        "Americas"
+      ],
       "kind": "news",
       "url": "https://www.bbc.co.uk/news/articles/cje39g12rprwo?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-04T21:55:57Z"
@@ -561,19 +736,6 @@
       "kind": "news",
       "url": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-04T21:14:42Z"
-    },
-    {
-      "title": "Cuba condemns plane dropping leaflets for 'violation' of its airspace",
-      "source": "BBC World",
-      "description": "President Miguel Diaz Canel said the incident in Cuba's capital Havana was \"a clear counterrevolutionary provocation\".",
-      "category": "Geopolitics",
-      "region": "Americas",
-      "regions": [
-        "Americas"
-      ],
-      "kind": "news",
-      "url": "https://www.bbc.co.uk/news/articles/cm894q94xy08o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-04T20:54:46Z"
     },
     {
       "title": "Chancellor confirms £1.2bn miners' pension cash move",
@@ -620,17 +782,6 @@
       "published": "2026-12-04T19:29:18Z"
     },
     {
-      "title": "‘Bursting with pride’: Dublin buzzes for Jonathan Anderson’s Dior show",
-      "source": "The Guardian World",
-      "description": "Creative director uses distinctly Irish beetled linen and Donegal tweed at brand’s first ever show in Ireland On Duke Street in the heart of Dublin, a Dior billboard announcing the brand’s first ever fashion show in Ireland has become the hottest selfie-spot in town. As Trinity College’s Old Library was being transformed into a catwalk venue with seating for 200, the Pygmalion bar and restaurant a few streets away was preparing to host a watch party for the show, while outside the Shelbourne hot",
-      "category": "Geopolitics",
-      "region": "all",
-      "regions": [],
-      "kind": "news",
-      "url": "https://www.theguardian.com/fashion/2026/dec/04/dublin-buzzes-for-jonathan-anderson-dior-showcase",
-      "published": "2026-12-04T19:14:04Z"
-    },
-    {
       "title": "She spent millions on her ex-husband and his family - then they brutally killed her",
       "source": "BBC World",
       "description": "The murder of Abby Choi is one of the most notorious murder cases to ever shake Hong Kong.",
@@ -640,25 +791,6 @@
       "kind": "news",
       "url": "https://www.bbc.co.uk/news/articles/cw987pe0mj3go?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-04T19:02:19Z"
-    },
-    {
-      "title": "Burnham and Macron rebuke Russia’s ‘crude disinformation’ over supposed Kaliningrad plot",
-      "source": "The Guardian World",
-      "description": "British and French leaders vehemently deny the existence of purported leaked phone call seized upon by the Kremlin Andy Burnham and Emmanuel Macron have issued a joint rebuke to Russia over its “crude attempt at disinformation” after the Kremlin threatened retaliation over a supposed leaked phone call it claimed showed them plotting to seize Kaliningrad. Downing Street and the Élysée Palace published a joint statement saying they vehemently deny the existence of any such call. They described it ",
-      "category": "Geopolitics",
-      "region": "Europe",
-      "regions": [
-        "Europe"
-      ],
-      "kind": "news",
-      "url": "https://www.theguardian.com/world/2026/dec/04/burnham-and-macron-rebuke-russia-for-crude-disinformation-over-supposed-kaliningrad-plot",
-      "published": "2026-12-04T18:49:14Z",
-      "lat": 61.52,
-      "lon": 105.32,
-      "place": "Russia",
-      "location_precision": "country-centroid",
-      "location_method": "headline-keyword",
-      "location_verified": false
     },
     {
       "title": "Thousands flock to Cuban beach in search of shipwreck’s washed-up goods",
@@ -673,7 +805,7 @@
     },
     {
       "title": "Russia's claims of Burnham-Macron call 'a new low', say UK and France",
-      "source": "BBC World",
+      "source": "BBC Europe",
       "description": "The two governments condemn Moscow's claims of a leaked call between their leaders and the summoning of their ambassadors.",
       "category": "Geopolitics",
       "region": "Europe",
@@ -703,7 +835,7 @@
     },
     {
       "title": "Five killed in explosion at Russian nuclear centre, officials say",
-      "source": "BBC World",
+      "source": "BBC Europe",
       "description": "Emergency officials say there is \"no threat\" after the incident at the nuclear weapons development and research facility.",
       "category": "Defence",
       "region": "Europe",
@@ -713,51 +845,6 @@
       "kind": "news",
       "url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-04T18:19:52Z"
-    },
-    {
-      "title": "Girl dies after incident on small boat trying to cross Channel",
-      "source": "The Guardian Europe",
-      "description": "Police investigation has begun, officials say, into death of child who is believed to be of primary school age A girl has died after an incident on a small boat crossing the Channel. Kent police were notified at 9.15am on Friday that a child was receiving medical treatment on board the vessel. The girl, believed to be of primary school age, was airlifted to hospital shortly afterwards but was later pronounced dead. Continue reading...",
-      "category": "Geopolitics",
-      "region": "Europe",
-      "regions": [
-        "Europe"
-      ],
-      "kind": "news",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/04/girl-dies-small-boat-channel",
-      "published": "2026-12-04T18:08:58Z"
-    },
-    {
-      "title": "Swedish climate academic Andreas Malm expelled from France after arrest",
-      "source": "The Guardian Environment",
-      "description": "Pro-Palestine activist and award-winning author was recently barred from entering the UK Andreas Malm, the Swedish climate academic and pro-Palestine activist who was recently barred from entering the UK , has been expelled from France after being detained overnight by authorities in Paris. The French interior minister, Laurent Nuñez, said Malm, who was due to speak at an academic conference on Friday, had been banned from entering the country because he was “likely to pose a threat to public or",
-      "category": "Disasters",
-      "region": "Europe",
-      "regions": [
-        "Europe"
-      ],
-      "kind": "news",
-      "url": "https://www.theguardian.com/world/2026/dec/04/french-police-arrest-climate-academic-andreas-malm",
-      "published": "2026-12-04T17:33:32Z",
-      "lat": 46.6,
-      "lon": 2.21,
-      "place": "France",
-      "location_precision": "country-centroid",
-      "location_method": "headline-keyword",
-      "location_verified": false
-    },
-    {
-      "title": "Chris Hemsworth charged at by man at Avengers event",
-      "source": "BBC World",
-      "description": "Australian police have charged a 27-year-old with causing public nuisance.",
-      "category": "Geopolitics",
-      "region": "Asia-Pacific",
-      "regions": [
-        "Asia-Pacific"
-      ],
-      "kind": "news",
-      "url": "https://www.bbc.co.uk/news/articles/ck9q8prpge2xo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-04T17:17:58Z"
     },
     {
       "title": "British people are ‘ready to talk’ about closer EU ties, says Louise Haigh",
@@ -1266,28 +1353,6 @@
       "kind": "news",
       "url": "https://www.theguardian.com/environment/gallery/2026/dec/04/week-in-wildlife-a-waving-seal-nesting-owls-and-beautiful-sharks",
       "published": "2026-12-04T08:00:39Z"
-    },
-    {
-      "title": "Big Build royal commission: ex-Daniel Andrews staffer describes ‘sleazy’ lunch with CFMEU",
-      "source": "The Guardian World",
-      "description": "Matthew Toner attended events with union boss John Setka while a senior adviser in then Victorian premier’s office between August 2021 and March 2024 Get our breaking news email , free app or daily news podcast A former union adviser to ex-Victorian premier Daniel Andrews left a lunch with the CFMEU feeling he had been used to demonstrate the union’s reach within government, a royal commission has been told. Matthew Toner faced questioning by the royal commission into alleged corruption in Victo",
-      "category": "Geopolitics",
-      "region": "all",
-      "regions": [],
-      "kind": "news",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/04/big-build-cfmeu-dan-andrews-adviser-matthew-toner-sleazy-lunch-royal-commission-ntwnfb",
-      "published": "2026-12-04T07:59:53Z"
-    },
-    {
-      "title": "Police hunt for gunman after man shot dead at Sydney pub",
-      "source": "The Guardian World",
-      "description": "Shooting at Canley hotel in Sydney’s south-west appears to be ‘targeted attack’, police say Get our breaking news email , free app or daily news podcast A gunman remains at large after walking into a suburban Sydney pub and shooting a man as he sat down for lunch. Investigators suspect a black-clad man entered south-west Sydney’s Canley hotel about noon on Friday and shot the man in the bistro. Continue reading...",
-      "category": "Geopolitics",
-      "region": "all",
-      "regions": [],
-      "kind": "news",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/04/sydney-pub-shooting-canley-heights-man-shot-dead-ntwnfb",
-      "published": "2026-12-04T07:08:07Z"
     },
     {
       "title": "Arrest of wildlife reserve head sparks debate over conservation in Kenya",
@@ -6559,17 +6624,6 @@
       "location_verified": false
     },
     {
-      "title": "My hometown shows that high streets have to change or die",
-      "source": "BBC Business",
-      "description": "Aberdeen is launching an ambitious bid to revive its struggling centre. Could it offer lessons for other high streets?",
-      "category": "Economics",
-      "region": "all",
-      "regions": [],
-      "kind": "news",
-      "url": "https://www.bbc.co.uk/news/articles/crd689de186jo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-09-27T23:05:53Z"
-    },
-    {
       "title": "China rising, America in decline? The Trump-Xi summit",
       "source": "Chatham House podcasts",
       "description": "President Donald Trump welcomes Xi Jinping to Washington with the US-China dynamic in a moment of historic flux. China is rising economically and militarily, while the US is mired in the Iran war, alienating allies and pursuing Trump's unpredictable trade and tariff disputes. What do the two leaders want from this meeting, and will they get it? Can they reconcile their differing economic powers, the competition for critical minerals, and their radically contrasting visions for artificial intelli",
@@ -9133,7 +9187,7 @@
   "classification_method": "keyword-heuristic",
   "location_method": "headline-or-lead-reference",
   "content_counts": {
-    "news": 385,
+    "news": 389,
     "podcast": 194,
     "research": 17
   },
