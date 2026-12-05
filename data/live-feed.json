@@ -1,18 +1,116 @@
 {
-  "updated": "2026-12-04T20:48:13.022488Z",
+  "updated": "2026-12-05T02:53:51.098961Z",
   "records": [
     {
-      "title": "US Supreme Court will not stop Fort Hood attacker's execution",
+      "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
+      "source": "BBC World",
+      "description": "The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected.",
+      "category": "Defence",
+      "region": "all",
+      "regions": [],
+      "kind": "news",
+      "url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-05T02:34:15Z"
+    },
+    {
+      "title": "Children’s smartwatches with calorie counters spark eating disorder fears",
+      "source": "The Guardian World",
+      "description": "Health experts say children should never be tracking calories and smart devices can lead to obsessive behaviour Get our breaking news email , free app or daily news podcast Lauren’s six-year-old daughter had one gift at the top of her Christmas list this year: a smartwatch, ideally one emblazoned with her favourite toy: Barbie. So Lauren googled “Barbie smart watch for kids” and found an Amazon listing of a seemingly perfect gift, enshrouded in pink silicone and multicoloured stars. Continue rea",
+      "category": "Geopolitics",
+      "region": "all",
+      "regions": [],
+      "kind": "news",
+      "url": "https://www.theguardian.com/technology/2026/dec/02/barbie-smartwatch-eating-disorder-fears-calorie-counting-feature",
+      "published": "2026-12-05T02:32:25Z"
+    },
+    {
+      "title": "The biggest revelations of Jensen Huang's week in Washington",
+      "source": "BBC Business",
+      "description": "The Nvidia boss was questioned for many hours by lawmakers in public and private hearings.",
+      "category": "Economics",
+      "region": "Americas",
+      "regions": [
+        "Americas"
+      ],
+      "kind": "news",
+      "url": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-05T02:08:26Z",
+      "lat": 38.9,
+      "lon": -77.04,
+      "place": "Washington",
+      "location_precision": "city-reference",
+      "location_method": "headline-keyword",
+      "location_verified": false
+    },
+    {
+      "title": "Huang closed-door testimony included hundreds of 'I do not recall' and 'I don't know'",
       "source": "BBC Americas",
-      "description": "The execution of Nidal Hasan, who killed 13 unarmed soldiers at a Texas base in 2009, had been delayed a number of times.",
+      "description": "During nearly 12 hours of testimony, the Nvidia boss said \"I don't recall\" 138 times and \"I do not know\" 122 times, according to newly released transcripts.",
       "category": "Geopolitics",
       "region": "Americas",
       "regions": [
         "Americas"
       ],
       "kind": "news",
+      "url": "https://www.bbc.co.uk/news/articles/c3zxv7r15wpno?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-05T02:02:18Z"
+    },
+    {
+      "title": "US Supreme Court will not stop Fort Hood attacker's execution",
+      "source": "BBC World",
+      "description": "Nidal Hasan, who killed 13 unarmed soldiers at a Texas base in 2009, is scheduled to face a firing squad on Saturday. He has filled last-minute bid to halt the execution.",
+      "category": "Geopolitics",
+      "region": "all",
+      "regions": [],
+      "kind": "news",
       "url": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-04T20:23:59Z"
+      "published": "2026-12-05T02:00:24Z"
+    },
+    {
+      "title": "Warren Buffett made billions - here's what you can learn from his approach to money",
+      "source": "BBC Business",
+      "description": "Experts say there are things ordinary people can learn from Buffett's approach to money - even if you're not a professional investor.",
+      "category": "Economics",
+      "region": "all",
+      "regions": [],
+      "kind": "news",
+      "url": "https://www.bbc.co.uk/news/articles/ck879lwz3xl9o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-05T01:32:28Z"
+    },
+    {
+      "title": "Second US judge blocks Trump's plan to build giant arch",
+      "source": "BBC World",
+      "description": "The judge's order places a temporary ban on construction, adding to another ban already in place from a separate judge.",
+      "category": "Geopolitics",
+      "region": "all",
+      "regions": [],
+      "kind": "news",
+      "url": "https://www.bbc.co.uk/news/articles/cwg7lymzrx1do?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-05T01:32:05Z"
+    },
+    {
+      "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+      "source": "BBC Americas",
+      "description": "Trump said the pilot \"is in great shape\" but that \"nobody knows exactly what happened to the plane\".",
+      "category": "Geopolitics",
+      "region": "Americas",
+      "regions": [
+        "Americas"
+      ],
+      "kind": "news",
+      "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-05T01:10:02Z"
+    },
+    {
+      "title": "Tech Now",
+      "source": "BBC Technology",
+      "description": "The high-altitude balloons being deployed to power more accurate weather forecasts.",
+      "category": "Cyber",
+      "region": "all",
+      "regions": [],
+      "kind": "news",
+      "url": "https://www.bbc.co.uk/iplayer/episode/m0035ckw?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-05T01:00:00Z"
     },
     {
       "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
@@ -23,7 +121,64 @@
       "regions": [],
       "kind": "news",
       "url": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-04T20:13:49Z"
+      "published": "2026-12-04T22:26:29Z"
+    },
+    {
+      "title": "Trump posthumously pardons jazz legend Billie Holiday",
+      "source": "BBC World",
+      "description": "Trump's pardon comes nearly 80 years after the jazz singer was convicted for possessing narcotics.",
+      "category": "Geopolitics",
+      "region": "all",
+      "regions": [],
+      "kind": "news",
+      "url": "https://www.bbc.co.uk/news/articles/cje39g12rprwo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-04T21:55:57Z"
+    },
+    {
+      "title": "BBC boss warns of 'real jeopardy' for UK media as licence fee decision looms",
+      "source": "BBC World",
+      "description": "There has been a backlash against extending the TV licence to cover streaming services.",
+      "category": "Geopolitics",
+      "region": "all",
+      "regions": [],
+      "kind": "news",
+      "url": "https://www.bbc.co.uk/news/articles/cm5y1526nr29o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-04T21:32:30Z"
+    },
+    {
+      "title": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
+      "source": "BBC World",
+      "description": "Several key issues in the tech and AI were weighing on investors, driving down key AI shares and broader US markets.",
+      "category": "Economics",
+      "region": "all",
+      "regions": [],
+      "kind": "news",
+      "url": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-04T21:14:42Z"
+    },
+    {
+      "title": "Cuba condemns plane dropping leaflets for 'violation' of its airspace",
+      "source": "BBC World",
+      "description": "President Miguel Diaz Canel said the incident in Cuba's capital Havana was \"a clear counterrevolutionary provocation\".",
+      "category": "Geopolitics",
+      "region": "Americas",
+      "regions": [
+        "Americas"
+      ],
+      "kind": "news",
+      "url": "https://www.bbc.co.uk/news/articles/cm894q94xy08o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-04T20:54:46Z"
+    },
+    {
+      "title": "Chancellor confirms £1.2bn miners' pension cash move",
+      "source": "BBC Business",
+      "description": "Michelle Welsh, Sherwood Forest MP, describes it as \"the last hurdle we needed to overcome\".",
+      "category": "Economics",
+      "region": "all",
+      "regions": [],
+      "kind": "news",
+      "url": "https://www.bbc.co.uk/news/articles/cm4gnvnw4890o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-04T20:51:29Z"
     },
     {
       "title": "Analysis: Trump's total backing for Nvidia's boss comes with stark political risk",
@@ -130,17 +285,6 @@
       "location_verified": false
     },
     {
-      "title": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
-      "source": "BBC World",
-      "description": "Several key issues in the tech and AI were weighing on investors, driving down key AI shares and broader US markets.",
-      "category": "Economics",
-      "region": "all",
-      "regions": [],
-      "kind": "news",
-      "url": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-04T18:33:59Z"
-    },
-    {
       "title": "Tech giants agree to 10 rules for AI development after meeting with the King",
       "source": "BBC Technology",
       "description": "The Dumfries House Principles focus on responsibility and human-centred AI after meeting with tech leaders.",
@@ -150,17 +294,6 @@
       "kind": "news",
       "url": "https://www.bbc.co.uk/news/articles/cq4gnw481y3mo?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-04T18:26:00Z"
-    },
-    {
-      "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
-      "source": "BBC World",
-      "description": "The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected.",
-      "category": "Defence",
-      "region": "all",
-      "regions": [],
-      "kind": "news",
-      "url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-04T18:24:10Z"
     },
     {
       "title": "Five killed in explosion at Russian nuclear centre, officials say",
@@ -418,17 +551,6 @@
       "published": "2026-12-04T14:14:50Z"
     },
     {
-      "title": "Second US judge blocks Trump's plan to build giant arch",
-      "source": "BBC World",
-      "description": "The judge's order places a temporary ban on construction, adding to another ban already in place from a separate judge.",
-      "category": "Geopolitics",
-      "region": "all",
-      "regions": [],
-      "kind": "news",
-      "url": "https://www.bbc.co.uk/news/articles/cwg7lymzrx1do?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-04T14:05:34Z"
-    },
-    {
       "title": "‘We see you, we feel you’: Barbados honours enslaved men, women and children",
       "source": "The Guardian World",
       "description": "Rihanna and Ghana president at opening of ancestral memorial in Newton that PM hails part of country’s process of ‘self-repair’ Walking through the Newton memorial burial site in Barbados, the atmosphere was akin to that of a Caribbean funeral: lament for the dead, celebration of lives lived and a determination that those who had gone before should not be forgotten. But this was no ordinary funeral. Prime ministers from across the region, Ghana’s president, John Dramani Mahama, and the Barbados ",
@@ -599,17 +721,6 @@
       "kind": "news",
       "url": "https://www.theguardian.com/global-development/2026/dec/04/caribbean-trinidad-and-tobago-us-cuba-embargo",
       "published": "2026-12-04T12:00:53Z"
-    },
-    {
-      "title": "BBC boss warns of 'real jeopardy' for UK media as licence fee decision looms",
-      "source": "BBC World",
-      "description": "There has been a backlash against extending the TV licence to cover streaming services.",
-      "category": "Geopolitics",
-      "region": "all",
-      "regions": [],
-      "kind": "news",
-      "url": "https://www.bbc.co.uk/news/articles/cm5y1526nr29o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-04T12:00:42Z"
     },
     {
       "title": "Gaza: Suspected meningitis cases quadruple",
@@ -1043,17 +1154,6 @@
       "published": "2026-12-04T04:21:26Z"
     },
     {
-      "title": "Minns denies pledge to end logging a bid to head off Greens at election after Victorian success",
-      "source": "The Guardian World",
-      "description": "NSW government move welcomed as ‘momentous win for trees, koalas, and people’ despite accusations decision motivated by Greens threat Get our breaking news email , free app or daily news podcast Chris Minns has said his government’s commitment to end native forest logging by 2030 is a “pragmatic” decision amid spiralling subsidies, after accusations Labor is trying to salvage progressive votes following the Greens’ success at the Victorian election. The Minns government said on Friday that the l",
-      "category": "Geopolitics",
-      "region": "all",
-      "regions": [],
-      "kind": "news",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/04/native-forest-logging-to-cease-in-nsw-by-2030-protecting-15m-hectares-of-bushland-if-labor-wins-election",
-      "published": "2026-12-04T04:11:09Z"
-    },
-    {
       "title": "Number of billionaires hits record high, banking giant says",
       "source": "BBC World",
       "description": "The combined wealth of the world's billionaires now totals almost $20tn, according to Swiss bank UBS.",
@@ -1207,25 +1307,6 @@
       "location_verified": false
     },
     {
-      "title": "The biggest revelations of Jensen Huang's week in Washington",
-      "source": "BBC Business",
-      "description": "The Nvidia boss was questioned for many hours by lawmakers in public and private hearings.",
-      "category": "Economics",
-      "region": "Americas",
-      "regions": [
-        "Americas"
-      ],
-      "kind": "news",
-      "url": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-03T22:51:27Z",
-      "lat": 38.9,
-      "lon": -77.04,
-      "place": "Washington",
-      "location_precision": "city-reference",
-      "location_method": "headline-keyword",
-      "location_verified": false
-    },
-    {
       "title": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
       "source": "BBC World",
       "description": "The volume of drones and missiles has overwhelmed air defences and caused bloodshed in Kyiv.",
@@ -1336,17 +1417,6 @@
       "location_precision": "country-centroid",
       "location_method": "headline-keyword",
       "location_verified": false
-    },
-    {
-      "title": "Scottish Budget 2027-28: What could you be paying in tax?",
-      "source": "BBC Business",
-      "description": "A guide to how your tax bill will affected by the latest Scottish government budget.",
-      "category": "Economics",
-      "region": "all",
-      "regions": [],
-      "kind": "news",
-      "url": "https://www.bbc.co.uk/news/articles/cw9876neegg6o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-03T19:07:34Z"
     },
     {
       "title": "Unifying Libya or Carving It Up?",
@@ -1517,7 +1587,7 @@
     },
     {
       "title": "'Seven of my relatives secretly left on a boat from Senegal for Europe, they all died'",
-      "source": "BBC World",
+      "source": "BBC Africa",
       "description": "A record 15,754 migrants reached Spain's Canary Islands by boat from West Africa in November, according to Spain's interior ministry.",
       "category": "Geopolitics",
       "region": "Europe",
@@ -1531,11 +1601,13 @@
     },
     {
       "title": "What we know about the Senegal migrant boat tragedy",
-      "source": "BBC World",
+      "source": "BBC Europe",
       "description": "More than 100 people are feared to have died after an overcrowded boat carrying migrants from Senegal ran aground.",
       "category": "Geopolitics",
-      "region": "all",
-      "regions": [],
+      "region": "Europe",
+      "regions": [
+        "Europe"
+      ],
       "kind": "news",
       "url": "https://www.bbc.co.uk/news/videos/c8752xd211k3o?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-03T16:26:47Z"
@@ -1587,9 +1659,9 @@
     },
     {
       "title": "Tech companies issue urgent call for advanced security over AI threat",
-      "source": "BBC World",
+      "source": "BBC Business",
       "description": "Major tech firms are calling for encryption upgrades after a warning from US security agency the NSA.",
-      "category": "Geopolitics",
+      "category": "Economics",
       "region": "all",
       "regions": [],
       "kind": "news",
@@ -1820,19 +1892,6 @@
       "published": "2026-12-03T12:00:00Z"
     },
     {
-      "title": "US Supreme Court divided over bans on assault-style rifles used in many mass shootings",
-      "source": "BBC Americas",
-      "description": "The nine justices are hearing arguments about whether bans on rifles like the AR-15s, which have been used in recent mass shootings, are constitutional.",
-      "category": "Geopolitics",
-      "region": "Americas",
-      "regions": [
-        "Americas"
-      ],
-      "kind": "news",
-      "url": "https://www.bbc.co.uk/news/articles/c3174x15x75wo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-03T11:04:20Z"
-    },
-    {
       "title": "Gaza documentary NAZA to stream on the Guardian for free on 7 December",
       "source": "The Guardian World",
       "description": "Award-winning film about technological systems behind Israel’s killing of Palestinian civilians in Gaza to be released for free to all global audiences NAZA: how and where to watch the Guardian’s acclaimed Gaza documentary NAZA, Yuval Abraham and Rachel Szor’s award-winning documentary about the technological systems behind Israel’s mass killing of Palestinian civilians in Gaza, will be released for free to all global audiences via theguardian.com on Monday 7 December . The film, which features ",
@@ -1890,12 +1949,11 @@
     },
     {
       "title": "Suspected China spy Alice Huang asked Jensen Huang for Nvidia job, says lawmaker",
-      "source": "BBC Americas",
+      "source": "BBC Business",
       "description": "The revelation came from Democratic congressman Gregory Meeks ahead of more testimony on Thursday by Jensen Huang.",
-      "category": "Geopolitics",
-      "region": "Americas",
+      "category": "Economics",
+      "region": "Asia-Pacific",
       "regions": [
-        "Americas",
         "Asia-Pacific"
       ],
       "kind": "news",
@@ -1950,19 +2008,6 @@
       "location_precision": "city-reference",
       "location_method": "headline-keyword",
       "location_verified": false
-    },
-    {
-      "title": "Heavyweight great Louis given posthumous pardon by Trump",
-      "source": "BBC Americas",
-      "description": "President Donald Trump issues a \"full and complete\" posthumous pardon to American heavyweight legend Joe Louis for tax issues.",
-      "category": "Geopolitics",
-      "region": "Americas",
-      "regions": [
-        "Americas"
-      ],
-      "kind": "news",
-      "url": "https://www.bbc.co.uk/sport/boxing/articles/c90k6ejllyeko?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-03T07:57:17Z"
     },
     {
       "title": "'Bossy CEOs' and time travel: China cracks down on microdrama tropes as industry booms",
@@ -2049,32 +2094,6 @@
       "location_precision": "city-reference",
       "location_method": "headline-keyword",
       "location_verified": false
-    },
-    {
-      "title": "Fort Hood attacker set for execution on Saturday as Supreme Court asked to intervene",
-      "source": "BBC Americas",
-      "description": "It is unclear whether the Supreme Court will opt to weigh in on the execution.",
-      "category": "Geopolitics",
-      "region": "Americas",
-      "regions": [
-        "Americas"
-      ],
-      "kind": "news",
-      "url": "https://www.bbc.co.uk/news/articles/cm3rg7gpewl7o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-03T04:03:34Z"
-    },
-    {
-      "title": "Trump condemns decision to strip John Wayne's name from California airport",
-      "source": "BBC Americas",
-      "description": "The president has criticised officials in Orange County for \"unfairly\" voting to rename John Wayne Airport.",
-      "category": "Geopolitics",
-      "region": "Americas",
-      "regions": [
-        "Americas"
-      ],
-      "kind": "news",
-      "url": "https://www.bbc.co.uk/news/articles/cqj3k8gj8xlgo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-03T03:46:06Z"
     },
     {
       "title": "Afghans face deportation from US despite fears for their safety",
@@ -2330,19 +2349,6 @@
       "kind": "news",
       "url": "https://www.bbc.co.uk/news/articles/cq98x906k86go?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-02T21:35:09Z"
-    },
-    {
-      "title": "US Senate passes bill to compel release of more Epstein documents",
-      "source": "BBC Americas",
-      "description": "It comes after the House passed the legislation on Tuesday, but it still needs approval from President Donald Trump.",
-      "category": "Geopolitics",
-      "region": "Americas",
-      "regions": [
-        "Americas"
-      ],
-      "kind": "news",
-      "url": "https://www.bbc.co.uk/news/articles/cm0evdypv4yno?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-02T21:31:29Z"
     },
     {
       "title": "Hakimi and Temwa Chawinga named African players of the year",
@@ -2767,17 +2773,6 @@
       "location_precision": "city-reference",
       "location_method": "headline-keyword",
       "location_verified": false
-    },
-    {
-      "title": "Obama and Clinton lead tributes after billionaire investor Warren Buffett dies aged 96",
-      "source": "BBC Business",
-      "description": "Buffett was the world's seventh-richest man, according to Forbes – and was well known for promising to give most of it away.",
-      "category": "Economics",
-      "region": "all",
-      "regions": [],
-      "kind": "news",
-      "url": "https://www.bbc.co.uk/news/articles/cm1dvznyq7eko?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-02T09:37:40Z"
     },
     {
       "title": "Milan’s La Scala to drop blackface from Otello for first time in its history",
@@ -6258,17 +6253,6 @@
       "published": "2026-10-14T06:00:46Z"
     },
     {
-      "title": "Tech Now",
-      "source": "BBC Technology",
-      "description": "Shiona McCallum visits Cairngorms National Park to see tech monitor wildfire damage.",
-      "category": "Cyber",
-      "region": "all",
-      "regions": [],
-      "kind": "news",
-      "url": "https://www.bbc.co.uk/iplayer/episode/m0032yng?at_medium=RSS&at_campaign=rss",
-      "published": "2026-10-10T01:00:00Z"
-    },
-    {
       "title": "Watch: Who is Nobel Peace Prize winner Navi Pillay?",
       "source": "BBC Africa",
       "description": "BBC correspondent Joe Inwood explains how Pillay's childhood in South Africa led her to become a driving force in international law from Myanmar to Gaza.",
@@ -6495,19 +6479,6 @@
       "location_verified": false
     },
     {
-      "title": "Europe's car makers are in crisis. Will the threat of war rescue them?",
-      "source": "BBC Business",
-      "description": "Auto executives across Europe hope rearmament can help them flex their industrial muscles once more.",
-      "category": "Economics",
-      "region": "Europe",
-      "regions": [
-        "Europe"
-      ],
-      "kind": "news",
-      "url": "https://www.bbc.co.uk/news/articles/c6vgyq598k9po?at_medium=RSS&at_campaign=rss",
-      "published": "2026-09-25T08:31:56Z"
-    },
-    {
       "title": "Old Rivals, New Alignments in North Africa",
       "source": "MEI Middle East Focus",
       "description": "Algeria and Morocco have long been at odds, but recent diplomatic moves may signal a widening geopolitical split in North Africa. Hosts Alistair Taylor and Matthew Czekaj are joined by MEI Senior Fellow Intissar Fakir to unpack Algeria's decision to sever diplomatic ties with the United Arab Emirates and Morocco's warming relations with both the UAE and Israel. They also explore linkages between these diplomatic shifts and the Western Sahara conflict, Moroccan domestic concerns, particularly in ",
@@ -6718,17 +6689,6 @@
       "audio_url": "https://dts.podtrac.com/redirect.mp3/mcdn.podbean.com/mf/web/rtifsnbzktyw3dz6/260909_TPI-MEAD-MASTER.mp3",
       "url": "https://thepresidentsinbox.podbean.com/e/what-the-us-got-wrong-in-the-war-on-terror/",
       "published": "2026-09-10T00:32:42Z"
-    },
-    {
-      "title": "Aviation faces hotter, stormier skies – and passengers might have to accept more disruption",
-      "source": "BBC Business",
-      "description": "Are people going to have to increasingly accept more delays and diversions as the effects of climate change intensify?",
-      "category": "Economics",
-      "region": "all",
-      "regions": [],
-      "kind": "news",
-      "url": "https://www.bbc.co.uk/news/articles/cm274p8m88lo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-09-05T23:20:00Z"
     },
     {
       "title": "What is the United Nations for?",
@@ -9060,7 +9020,7 @@
   "classification_method": "keyword-heuristic",
   "location_method": "headline-or-lead-reference",
   "content_counts": {
-    "news": 380,
+    "news": 377,
     "podcast": 194,
     "research": 17
   },
@@ -9096,6 +9056,11 @@
       "episodes": 35
     }
   ],
-  "warnings": [],
+  "warnings": [
+    {
+      "source": "UN News Middle East",
+      "message": "Using alternate publisher-hosted RSS endpoint: https://news.un.org/feed/subscribe/en/news/region/middle-east/feed/rss.xml?output=rss"
+    }
+  ],
   "feed_health": "See errors for failed source names"
 }
