@@ -1,16 +1,118 @@
 {
-  "updated": "2026-12-05T20:27:34.408750Z",
+  "updated": "2026-12-06T02:19:22.241725Z",
   "records": [
     {
-      "title": "Greece tax site temporarily taken offline over cyber-attack",
-      "source": "BBC World",
-      "description": "Greek authorities are investigating the extent and the origins of the hack, which targeted government systems.",
+      "title": "Human remains found in search for missing surfer after suspected shark attack on NSW south coast",
+      "source": "The Guardian World",
+      "description": "Police say search called off after man in his 20s was reported to have been attacked by shark at Handkerchief beach, south of Narooma, on Sunday Police say they have found human remains and part of a surfboard belonging to a missing man who was reportedly attacked by a shark at a beach near Narooma on the New South Wales south coast Authorities have called off efforts to locate the surfer – aged in his 20s – after a wide-scale search and rescue operation involving a rescue helicopter, inflatable",
+      "category": "Geopolitics",
+      "region": "all",
+      "regions": [],
+      "kind": "news",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/06/search-underway-after-suspected-shark-attack-on-nsw-south-coast",
+      "published": "2026-12-06T02:05:51Z"
+    },
+    {
+      "title": "Albanese vows to contest 2028 federal election amid Labor disquiet over Victorian wipeout",
+      "source": "The Guardian World",
+      "description": "Prime minister says ‘best to ignore’ leadership commentary, while Jim Chalmers flags 100 ‘different savings’ in Friday’s mid-year economic update Get our daily political email , free app or daily news podcast Anthony Albanese says he will “definitely” contest the next federal election after murmurs of leadership speculation in the wake of Labor’s wipeout at the Victorian state election. As inflation surged to 4.9% in the year to October, and the Liberals achieved a thumping win to bring Labor’s ",
+      "category": "Economics",
+      "region": "all",
+      "regions": [],
+      "kind": "news",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/06/albanese-vows-to-contest-2028-federal-election-amid-labor-disquiet-over-victorian-wipeout",
+      "published": "2026-12-06T01:39:25Z"
+    },
+    {
+      "title": "Do you need a back-up bank account? Why millions of people already have one",
+      "source": "BBC Business",
+      "description": "From putting money aside to making budgeting easier, there are plenty of reasons why people have more than one account.",
+      "category": "Economics",
+      "region": "all",
+      "regions": [],
+      "kind": "news",
+      "url": "https://www.bbc.co.uk/news/articles/c6174zezjlvzo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-06T00:57:49Z"
+    },
+    {
+      "title": "Hits, misses and hidden gems - the games that made 2026",
+      "source": "BBC Technology",
+      "description": "These are the games that caught our attention, and what they told us about the wider video game industry.",
       "category": "Cyber",
       "region": "all",
       "regions": [],
       "kind": "news",
-      "url": "https://www.bbc.co.uk/news/articles/c615ex72kw9ko?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-05T20:16:36Z"
+      "url": "https://www.bbc.co.uk/news/articles/cwm25d75l8gro?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-06T00:37:46Z"
+    },
+    {
+      "title": "People going without heating due to 'diabolical' price of oil",
+      "source": "BBC Business",
+      "description": "The latest data from the consumer council suggests 500 litres of home heating oil this week costs £485.36.",
+      "category": "Economics",
+      "region": "all",
+      "regions": [],
+      "kind": "news",
+      "url": "https://www.bbc.co.uk/news/articles/c64gnre0rjrjo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-06T00:04:01Z"
+    },
+    {
+      "title": "British businessman released after 18 years’ imprisonment in Dubai",
+      "source": "The Guardian World",
+      "description": "Ryan Cornelius, 72, freed after pressure from UK government and UN group over his ‘arbitrary’ detention A British businessman has been released from “arbitrary” imprisonment in Dubai after 18 years. Ryan Cornelius, 72, was detained in the United Arab Emirates in 2008 on suspicion of fraud. He was convicted in 2011 along with three others, including his business partner Charles Ridley, of defrauding Dubai Islamic Bank (DIB). Continue reading...",
+      "category": "Geopolitics",
+      "region": "Middle East",
+      "regions": [
+        "Middle East",
+        "Europe"
+      ],
+      "kind": "news",
+      "url": "https://www.theguardian.com/world/2026/dec/05/british-businessman-released-18-years-imprisonment-dubai-ryan-cornelius-uae-dib",
+      "published": "2026-12-05T23:34:30Z",
+      "lat": 25.2,
+      "lon": 55.27,
+      "place": "Dubai",
+      "location_precision": "city-reference",
+      "location_method": "headline-keyword",
+      "location_verified": false
+    },
+    {
+      "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
+      "source": "BBC World",
+      "description": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan.",
+      "category": "Geopolitics",
+      "region": "Middle East",
+      "regions": [
+        "Middle East"
+      ],
+      "kind": "news",
+      "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-05T23:09:51Z",
+      "lat": 30.38,
+      "lon": 69.35,
+      "place": "Pakistan",
+      "location_precision": "country-centroid",
+      "location_method": "headline-keyword",
+      "location_verified": false
+    },
+    {
+      "title": "Watch: What we know about attack on Pakistan mine",
+      "source": "BBC World",
+      "description": "Three foreign nationals and five Pakistanis have been killed in a militant attack on a mining project in Balochistan region of Pakistan, authorities say.",
+      "category": "Geopolitics",
+      "region": "Middle East",
+      "regions": [
+        "Middle East"
+      ],
+      "kind": "news",
+      "url": "https://www.bbc.co.uk/news/videos/cqy7rjm7gz73o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-05T22:59:01Z",
+      "lat": 30.38,
+      "lon": 69.35,
+      "place": "Pakistan",
+      "location_precision": "country-centroid",
+      "location_method": "headline-keyword",
+      "location_verified": false
     },
     {
       "title": "US military executes Fort Hood attacker by firing squad",
@@ -21,7 +123,60 @@
       "regions": [],
       "kind": "news",
       "url": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-05T20:08:19Z"
+      "published": "2026-12-05T21:48:29Z"
+    },
+    {
+      "title": "Albanese condemns terrorist attack after Australian hostage killed by militants in Pakistan mine",
+      "source": "The Guardian World",
+      "description": "Pakistan foreign ministry confirms three foreign nationals among eight killed after militant group attacked Barrick Mining’s Reko Diq copper-gold project An Australian hostage is among eight people killed ‌after armed militants attacked Canadian miner Barrick’s Reko Diq copper-goldmine project in Pakistan, the country’s foreign ministry has confirmed. A second Australian hostage is believed to have survived, while two South Africans and five Pakistani nationals were also killed. The identity of ",
+      "category": "Geopolitics",
+      "region": "Middle East",
+      "regions": [
+        "Middle East",
+        "Asia-Pacific"
+      ],
+      "kind": "news",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/06/one-australian-hostage-killed-by-militants-in-pakistan-barrick-reko-diq-mine-attack",
+      "published": "2026-12-05T21:27:32Z",
+      "lat": 30.38,
+      "lon": 69.35,
+      "place": "Pakistan",
+      "location_precision": "country-centroid",
+      "location_method": "headline-keyword",
+      "location_verified": false
+    },
+    {
+      "title": "OpenAI and Anthropic say their discovery prompted US encryption warning",
+      "source": "BBC Technology",
+      "description": "The two firms say they identified weaknesses in security systems and disclosed this to the National Security Agency.",
+      "category": "Cyber",
+      "region": "all",
+      "regions": [],
+      "kind": "news",
+      "url": "https://www.bbc.co.uk/news/articles/ckreg03197ygo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-05T20:56:26Z"
+    },
+    {
+      "title": "Luigi Mangione's lawyers ask for 25-year maximum prison sentence",
+      "source": "BBC World",
+      "description": "Luigi Mangione, 28, pleaded guilty in August to federal charges for the 2024 murder of UnitedHealthcare CEO Brian Thompson.",
+      "category": "Geopolitics",
+      "region": "all",
+      "regions": [],
+      "kind": "news",
+      "url": "https://www.bbc.co.uk/news/articles/crgj3zn13qy1o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-05T20:46:13Z"
+    },
+    {
+      "title": "Greece tax site temporarily taken offline over cyber-attack",
+      "source": "BBC World",
+      "description": "Greek authorities are investigating the extent and the origins of the hack, which targeted government systems.",
+      "category": "Cyber",
+      "region": "all",
+      "regions": [],
+      "kind": "news",
+      "url": "https://www.bbc.co.uk/news/articles/c615ex72kw9ko?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-05T20:16:36Z"
     },
     {
       "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
@@ -37,7 +192,7 @@
     {
       "title": "Indigenous treaty could add $2.3bn to the Victorian economy if it’s not scrapped, report says",
       "source": "The Guardian World",
-      "description": "Analysis finds agreement would benefit state by reducing incarceration rates, improving health and growing jobs for Aboriginal people Get our breaking news email , free app or daily news podcast Victoria’s treaty with its First Nations people would deliver more than double its operating costs in economic returns over the next decade, an analysis has shown, challenging the new Coalition government’s push to scrap the landmark agreement . The report, conducted by economics and policy advisory firm",
+      "description": "Analysis finds agreement would benefit state by reducing incarceration rates, improving health and growing jobs for Aboriginal people Get our daily political email , free app or daily news podcast Victoria’s treaty with its First Nations people would deliver more than double its operating costs in economic returns over the next decade, an analysis has shown, challenging the new Coalition government’s push to scrap the landmark agreement . The report, conducted by economics and policy advisory fi",
       "category": "Economics",
       "region": "all",
       "regions": [],
@@ -75,25 +230,6 @@
       "place": "Lebanon",
       "location_precision": "country-centroid",
       "location_method": "description-lead-keyword",
-      "location_verified": false
-    },
-    {
-      "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
-      "source": "BBC World",
-      "description": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan.",
-      "category": "Geopolitics",
-      "region": "Middle East",
-      "regions": [
-        "Middle East"
-      ],
-      "kind": "news",
-      "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-05T18:08:07Z",
-      "lat": 30.38,
-      "lon": 69.35,
-      "place": "Pakistan",
-      "location_precision": "country-centroid",
-      "location_method": "headline-keyword",
       "location_verified": false
     },
     {
@@ -380,7 +516,7 @@
     {
       "title": "'There's no way to prepare': The Americans who have witnessed firing squad executions",
       "source": "BBC World",
-      "description": "The Fort Hood attacker's death by firing squad, scheduled for Saturday, will be the first military firing squad execution since 1945.",
+      "description": "The Fort Hood attacker's death by firing squad was the first military firing squad execution since 1945.",
       "category": "Defence",
       "region": "all",
       "regions": [],
@@ -524,7 +660,7 @@
     },
     {
       "title": "At least two Australians among miners taken hostage in Pakistan",
-      "source": "The Guardian World",
+      "source": "The Guardian Asia",
       "description": "Militants attack a camp at Barrick Mining’s Reko Diq copper-gold project and take a group of people hostage, including foreign nationals Get our breaking news email , free app or daily news podcast At least two Australians are among up to 30 hostages reportedly taken by separatist militants in an attack on a mining camp in Pakistan’s south-west. More than ⁠950 people, including foreigners, have ⁠been ⁠secured by ​security forces, after militants attacked a camp at Barrick Mining’s Reko Diq coppe",
       "category": "Geopolitics",
       "region": "Middle East",
@@ -541,17 +677,6 @@
       "location_precision": "country-centroid",
       "location_method": "headline-keyword",
       "location_verified": false
-    },
-    {
-      "title": "Anthony Albanese to visit Mar-a-Lago for first time as Donald Trump relocates G20 dinner",
-      "source": "The Guardian World",
-      "description": "US president says he invited as many as 15 world leaders from ‘very important countries’ Get our daily political email , free app or daily news podcast Anthony Albanese will visit Mar-a-Lago this month for the first time after Donald Trump relocated the upcoming G20 summit dinner to his Palm Beach resort. On Friday morning local time, the US president told reporters world leaders would converge at his Palm Beach home for the 14 December occasion, instead of the Trump National Doral golf club nea",
-      "category": "Geopolitics",
-      "region": "all",
-      "regions": [],
-      "kind": "news",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/05/anthony-albanese-visit-mar-a-lago-first-time-donald-trump-relocates-g20-dinner-ntwnfb",
-      "published": "2026-12-05T04:23:36Z"
     },
     {
       "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
@@ -606,17 +731,6 @@
       "kind": "news",
       "url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-05T02:34:15Z"
-    },
-    {
-      "title": "Children’s smartwatches with calorie counters spark eating disorder fears",
-      "source": "The Guardian World",
-      "description": "Health experts say children should never be tracking calories and smart devices can lead to obsessive behaviour Get our breaking news email , free app or daily news podcast Lauren’s six-year-old daughter had one gift at the top of her Christmas list this year: a smartwatch, ideally one emblazoned with her favourite toy: Barbie. So Lauren googled “Barbie smart watch for kids” and found an Amazon listing of a seemingly perfect gift, enshrouded in pink silicone and multicoloured stars. Continue rea",
-      "category": "Geopolitics",
-      "region": "all",
-      "regions": [],
-      "kind": "news",
-      "url": "https://www.theguardian.com/technology/2026/dec/02/barbie-smartwatch-eating-disorder-fears-calorie-counting-feature",
-      "published": "2026-12-05T02:32:25Z"
     },
     {
       "title": "The biggest revelations of Jensen Huang's week in Washington",
@@ -891,30 +1005,6 @@
       "kind": "news",
       "url": "https://www.bbc.co.uk/news/articles/cqkg7vww22rmo?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-04T16:52:39Z"
-    },
-    {
-      "title": "How deadly riots in Indonesia's Papua region unfolded",
-      "source": "BBC World",
-      "description": "Police say at least 62 people were killed and more than 50 of them were civilians.",
-      "category": "Geopolitics",
-      "region": "Asia-Pacific",
-      "regions": [
-        "Asia-Pacific"
-      ],
-      "kind": "news",
-      "url": "https://www.bbc.co.uk/news/videos/c6930vzq79l3o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-04T16:00:32Z"
-    },
-    {
-      "title": "How much do you spend on a Secret Santa present?",
-      "source": "BBC Business",
-      "description": "For this week's Money Question, we're asking people about Secret Santa presents - how much to spend and the worst present they've received.",
-      "category": "Economics",
-      "region": "all",
-      "regions": [],
-      "kind": "news",
-      "url": "https://www.bbc.co.uk/news/videos/cv4gnr6kp3eeo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-04T15:31:24Z"
     },
     {
       "title": "Israel’s Eisenkot races to form government before Sunday deadline",
@@ -1257,17 +1347,6 @@
       "kind": "news",
       "url": "https://news.un.org/feed/view/en/story/2026/12/1168931",
       "published": "2026-12-04T12:00:00Z"
-    },
-    {
-      "title": "'It's powerful to see yourself reflected on screen': Anthony Boyle on new film centring working-class voices",
-      "source": "BBC Business",
-      "description": "A new film set in Birmingham shows a group of friends realising that dreams and reality don't always match.",
-      "category": "Economics",
-      "region": "all",
-      "regions": [],
-      "kind": "news",
-      "url": "https://www.bbc.co.uk/news/articles/crq5vywwg971o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-04T11:44:26Z"
     },
     {
       "title": "Game companies told to do more to protect children from loot boxes",
@@ -1722,7 +1801,7 @@
     },
     {
       "title": "A checkpoint stop, explosives and street protests: are Hezbollah and Lebanese state on a collision course?",
-      "source": "The Guardian World",
+      "source": "The Guardian Middle East",
       "description": "Fallout from seizure of explosives destined for Hezbollah militants is first real test of government’s vow to restore monopoly on violence In early October, a grey Dodge Caravan approached a Lebanese army checkpoint at the crossroads of the Bekaa valley and Mount Lebanon. The soldiers at the checkpoint, noticing that the minivan was overloaded, waved it to the side for a routine inspection. What they found inside was anything but ordinary: the vehicle was packed full of hundreds of pounds of exp",
       "category": "Defence",
       "region": "Middle East",
@@ -1866,17 +1945,6 @@
       "published": "2026-12-03T17:36:02Z"
     },
     {
-      "title": "What is the threat to online security and how worried should we be?",
-      "source": "BBC Technology",
-      "description": "The US government warns firms should upgrade their cyber-security in response to advances in technology.",
-      "category": "Cyber",
-      "region": "all",
-      "regions": [],
-      "kind": "news",
-      "url": "https://www.bbc.co.uk/news/articles/c6wy4gxvxnj1o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-03T17:33:59Z"
-    },
-    {
       "title": "Lana Nusseibeh is not the right person to lead the United Nations | Letters",
       "source": "The Guardian Middle East",
       "description": "Former UN staff member Dr Ameena Al Rasheed raises concerns about the former United Arab Emirates minister being nominated as secretary general Having served in senior positions in the United Nations, I view the selection of the secretary general as a consequential decision concerning the organisation’s institutional integrity, professional standards and normative credibility. Lana Nusseibeh’s nomination raises concerns on all three fronts ( The Guardian view on the next UN secretary general: sa",
@@ -1891,11 +1959,12 @@
     },
     {
       "title": "Watch: Key moments from Jensen Huang’s first public US Senate hearing",
-      "source": "BBC World",
+      "source": "BBC Americas",
       "description": "The Nvidia CEO was pressed over reports of the company's chips being diverted to China and what he know about Alice Huang, the suspected Chinese spy.",
       "category": "Geopolitics",
-      "region": "Asia-Pacific",
+      "region": "Americas",
       "regions": [
+        "Americas",
         "Asia-Pacific"
       ],
       "kind": "news",
@@ -3324,19 +3393,6 @@
       "location_precision": "country-centroid",
       "location_method": "description-lead-keyword",
       "location_verified": false
-    },
-    {
-      "title": "Israeli settlers attack Palestinian church in occupied West Bank – video",
-      "source": "The Guardian Middle East",
-      "description": "CCTV footage shows three Israeli militants setting fire to a car outside a church in the village of Aboud in the occupied West Bank on Tuesday. A local priest, Rimon Haddad, said he scared off the assailants after they tried to enter the church in the middle of the night. Two other attacks, against a church and a monastery, took place in the territory on the first day of the Advent season observed by many denominations Israeli militants burn nativity scene in ‘acts of terrorism’ at West Bank chu",
-      "category": "Geopolitics",
-      "region": "Middle East",
-      "regions": [
-        "Middle East"
-      ],
-      "kind": "news",
-      "url": "https://www.theguardian.com/world/video/2026/dec/01/israeli-settlers-attack-palestinian-church-in-occupied-west-bank-video",
-      "published": "2026-12-01T17:34:27Z"
     },
     {
       "title": "PM says no evidence of Russia's 'shadow fleet' in Channel - but analysis shows more than 100 tankers",
@@ -9187,7 +9243,7 @@
   "classification_method": "keyword-heuristic",
   "location_method": "headline-or-lead-reference",
   "content_counts": {
-    "news": 389,
+    "news": 392,
     "podcast": 194,
     "research": 17
   },
@@ -9227,6 +9283,10 @@
     {
       "source": "UN News Middle East",
       "message": "Using alternate publisher-hosted RSS endpoint: https://news.un.org/feed/subscribe/en/news/region/middle-east/feed/rss.xml?output=rss"
+    },
+    {
+      "source": "UN News",
+      "message": "Using alternate publisher-hosted RSS endpoint: https://news.un.org/feed/subscribe/en/news/all/rss.xml?output=rss"
     }
   ],
   "feed_health": "See errors for failed source names"
