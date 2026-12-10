@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T20:54:04.833266Z",
+  "updated": "2026-12-10T09:33:06.970073Z",
   "records": [
     {
       "title": "UK government drops JCB from event after claims it sold diggers to Russia",
@@ -12,13 +12,718 @@
       ],
       "kind": "news",
       "url": "https://www.bbc.co.uk/news/articles/cq1j62w4drdgo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-09T20:30:14Z",
+      "published": "2026-12-10T09:23:30Z",
       "lat": 61.52,
       "lon": 105.32,
       "place": "Russia",
       "location_precision": "country-centroid",
       "location_method": "headline-keyword",
       "location_verified": false
+    },
+    {
+      "title": "Vladimir Putin to hold annual televised news conference – Europe live",
+      "source": "The Guardian World",
+      "description": "Russia’s president to face questions from the media in televised event that often runs for hours Oh, Putin is here . The event is about to get under way. Continue reading...",
+      "category": "Geopolitics",
+      "region": "Europe",
+      "regions": [
+        "Europe"
+      ],
+      "kind": "news",
+      "url": "https://www.theguardian.com/world/live/2026/dec/10/vladimir-putin-conference-russia-ukraine-europe-latest-news-updates",
+      "published": "2026-12-10T09:14:37Z",
+      "lat": 61.52,
+      "lon": 105.32,
+      "place": "Russia",
+      "location_precision": "country-centroid",
+      "location_method": "description-lead-keyword",
+      "location_verified": false
+    },
+    {
+      "title": "Ofcom not 'shying away from fight' with tech firms on under-16s social media ban",
+      "source": "BBC Business",
+      "description": "The regulator is laying out draft guidance for sites to stop under-16s accessing sites from 26 May.",
+      "category": "Economics",
+      "region": "all",
+      "regions": [],
+      "kind": "news",
+      "url": "https://www.bbc.co.uk/news/articles/c84gnypv12qxo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-10T08:18:07Z"
+    },
+    {
+      "title": "Microplastics and ‘forever chemicals’ increasingly detected in food, says UN report",
+      "source": "The Guardian Environment",
+      "description": "Pollutants enter food chain through soil and water before being absorbed by crops and consumed by livestock Tiny plastic fragments, “forever chemicals” and traces of the metals used in phones and batteries are being increasingly detected in food, according to a UN report. The pollutants are entering the food chain through contaminated soil and water, where they are absorbed by crops, consumed by livestock, and accumulated in fish and shellfish that end up on the dinner table, according to the re",
+      "category": "Disasters",
+      "region": "all",
+      "regions": [],
+      "kind": "news",
+      "url": "https://www.theguardian.com/world/2026/dec/10/microplastics-and-forever-chemicals-increasingly-detected-in-food-says-un-report",
+      "published": "2026-12-10T08:00:22Z"
+    },
+    {
+      "title": "Australia cyber-attacks: Bunnings hit as Chemist Warehouse goes offline and Woolworths faces class action threat",
+      "source": "The Guardian World",
+      "description": "At least 15 companies report data breaches as cybersecurity minister says businesses need to provide ‘security over service’ Reader callout: tell us your experience with the Woolworths online outage and other cyber-attacks As Australia is hit by a wave of cyber-attacks, how are they doing it? And why now? Get our breaking news email , free app or daily news podcast At least 15 Australian companies and one government department have now reported being affected by cyber-attacks that have resulted ",
+      "category": "Cyber",
+      "region": "Asia-Pacific",
+      "regions": [
+        "Asia-Pacific"
+      ],
+      "kind": "news",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/10/tony-burke-warns-of-new-era-of-cyber-attacks-as-woolworths-online-shopping-outage-enters-third-day",
+      "published": "2026-12-10T07:59:43Z"
+    },
+    {
+      "title": "More than 2,600 jobs will be created in UK by Indian firms after trade trip, Healey says",
+      "source": "The Guardian World",
+      "description": "Chancellor announces £500m of trade and investment during visit to Delhi as delegation seeks more deals in India More than 2,600 jobs will be created in the UK by Indian companies after John Healey’s trade trip to Delhi, the British government has said. The chancellor is in India for an economic and financial dialogue with his counterpart, bringing a business delegation seeking to do more deals in the country. Continue reading...",
+      "category": "Economics",
+      "region": "Asia-Pacific",
+      "regions": [
+        "Asia-Pacific"
+      ],
+      "kind": "news",
+      "url": "https://www.theguardian.com/politics/2026/dec/10/2600-uk-jobs-india-firms-john-healey-trade-investment-trip",
+      "published": "2026-12-10T07:58:30Z",
+      "lat": 28.61,
+      "lon": 77.21,
+      "place": "Delhi",
+      "location_precision": "city-reference",
+      "location_method": "description-lead-keyword",
+      "location_verified": false
+    },
+    {
+      "title": "Nigeria demands justice after citizen is shot dead by South African police",
+      "source": "BBC Africa",
+      "description": "Xenophobic attacks targeting foreign nationals, including Nigerians, have risen in South Africa",
+      "category": "Geopolitics",
+      "region": "Africa",
+      "regions": [
+        "Africa"
+      ],
+      "kind": "news",
+      "url": "https://www.bbc.co.uk/news/articles/c60evy415n7eo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-10T07:52:24Z"
+    },
+    {
+      "title": "Gunmen kill teacher and abduct 25 students in Nigeria school raid",
+      "source": "BBC World",
+      "description": "The latest abduction adds to growing concerns over the safety of schoolchildren in Nigeria, where armed groups have repeatedly targeted schools.",
+      "category": "Geopolitics",
+      "region": "Africa",
+      "regions": [
+        "Africa"
+      ],
+      "kind": "news",
+      "url": "https://www.bbc.co.uk/news/articles/cvlyjxkx377go?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-10T07:27:46Z"
+    },
+    {
+      "title": "Indian state races to fight spread of deadly Nipah virus",
+      "source": "BBC World",
+      "description": "At least five people have died from the virus and nearly 700 have been quarantined in Telangana state.",
+      "category": "Geopolitics",
+      "region": "Asia-Pacific",
+      "regions": [
+        "Asia-Pacific"
+      ],
+      "kind": "news",
+      "url": "https://www.bbc.co.uk/news/articles/cm5y1zrpzre8o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-10T07:08:53Z"
+    },
+    {
+      "title": "David Attenborough working on first children’s book ‘about the real world’",
+      "source": "The Guardian Environment",
+      "description": "Exclusive: Naturalist, who this year turned 100, will tell story of ‘our last great wilderness: the ocean’ David Attenborough has this year celebrated his 100th birthday and captivated audiences with a new series on wonders beneath the waves. Far from slowing down, the naturalist is now working on his first children’s book “about the world in which we live”, to be published next year. He will tell the story of “our last great wilderness: our ocean”. Continue reading...",
+      "category": "Disasters",
+      "region": "all",
+      "regions": [],
+      "kind": "news",
+      "url": "https://www.theguardian.com/tv-and-radio/2026/dec/10/david-attenborough-working-on-first-children-book",
+      "published": "2026-12-10T07:00:21Z"
+    },
+    {
+      "title": "Salmon farms supplying UK supermarkets increase antibiotic use by 52%",
+      "source": "The Guardian Environment",
+      "description": "Measures to control disease raise welfare concerns as salmon taken off menu at top London restaurant Salmon farms supplying the UK’s leading supermarkets increased their use of antibiotics to control disease outbreaks by 52% in the year to 2025, raising concerns about hygiene, welfare and the risk of drug-resistant disease. As sales of farmed salmon soar in the run-up to Christmas, the Guardian can reveal that some of the big salmon farms in Scotland – which provide most salmon in the UK – have ",
+      "category": "Disasters",
+      "region": "Europe",
+      "regions": [
+        "Europe"
+      ],
+      "kind": "news",
+      "url": "https://www.theguardian.com/environment/2026/dec/10/salmon-farms-supplying-uk-supermarkets-increase-antibiotic-use-by-52",
+      "published": "2026-12-10T07:00:21Z",
+      "lat": 51.51,
+      "lon": -0.13,
+      "place": "London",
+      "location_precision": "city-reference",
+      "location_method": "description-lead-keyword",
+      "location_verified": false
+    },
+    {
+      "title": "Thursday briefing: In one German state, the far-right AfD is now in power – what happens next?",
+      "source": "The Guardian World",
+      "description": "In today’s newsletter: The AfD’s victory in Saxony-Anhalt has exposed the weakness in Germany’s frontier against the far right, and the rise of populism across Europe Good morning. Ulrich Siegmund, Germany’s first far-right state premier since the second world war, made clear yesterday his plans to forge ahead with a 100 day, 10-point programme that will slash asylum seeker benefits, cut funding to the regional public broadcaster citing its liberal bias and start a deportation offensive, after t",
+      "category": "Geopolitics",
+      "region": "Europe",
+      "regions": [
+        "Europe"
+      ],
+      "kind": "news",
+      "url": "https://www.theguardian.com/world/2026/dec/10/thursday-briefing-in-one-german-state-the-far-right-afd-is-now-in-power-what-happens-next",
+      "published": "2026-12-10T06:43:48Z",
+      "lat": 51.17,
+      "lon": 10.45,
+      "place": "Germany",
+      "location_precision": "country-centroid",
+      "location_method": "description-lead-keyword",
+      "location_verified": false
+    },
+    {
+      "title": "Can you trim your Christmas food bill?",
+      "source": "BBC Business",
+      "description": "With the cost of living continuing to put pressure on household budgets, families are looking for ways to enjoy Christmas without spending a fortune.",
+      "category": "Economics",
+      "region": "all",
+      "regions": [],
+      "kind": "news",
+      "url": "https://www.bbc.co.uk/news/videos/c9j3kp4x214ro?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-10T06:19:52Z"
+    },
+    {
+      "title": "Law firm flags class action over Woolworths breach as hacking crisis expands – as it happened",
+      "source": "The Guardian World",
+      "description": "This blog is now closed Report: At least 14 Australian companies caught up in cyber-attacks as Woolworths faces class action threat Explainer: As Australia is hit by a wave of cyber-attacks, how are they doing it? And why now? Reader callout: tell us your experience with the Woolworths online outage and other cyber-attacks Get our breaking news email , free app or daily news podcast Federal crisis management group to meet again today The National Coordination Mechanism (NCM) will meet again this",
+      "category": "Cyber",
+      "region": "Asia-Pacific",
+      "regions": [
+        "Asia-Pacific"
+      ],
+      "kind": "news",
+      "url": "https://www.theguardian.com/business/live/2026/dec/10/woolworths-outage-live-updates-albanese-says-no-indication-foreign-actor-behind-hacks-as-burke-says-australians-in-new-era-of-cyber-attacks",
+      "published": "2026-12-10T06:18:46Z"
+    },
+    {
+      "title": "Colombian president says his helicopter was targeted in fatal drone attack",
+      "source": "BBC World",
+      "description": "A woman was killed when a drone crashed into a house in what President Abelardo de la Espriella called a \"terrorist attack\".",
+      "category": "Defence",
+      "region": "all",
+      "regions": [],
+      "kind": "news",
+      "url": "https://www.bbc.co.uk/news/articles/cmjwjg0w0d3jo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-10T06:07:39Z"
+    },
+    {
+      "title": "Top retailers sold real ostrich feathers labelled as fake, investigation finds",
+      "source": "The Guardian World",
+      "description": "Shoppers unwittingly supporting an industry that can subject birds to painful feather removal, campaigners say Seven leading fashion retailers, including River Island and Anthropologie, have been selling products made with real ostrich feathers labelled as fake, an investigation has found. Campaigners said shoppers seeking to avoid animal cruelty were unwittingly supporting an industry in which the birds are farmed and can be subjected to painful feather removal to satisfy growing demand from th",
+      "category": "Geopolitics",
+      "region": "all",
+      "regions": [],
+      "kind": "news",
+      "url": "https://www.theguardian.com/environment/2026/dec/10/top-retailers-sold-real-ostrich-feathers-labelled-as-fake-investigation-finds",
+      "published": "2026-12-10T06:00:20Z"
+    },
+    {
+      "title": "UAE ‘tried to bully’ UN investigator over link to arms smuggled into Sudan",
+      "source": "The Guardian World",
+      "description": "Exclusive: documents seen by Guardian renew controversy over UAE diplomat Lana Nusseibeh’s bid to lead UN The United Arab Emirates tried to “bully” a UN investigator who uncovered evidence linking the Gulf state to an arms smuggling route into Sudan, according to documents that raise fresh controversy over Lana Nusseibeh’s bid to lead the United Nations. The documents, seen by the Guardian, show that Emirati officials urged the UN to investigate an independent expert who had collated data of sus",
+      "category": "Geopolitics",
+      "region": "Middle East",
+      "regions": [
+        "Middle East",
+        "Africa"
+      ],
+      "kind": "news",
+      "url": "https://www.theguardian.com/global-development/2026/dec/10/united-arab-emirates-uae-lana-nusseibeh-bully-united-nations-arms-smuggled-sudan",
+      "published": "2026-12-10T06:00:20Z",
+      "lat": 12.86,
+      "lon": 30.22,
+      "place": "Sudan",
+      "location_precision": "country-centroid",
+      "location_method": "headline-keyword",
+      "location_verified": false
+    },
+    {
+      "title": "What we learn about violence by listening to the soldiers of NAZA | Jacqueline Rose",
+      "source": "The Guardian Middle East",
+      "description": "This extraordinary film digs beneath the surface of Israel’s war in Gaza to expose what lies buried underneath Jacqueline Rose is co-director of the Birkbeck Institute for the Humanities. She was the 2026 recipient of the PEN Pinter Prize What on earth, you might think watching the film NAZA , would make 24 elite young Israeli intelligence officers and soldiers describe, one after the other, their willing participation in acts that, by any standards, are heinous crimes? State violence can always",
+      "category": "Geopolitics",
+      "region": "Middle East",
+      "regions": [
+        "Middle East"
+      ],
+      "kind": "news",
+      "url": "https://www.theguardian.com/commentisfree/2026/dec/10/violence-soldiers-naza-film-israel-war-gaza",
+      "published": "2026-12-10T06:00:20Z",
+      "lat": 31.5,
+      "lon": 34.47,
+      "place": "Gaza",
+      "location_precision": "city-reference",
+      "location_method": "description-lead-keyword",
+      "location_verified": false
+    },
+    {
+      "title": "Meet the toktokkie, the fog-basking beetle teaching researchers to harvest water",
+      "source": "The Guardian World",
+      "description": "Also known as the head-stander beetle, the toktokkie goes out at night to get water by immersing itself in fog Nobody really likes fog, with the exception of the toktokkie or head-stander beetle. This is an unusual insect found in the coastal Namib desert of south-western Africa. And it loves fog. At night during foggy weather, toktokkies climb up sand dunes and stand on their forelegs, hence “head-stander”. Fog-basking behaviour is seen in only two species, both endemic to the region. Tiny drop",
+      "category": "Geopolitics",
+      "region": "all",
+      "regions": [],
+      "kind": "news",
+      "url": "https://www.theguardian.com/news/2026/dec/10/meet-the-toktokkie-the-fog-basking-beetle-teaching-researchers-to-harvest-water",
+      "published": "2026-12-10T06:00:19Z"
+    },
+    {
+      "title": "Israeli parliament expected to approve new government with Eisenkot replacing Netanyahu as PM",
+      "source": "BBC World",
+      "description": "Gadi Eisenkot only needs a simple majority in the confidence vote on Thursday to oust Israel's longest-serving prime minister.",
+      "category": "Geopolitics",
+      "region": "Middle East",
+      "regions": [
+        "Middle East"
+      ],
+      "kind": "news",
+      "url": "https://www.bbc.co.uk/news/articles/ck868dxzxpgyo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-10T05:49:20Z",
+      "lat": 31.05,
+      "lon": 34.85,
+      "place": "Israel",
+      "location_precision": "country-centroid",
+      "location_method": "description-lead-keyword",
+      "location_verified": false
+    },
+    {
+      "title": "Deadly Nigeria attacks prompt fresh appeal for US help",
+      "source": "BBC Africa",
+      "description": "Nigeria faces growing ethnic and religious violence, with deadly attacks and kidnappings.",
+      "category": "Geopolitics",
+      "region": "Africa",
+      "regions": [
+        "Africa"
+      ],
+      "kind": "news",
+      "url": "https://www.bbc.co.uk/news/articles/ck3rgyxz9e3do?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-10T05:43:53Z"
+    },
+    {
+      "title": "‘Insane’: unusually close ‘twin’ tropical storms straddle equator, sending cyclone experts into a spin",
+      "source": "The Guardian World",
+      "description": "Storms Kaani and Bertrand are swirling in opposite directions on either side of the equator above the Indian ocean. They are just 980km apart Get our breaking news email , free app or daily news podcast Looking like giant interlocked cogs, a phenomenon of “twinned” tropical storms is straddling the equator and putting cyclone experts and meteorologists in a spin. The reason? Continue reading...",
+      "category": "Disasters",
+      "region": "Asia-Pacific",
+      "regions": [
+        "Asia-Pacific"
+      ],
+      "kind": "news",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/10/twin-tropical-cyclones-storms-kaani-bertrand-equator-indian-ocean",
+      "published": "2026-12-10T05:19:46Z"
+    },
+    {
+      "title": "I look at the changes in my face and I wonder: has time done this, or four winters of war? | Diana Berg",
+      "source": "The Guardian Europe",
+      "description": "Fillers and skin treatments felt like a way of shifting my horizons beyond mere survival. But now my dermatologist has been called up Vitaliy texted a few weeks ago to say he had been mobilised as a military medic and was about to leave for basic training. Before shame had a chance to catch up, I typed back: “Oh, come on. Recommend a colleague, then.” Vitaliy is my dermatologist, the doctor I go to for the delicate work under my eyes. Russian drones and missiles hit Kyiv every day , targeting re",
+      "category": "Defence",
+      "region": "Europe",
+      "regions": [
+        "Europe"
+      ],
+      "kind": "news",
+      "url": "https://www.theguardian.com/commentisfree/2026/dec/10/i-look-at-the-changes-in-my-face-and-i-wonder-has-time-done-this-or-four-winters-of-war",
+      "published": "2026-12-10T05:00:19Z"
+    },
+    {
+      "title": "The first time I was told to take off my headscarf, I saw how people feel about Muslim women",
+      "source": "The Guardian Asia",
+      "description": "Wearing the hijab did not change who I was, but it changed what I meant to other people. Muslim women’s bodies have become everyone’s territory but their own The crime issue of the Long Read magazine is out now. Click here to order I was 17 when I decided to wear the hijab. It was the most spiritual year of my life. It was also the year I discovered raving. I had arrived in London in the late 90s, when I was 11. My family had left Afghanistan in 1992, when the men whom the US, Saudi Arabia and P",
+      "category": "Geopolitics",
+      "region": "Asia-Pacific",
+      "regions": [
+        "Asia-Pacific"
+      ],
+      "kind": "news",
+      "url": "https://www.theguardian.com/news/2026/dec/10/the-first-time-i-was-told-to-take-off-my-headscarf-i-saw-how-people-feel-about-muslim-women",
+      "published": "2026-12-10T05:00:19Z"
+    },
+    {
+      "title": "Fears over true extent of Iran’s clandestine networks as Europe hit by wave of terror plots",
+      "source": "The Guardian World",
+      "description": "Planned attacks in Netherlands, Sweden and UK suggest Tehran’s campaign of violence may extend further than once thought Arrests and court proceedings in Europe have revealed further details about clandestine Iranian networks across the continent, deepening concerns about the extent of Tehran’s secret campaign of sabotage and violence. Sweden’s prosecution authority on Tuesday charged a 26-year-old Iraqi citizen living in Belgium with plotting attacks against synagogues in Cologne, Germany and M",
+      "category": "Geopolitics",
+      "region": "Middle East",
+      "regions": [
+        "Middle East",
+        "Europe"
+      ],
+      "kind": "news",
+      "url": "https://www.theguardian.com/world/2026/dec/10/iran-clandestine-network-europe-terror-plots",
+      "published": "2026-12-10T05:00:18Z",
+      "lat": 32.43,
+      "lon": 53.69,
+      "place": "Iran",
+      "location_precision": "country-centroid",
+      "location_method": "headline-keyword",
+      "location_verified": false
+    },
+    {
+      "title": "‘Doll’s heads are weirdly common’: the man who spent seven years touring Portugal’s coast picking up plastic",
+      "source": "The Guardian Environment",
+      "description": "Andreas Noe, AKA the Trash Traveller, hopes his epic mission will send a message to the world about protecting the ocean Walking vast stretches of Portugal’s coastline, Andreas Noe would sometimes go hours without seeing another person. He occasionally encountered the bodies of stranded whales and dolphins, but mostly it was the seemingly endless plastic water bottles that caught his eye. Known as the Trash Traveller , the 38-year-old began a seven-year odyssey walking and cycling along Portugal",
+      "category": "Disasters",
+      "region": "all",
+      "regions": [],
+      "kind": "news",
+      "url": "https://www.theguardian.com/environment/2026/dec/10/walked-portugal-coastline-plastic-andreas-noe-trash-traveller",
+      "published": "2026-12-10T05:00:18Z"
+    },
+    {
+      "title": "First gas exploration licence in more than a decade approved by NSW government",
+      "source": "The Guardian World",
+      "description": "Achilles Energy to explore 8,800 sq km area in state’s far west, a move criticised as a ‘major threat’ to land, water and communities Get our breaking news email , free app or daily news podcast The New South Wales government has approved the first gas exploration licence in the state in more than a decade, in a controversial move previously ruled out by the former Coalition government in 2021. The minister for resources, Courtney Houssos, announced on Thursday that Achilles Energy had been gran",
+      "category": "Geopolitics",
+      "region": "all",
+      "regions": [],
+      "kind": "news",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/10/first-gas-exploration-license-in-more-than-a-decade-approved-by-nsw-government",
+      "published": "2026-12-10T04:52:41Z"
+    },
+    {
+      "title": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
+      "source": "BBC World",
+      "description": "Huang's conduct has led to several investigations into Nvidia's operations.",
+      "category": "Geopolitics",
+      "region": "Asia-Pacific",
+      "regions": [
+        "Asia-Pacific"
+      ],
+      "kind": "news",
+      "url": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-10T03:59:52Z",
+      "lat": 35.86,
+      "lon": 104.2,
+      "place": "China",
+      "location_precision": "country-centroid",
+      "location_method": "headline-keyword",
+      "location_verified": false
+    },
+    {
+      "title": "Midwives attending homebirths win fight over insurance after government backdown",
+      "source": "The Guardian World",
+      "description": "Mark Butler has scrapped insurance plans that would have meant only about 5% of registered midwives could attend homebirths Get our breaking news email , free app or daily news podcast All private midwives attending homebirths will be covered by government insurance after a backdown by the health minister. On Thursday, Mark Butler announced the federal government would extend professional indemnity insurance for midwives, scrapping controversial plans that would have from 2027 limited insurance ",
+      "category": "Geopolitics",
+      "region": "all",
+      "regions": [],
+      "kind": "news",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/10/midwives-attending-homebirths-win-fight-over-insurance-after-government-backdown",
+      "published": "2026-12-10T03:23:32Z"
+    },
+    {
+      "title": "More kids on Instagram and TikTok than before Australia's social media ban, survey shows",
+      "source": "BBC World",
+      "description": "More children reported using eight out of ten platforms than they did before the ban came into effect.",
+      "category": "Geopolitics",
+      "region": "Asia-Pacific",
+      "regions": [
+        "Asia-Pacific"
+      ],
+      "kind": "news",
+      "url": "https://www.bbc.co.uk/news/articles/c64gn0jqnp09o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-10T03:04:24Z"
+    },
+    {
+      "title": "A daughter’s search for her disappeared father - podcast",
+      "source": "The Guardian Middle East",
+      "description": "Syrian journalist and film-maker Wafa Mustafa on her search for her father, disappeared by the Assad regime, two years since its fall Two years ago this week, the Assad regime fell, and Wafa Mustafa spent days searching through low-quality videos, scanning lists of names and watching the news, hoping to find a clue about her father. Ali Mustafa was disappeared in the summer of 2013, Wafa tells Annie Kelly , as the Assad government was rocked by a wave of protests many hoped would end his 40-year",
+      "category": "Geopolitics",
+      "region": "Middle East",
+      "regions": [
+        "Middle East"
+      ],
+      "kind": "podcast",
+      "url": "https://www.theguardian.com/news/audio/2026/dec/10/daughter-search-for-her-disappeared-father-syria-podcast",
+      "published": "2026-12-10T03:00:15Z"
+    },
+    {
+      "title": "China unveils swarm drones, uncrewed stealth fighters and robot soldiers as it seeks to narrow gap with US",
+      "source": "The Guardian World",
+      "description": "Showcase of military prowess suggests Beijing is making significant technological advances despite spending much less than the US From submarine-hunting helicopters, uncrewed fighter jets and drones of all sizes to combat humanoid robots: a formidable array of hardware from across China’s armed forces is on display this week at the country’s most important airshow. The event in the southern city of Zhuhai has become a biennial showcase of the People’s Liberation Army (PLA)’s growing modernisatio",
+      "category": "Defence",
+      "region": "Asia-Pacific",
+      "regions": [
+        "Asia-Pacific"
+      ],
+      "kind": "news",
+      "url": "https://www.theguardian.com/world/2026/dec/10/china-airshow-2026-swarm-drones-uncrewed-stealth-fighters-robot-soldiers-pla-military-might",
+      "published": "2026-12-10T01:56:53Z",
+      "lat": 35.86,
+      "lon": 104.2,
+      "place": "China",
+      "location_precision": "country-centroid",
+      "location_method": "headline-keyword",
+      "location_verified": false
+    },
+    {
+      "title": "Ukraine war briefing: Rubio says Zelenskyy being ‘ungrateful’ to Trump and US",
+      "source": "The Guardian Europe",
+      "description": "Kyiv must show ‘appreciation and gratitude’, says Rubio; Austria votes to extend military service amid hybrid threats. What we know on day 1,751 The US secretary of state, Marco Rubio, said Volodymyr Zelenskyy was being “ungrateful” when he asserted the Trump administration didn’t want Ukraine to win the war against Russia . “I think it’s an ungrateful statement,” Rubio said at a year-end news conference. Washington ⁠is providing invaluable assistance to Ukraine, he added, “so I think that the o",
+      "category": "Defence",
+      "region": "Europe",
+      "regions": [
+        "Europe"
+      ],
+      "kind": "news",
+      "url": "https://www.theguardian.com/world/2026/dec/10/ukraine-war-briefing-rubio-zelenskyy-ungrateful-trump",
+      "published": "2026-12-10T01:17:53Z",
+      "lat": 48.38,
+      "lon": 31.17,
+      "place": "Ukraine",
+      "location_precision": "country-centroid",
+      "location_method": "headline-keyword",
+      "location_verified": false
+    },
+    {
+      "title": "US seismologist was put on ‘secret’ trial in China because he is American, wife says",
+      "source": "The Guardian World",
+      "description": "Trump and Xi have discussed Youlin Chen, who has studied underground nuclear tests, twice this year with the US leader expected to raise his case again at the G20 China has put an American seismologist on trial despite US efforts to secure his release, his family confirmed, a move that comes before President Donald Trump is expected to meet Chinese leader Xi Jinping next week. Youlin Chen , who has researched how to detect underground nuclear tests using seismological data, “had a one-day secret",
+      "category": "Geopolitics",
+      "region": "Americas",
+      "regions": [
+        "Americas",
+        "Asia-Pacific"
+      ],
+      "kind": "news",
+      "url": "https://www.theguardian.com/world/2026/dec/10/american-citizen-youlin-chen-secret-trial-china-nuclear-research-trump-xi-jinping-meeting",
+      "published": "2026-12-10T01:08:08Z",
+      "lat": 35.86,
+      "lon": 104.2,
+      "place": "China",
+      "location_precision": "country-centroid",
+      "location_method": "headline-keyword",
+      "location_verified": false
+    },
+    {
+      "title": "'I don't think Vance has it in the bag' - some top Republicans sceptical of VP's 2028 chances",
+      "source": "BBC World",
+      "description": "Vance’s statements after the party's midterms defeat have rankled some, while others are waiting to see how the race shapes up.",
+      "category": "Geopolitics",
+      "region": "all",
+      "regions": [],
+      "kind": "news",
+      "url": "https://www.bbc.co.uk/news/articles/c64gn9g0141wo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-10T00:30:51Z"
+    },
+    {
+      "title": "'No more dresses from Dubai' - Goma finds glamour amid DR Congo war",
+      "source": "BBC World",
+      "description": "Bridal fashion show on wheels seeks to showcase local talent amid years of conflict in eastern Congo.",
+      "category": "Geopolitics",
+      "region": "Middle East",
+      "regions": [
+        "Middle East",
+        "Africa"
+      ],
+      "kind": "news",
+      "url": "https://www.bbc.co.uk/news/articles/cjr4gp1046v2o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-10T00:28:17Z",
+      "lat": 25.2,
+      "lon": 55.27,
+      "place": "Dubai",
+      "location_precision": "city-reference",
+      "location_method": "headline-keyword",
+      "location_verified": false
+    },
+    {
+      "title": "Why this super El Niño is raising new questions about our changing climate",
+      "source": "BBC World",
+      "description": "A whopper, a monster, and on steroids. But is human-caused climate change making El Niño stronger?",
+      "category": "Geopolitics",
+      "region": "all",
+      "regions": [],
+      "kind": "news",
+      "url": "https://www.bbc.co.uk/news/articles/cv36g2y2pl0po?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-10T00:27:23Z"
+    },
+    {
+      "title": "What can Germany's far-right AfD do with its new power in east?",
+      "source": "BBC World",
+      "description": "The AfD has spelt out its plans in a lengthy manifesto as well as a 100-day action plan for government.",
+      "category": "Geopolitics",
+      "region": "Europe",
+      "regions": [
+        "Europe"
+      ],
+      "kind": "news",
+      "url": "https://www.bbc.co.uk/news/articles/cm2d92w5ze3do?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-10T00:26:50Z",
+      "lat": 51.17,
+      "lon": 10.45,
+      "place": "Germany",
+      "location_precision": "country-centroid",
+      "location_method": "headline-keyword",
+      "location_verified": false
+    },
+    {
+      "title": "Fiji and Papua New Guinea droughts caused by El Niño, say scientists",
+      "source": "The Guardian World",
+      "description": "Rainfall has fallen by more than a quarter leaving about 2 million people in need of humanitarian assistance The devastating droughts afflicting Fiji and Papua New Guinea are caused by this year’s record-breaking El Niño, which has reduced rainfall by more than a quarter, a team of international scientists has found. About 2 million people are in need of humanitarian assistance in Melanesia, a subregion of Oceania in the south Pacific, due to plunging water levels, which have affected drinking s",
+      "category": "Humanitarian",
+      "region": "all",
+      "regions": [],
+      "kind": "news",
+      "url": "https://www.theguardian.com/environment/2026/dec/10/fiji-papua-new-guinea-droughts-el-nino-climate-change",
+      "published": "2026-12-10T00:01:12Z"
+    },
+    {
+      "title": "More teetotallers, more trade wars - the woes facing California's wine industry",
+      "source": "BBC Business",
+      "description": "Sales of the state's wines have been falling, but dynamic smaller producers are still growing.",
+      "category": "Economics",
+      "region": "all",
+      "regions": [],
+      "kind": "news",
+      "url": "https://www.bbc.co.uk/news/articles/crx20e1vw5gno?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-10T00:00:10Z"
+    },
+    {
+      "title": "Colombia president says his helicopter targeted in drone attack",
+      "source": "The Guardian World",
+      "description": "One woman killed in incident that Abelardo de la Espriella called a ‘terrorist attack’ in the city of Pasto Colombia’s president, Abelardo de la Espriella, claimed on Wednesday that his helicopter had been the target of a drone attack that left one person dead and another seriously injured. In a video posted on the presidency’s social media accounts, De la Espriella said a “terrorist attack” had targeted his helicopter in Pasto, the capital of Nariño, a department bordering Ecuador where crimina",
+      "category": "Defence",
+      "region": "Americas",
+      "regions": [
+        "Americas"
+      ],
+      "kind": "news",
+      "url": "https://www.theguardian.com/world/2026/dec/10/colombia-president-says-his-helicopter-targeted-in-drone-attack",
+      "published": "2026-12-09T23:29:12Z"
+    },
+    {
+      "title": "Has Australia's under-16s social media ban worked, one year on?",
+      "source": "BBC World",
+      "description": "One year on from the world-first of under-16s on social media, the BBC's Katy Watson looks at how effective it has been.",
+      "category": "Geopolitics",
+      "region": "Asia-Pacific",
+      "regions": [
+        "Asia-Pacific"
+      ],
+      "kind": "news",
+      "url": "https://www.bbc.co.uk/news/videos/c6x201w832edo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-09T23:09:13Z"
+    },
+    {
+      "title": "Chinese graduates are paying to secure office jobs - only to find it's not what they signed up for",
+      "source": "BBC World",
+      "description": "Chinese graduates have lost tens of millions of dollars to recruitment rackets, a BBC investigation finds.",
+      "category": "Geopolitics",
+      "region": "Asia-Pacific",
+      "regions": [
+        "Asia-Pacific"
+      ],
+      "kind": "news",
+      "url": "https://www.bbc.co.uk/news/articles/cwx2e13md5k8o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-09T23:05:22Z"
+    },
+    {
+      "title": "Kash Patel makes unannounced Moscow trip, first by an FBI director since 2013",
+      "source": "The Guardian World",
+      "description": "Axios reported Patel met with Russia’s Federal Security Service director Alexander Bortnikov, according to sources The FBI director, Kash Patel, made an unannounced visit to Moscow on Sunday, becoming the first head of the US agency to travel to Russia in over a decade. Patel, whose visit was first reported on Wednesday by Axios, met with Russian officials. Continue reading...",
+      "category": "Geopolitics",
+      "region": "Europe",
+      "regions": [
+        "Europe"
+      ],
+      "kind": "news",
+      "url": "https://www.theguardian.com/us-news/2026/dec/09/fbi-director-kash-patel-visit-moscow",
+      "published": "2026-12-09T22:38:09Z",
+      "lat": 55.75,
+      "lon": 37.62,
+      "place": "Moscow",
+      "location_precision": "city-reference",
+      "location_method": "headline-keyword",
+      "location_verified": false
+    },
+    {
+      "title": "Hundreds flee critical crossroads in Haiti as forces intensify attack on gangs",
+      "source": "The Guardian World",
+      "description": "Rights activists warn that civilians are caught in crossfire amid heavy shooting and drone attacks in Carrefour Hundreds of people are fleeing the community of Carrefour on the outskirts of Haiti’s capital as local and foreign forces step up their attack against gangs that have long controlled the area, with human rights activists warning that civilians are being caught in the crossfire. Haitians on the run told the Associated Press on Wednesday that they walked for several days to flee heavy sh",
+      "category": "Defence",
+      "region": "all",
+      "regions": [],
+      "kind": "news",
+      "url": "https://www.theguardian.com/world/2026/dec/09/hundreds-flee-in-haiti-violent-gangs-carrefour",
+      "published": "2026-12-09T22:21:04Z"
+    },
+    {
+      "title": "Israel's Eisenkot expands coalition ahead of vote as deal agreed with ultra-Orthodox party",
+      "source": "BBC Middle East",
+      "description": "The opposition leader needs a simple majority in a confidence vote currently scheduled for Thursday to succeed Prime Minister Benjamin Netanyahu.",
+      "category": "Geopolitics",
+      "region": "Middle East",
+      "regions": [
+        "Middle East"
+      ],
+      "kind": "news",
+      "url": "https://www.bbc.co.uk/news/articles/c54gn4yvp32jo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-09T21:41:34Z",
+      "lat": 31.05,
+      "lon": 34.85,
+      "place": "Israel",
+      "location_precision": "country-centroid",
+      "location_method": "headline-keyword",
+      "location_verified": false
+    },
+    {
+      "title": "Mitch McConnell makes first Senate speech since medical leave",
+      "source": "BBC Americas",
+      "description": "The longtime senator's extended absence earlier this year provoked rampant speculation about his health.",
+      "category": "Geopolitics",
+      "region": "Americas",
+      "regions": [
+        "Americas"
+      ],
+      "kind": "news",
+      "url": "https://www.bbc.co.uk/news/videos/c3pw4p4e8wwdo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-09T21:29:31Z"
+    },
+    {
+      "title": "Fed raises interest rates as Trump demands a cut - here's what it means",
+      "source": "BBC Americas",
+      "description": "The Federal Reserve's interest rate decisions affect everything from mortgages to car loans",
+      "category": "Economics",
+      "region": "Americas",
+      "regions": [
+        "Americas"
+      ],
+      "kind": "news",
+      "url": "https://www.bbc.co.uk/news/articles/cr15jxzv4w24o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-09T21:05:59Z"
+    },
+    {
+      "title": "Federal Reserve hikes US interest rate and signals further rises likely in 2027",
+      "source": "BBC World",
+      "description": "It comes after Trump called higher interest rates \"very unfair\" and said lower rates would help the government pay down its debt.",
+      "category": "Economics",
+      "region": "all",
+      "regions": [],
+      "kind": "news",
+      "url": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-09T21:02:37Z"
+    },
+    {
+      "title": "Former NBA star Malik Beasley pleads guilty in sports betting case",
+      "source": "BBC Americas",
+      "description": "Beasley is accused of altering his performance in some games in exchange for bribes, helping bettors win wagers placed on his play.",
+      "category": "Geopolitics",
+      "region": "Americas",
+      "regions": [
+        "Americas"
+      ],
+      "kind": "news",
+      "url": "https://www.bbc.co.uk/news/articles/cr62p6v783nno?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-09T20:57:24Z"
     },
     {
       "title": "Family of 14-year-old girl found dead in D4vd's car drop lawsuit against singer",
@@ -32,6 +737,38 @@
       "kind": "news",
       "url": "https://www.bbc.co.uk/news/articles/cq0l32d8d664o?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-09T20:21:51Z"
+    },
+    {
+      "title": "Diana's dress auction 'exceeded expectation on every level'",
+      "source": "BBC Americas",
+      "description": "Sotheby’s auctioneer tells the BBC the intensity \"exceeded my expectations on every level\" and doesn't see the records set today beaten any time soon.",
+      "category": "Geopolitics",
+      "region": "Americas",
+      "regions": [
+        "Americas"
+      ],
+      "kind": "news",
+      "url": "https://www.bbc.co.uk/news/videos/c699elz23379o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-09T19:51:07Z"
+    },
+    {
+      "title": "Highest civilian deaths in Ukraine since 2022, UN says",
+      "source": "BBC Europe",
+      "description": "BBC Verify looks into United Nations data which shows more civilians in Ukraine have been killed in 2026 than 2022 - the first year of Russia's full-scale invasion.",
+      "category": "Geopolitics",
+      "region": "Europe",
+      "regions": [
+        "Europe"
+      ],
+      "kind": "news",
+      "url": "https://www.bbc.co.uk/news/videos/cm8943j18lw7o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-09T19:35:58Z",
+      "lat": 48.38,
+      "lon": 31.17,
+      "place": "Ukraine",
+      "location_precision": "country-centroid",
+      "location_method": "headline-keyword",
+      "location_verified": false
     },
     {
       "title": "Diana's iconic 'revenge dress' sells for $5.8m at New York auction",
@@ -49,19 +786,6 @@
       "location_precision": "city-reference",
       "location_method": "headline-keyword",
       "location_verified": false
-    },
-    {
-      "title": "Fed raises interest rates as Trump demands a cut - here's what it means",
-      "source": "BBC Americas",
-      "description": "The Federal Reserve's interest rate decisions affect everything from mortgages to car loans",
-      "category": "Economics",
-      "region": "Americas",
-      "regions": [
-        "Americas"
-      ],
-      "kind": "news",
-      "url": "https://www.bbc.co.uk/news/articles/cr15jxzv4w24o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-09T19:28:25Z"
     },
     {
       "title": "Lawmakers urge Congress to ‘cut off all funding’ to Israel at NAZA screening",
@@ -215,25 +939,6 @@
       "location_verified": false
     },
     {
-      "title": "Israel's Eisenkot expands coalition ahead of vote as deal agreed with ultra-Orthodox party",
-      "source": "BBC World",
-      "description": "The opposition leader needs a simple majority in a confidence vote currently scheduled for Thursday to succeed Prime Minister Benjamin Netanyahu.",
-      "category": "Geopolitics",
-      "region": "Middle East",
-      "regions": [
-        "Middle East"
-      ],
-      "kind": "news",
-      "url": "https://www.bbc.co.uk/news/articles/c54gn4yvp32jo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-09T18:53:01Z",
-      "lat": 31.05,
-      "lon": 34.85,
-      "place": "Israel",
-      "location_precision": "country-centroid",
-      "location_method": "headline-keyword",
-      "location_verified": false
-    },
-    {
       "title": "Merz furiously denies own party helped AfD seize power in Saxony-Anhalt",
       "source": "The Guardian World",
       "description": "Chancellor threatens to expel any party members found to have helped Ulrich Siegmund become premier in German state Who’s who in the new cabinet in Saxony-Anhalt? Germany’s chancellor, Friedrich Merz, has furiously rejected the charge that members of his own party helped put the country’s first far-right state leader since the Nazi era into office. In a stormy session of parliament, Merz said there was “no evidence whatsoever” that members of the Christian Democrats (CDU) had given any or all of",
@@ -280,7 +985,7 @@
     },
     {
       "title": "Who’s who in the all-male AfD cabinet appointed by Ulrich Siegmund in Saxony-Anhalt?",
-      "source": "The Guardian World",
+      "source": "The Guardian Europe",
       "description": "Here are some of the most prominent figures in the far-right party who’ll be running the German state Alternative für Deutschland’s Ulrich Siegmund, the first far-right politician to lead a German state since 1945 , has appointed an all-male, eight-member cabinet in Saxony-Anhalt. Here are six of the most prominent cabinet members. Continue reading...",
       "category": "Geopolitics",
       "region": "Europe",
@@ -290,36 +995,6 @@
       "kind": "news",
       "url": "https://www.theguardian.com/world/2026/dec/09/whos-who-in-the-all-male-afd-cabinet-appointed-by-ulrich-siegmund-in-saxony-anhalt",
       "published": "2026-12-09T18:14:40Z"
-    },
-    {
-      "title": "Farage says he would speak to Germany’s AfD – and Burnham should too",
-      "source": "The Guardian World",
-      "description": "Reform leader says refusing to meet far-right party that has won power in Saxony-Anhalt would be ‘small-minded’ Nigel Farage has said he would speak to Germany’s far-right Alternative für Deutschland party and so should Andy Burnham, claiming it was attracting voters who felt they were “not allowed to have their own German identity”. His comments after an AfD leader was elected as the premier of Saxony-Anhalt – the first time the far right has won control of a regional government since the Nazis",
-      "category": "Geopolitics",
-      "region": "Europe",
-      "regions": [
-        "Europe"
-      ],
-      "kind": "news",
-      "url": "https://www.theguardian.com/politics/2026/dec/09/nigel-farage-germany-far-right-afd-andy-burnham",
-      "published": "2026-12-09T18:07:39Z",
-      "lat": 51.17,
-      "lon": 10.45,
-      "place": "Germany",
-      "location_precision": "country-centroid",
-      "location_method": "headline-keyword",
-      "location_verified": false
-    },
-    {
-      "title": "‘Disturbing’ debt collection tactics see Australians pursued at work and threatened with homelessness, report says",
-      "source": "The Guardian World",
-      "description": "One debt collector even threatened to sell someone’s car despite them living in it, Asic finds Get our breaking news email , free app or daily news podcast In one regional town, a debt collector repeatedly phoned a borrower’s workplace and even businesses nearby to leave them messages, despite having their contact details. Another case saw a borrower’s outstanding balance grow by nearly $10,000 despite making repayments for years. Continue reading...",
-      "category": "Geopolitics",
-      "region": "all",
-      "regions": [],
-      "kind": "news",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/10/debt-collection-practices-australia-asic-report-lenders",
-      "published": "2026-12-09T18:00:05Z"
     },
     {
       "title": "Israel’s new era? Inside the 11 December Guardian Weekly",
@@ -339,19 +1014,6 @@
       "location_precision": "country-centroid",
       "location_method": "headline-keyword",
       "location_verified": false
-    },
-    {
-      "title": "John Healey promises to put ‘cheap energy first’ in 10-year plan",
-      "source": "The Guardian Environment",
-      "description": "Chancellor declines to commit to further help for households with soaring bills, as he visits India on trade trip John Healey has declared the government will put “cheap energy first” with measures to reduce prices in its forthcoming 10-year plan, but would not commit to any further help on soaring bills this winter. The chancellor spoke about the pressure facing UK households on a trade visit to India , where he said his priority was delivering his pledge to give millions a £100 rebate this win",
-      "category": "Disasters",
-      "region": "Asia-Pacific",
-      "regions": [
-        "Asia-Pacific"
-      ],
-      "kind": "news",
-      "url": "https://www.theguardian.com/money/2026/dec/09/john-healey-promises-to-put-cheap-energy-first-in-10-year-plan",
-      "published": "2026-12-09T18:00:04Z"
     },
     {
       "title": "Megaspeed denies links to man accused of diverting Nvidia chips to China",
@@ -374,7 +1036,7 @@
       "location_verified": false
     },
     {
-      "title": "Ed Davey says cross-party talks left him thinking leaders could find solution to social care crisis – as it happpened",
+      "title": "Ed Davey says cross-party talks left him thinking leaders could find solution to social care crisis – as it happened",
       "source": "The Guardian Europe",
       "description": "This blog is now closed At his press conference, Nigel Farage also announced what he described as 10 “golden rules” that Reform UK candidates would have to endorse. They are all about enforcing a hard Brexit (going beyond the hard Brexit negotiated by Boris Johnson that is being partially eased by Andy Burnham). The Conservatives also want to preserve a hard version of Brexit, but in some respects (such as the treatment of EU nationals with settled status, or on fishing policy) these rules go be",
       "category": "Geopolitics",
@@ -425,38 +1087,6 @@
       "location_verified": false
     },
     {
-      "title": "Merz denies rebels from his party helped far-right AfD to victory in German state – as it happened",
-      "source": "The Guardian World",
-      "description": "This blog is now closed, you can read more on this story here We are just getting a line that Ukraine and US negotiating teams will hold talks on ending the war later today, which will also include Europeans. Kyiv’s ‌top negotiator Kyrylo ​Budanov ⁠told ​that to Ukraine’s Suspilne public ​broadcaster, Reuters reported. Continue reading...",
-      "category": "Geopolitics",
-      "region": "Europe",
-      "regions": [
-        "Europe"
-      ],
-      "kind": "news",
-      "url": "https://www.theguardian.com/world/live/2026/dec/09/europe-ukraine-russia-trump-zelenskyy-us-germany-merz-afd-sweden-latest-news-updates",
-      "published": "2026-12-09T17:10:54Z",
-      "lat": 48.38,
-      "lon": 31.17,
-      "place": "Ukraine",
-      "location_precision": "country-centroid",
-      "location_method": "description-lead-keyword",
-      "location_verified": false
-    },
-    {
-      "title": "Italy strikes deal with Nasa to build first home for humans on the moon",
-      "source": "The Guardian World",
-      "description": "Giorgia Meloni calls agreement to develop pressurised habitat for astronauts ‘significant achievement’ Italy has struck a deal with the US to build the first home for humans on the moon – a move the Italian prime minister, Giorgia Meloni, hailed as a “significant achievement”. The deal between the Italian space agency and Nasa to develop a pressurised habitat on the lunar surface is the first big partnership agreement made by the US space agency since announcing plans earlier this year to build ",
-      "category": "Geopolitics",
-      "region": "Europe",
-      "regions": [
-        "Europe"
-      ],
-      "kind": "news",
-      "url": "https://www.theguardian.com/world/2026/dec/09/italy-build-first-homes-humans-moon-nasa-deal",
-      "published": "2026-12-09T17:07:20Z"
-    },
-    {
       "title": "Watch the moment Diana's iconic 'revenge dress' sells for $5.8m",
       "source": "BBC World",
       "description": "The strapless evening dress was worn by the princess to a dinner in 1994, hours after the then-Prince Charles admitted to an affair during their marriage.",
@@ -488,12 +1118,12 @@
     },
     {
       "title": "Senegal protesters demand easier access to EU visas after migrant boat tragedy",
-      "source": "BBC Africa",
+      "source": "BBC Europe",
       "description": "Protesters called on the Senegalese government to put pressure on the EU to make visa procedures transparent and accessible.",
       "category": "Geopolitics",
-      "region": "Africa",
+      "region": "Europe",
       "regions": [
-        "Africa"
+        "Europe"
       ],
       "kind": "news",
       "url": "https://www.bbc.co.uk/news/articles/crly59jz31y0o?at_medium=RSS&at_campaign=rss",
@@ -582,26 +1212,7 @@
       "published": "2026-12-09T15:40:05Z"
     },
     {
-      "title": "​Fall of the firewall: AfD’s victory in Germany has sent shockwaves across the continent",
-      "source": "The Guardian Europe",
-      "description": "​The far-right gaining power in a German state for the first time since the Nazi era has repercussions far beyond the country’s borders • Don’t get This Is Europe delivered to your inbox? Sign up here In April 1932, Germany elected its first Nazi-led state government after a breakthrough in the region that now makes up Saxony-Anhalt. Little wonder that Tuesday’s ascent to power in Saxony-Anhalt, of the first far-right state premier since the defeat of the Nazis, carried such a chilling echo of h",
-      "category": "Geopolitics",
-      "region": "Europe",
-      "regions": [
-        "Europe"
-      ],
-      "kind": "news",
-      "url": "https://www.theguardian.com/world/2026/dec/09/the-afds-victory-in-germany-has-sent-shockwaves-across-the-continent",
-      "published": "2026-12-09T15:30:42Z",
-      "lat": 51.17,
-      "lon": 10.45,
-      "place": "Germany",
-      "location_precision": "country-centroid",
-      "location_method": "headline-keyword",
-      "location_verified": false
-    },
-    {
-      "title": "How could you get a £10 Christmas bonus?",
+      "title": "Are you eligible for a £10 Christmas bonus?",
       "source": "BBC Business",
       "description": "Nearly 19 million people will receive a small amount of free money from the government in the run-up to Christmas",
       "category": "Economics",
@@ -644,19 +1255,6 @@
       "published": "2026-12-09T14:31:34Z"
     },
     {
-      "title": "European Commission reveals rapid-action trade war tools including ‘kill switch’",
-      "source": "The Guardian Europe",
-      "description": "Diversify EU proposals will restrict access to markets if necessary and ‘act in advance’ to stop trade dependencies Business live – latest updates The European Commission has revealed a set of rapid-action measures to protect the bloc in a trade war, including a “kill switch” to restrict access to European markets and counter aggressive moves from rivals. The sweeping Diversify EU plan announced on Wednesday proposes a range of tools to protect EU industries such as imposing tariffs and quotas o",
-      "category": "Economics",
-      "region": "Europe",
-      "regions": [
-        "Europe"
-      ],
-      "kind": "news",
-      "url": "https://www.theguardian.com/business/2026/dec/09/european-commission-reveals-rapid-action-trade-war-tools-including-kill-switch",
-      "published": "2026-12-09T14:30:21Z"
-    },
-    {
       "title": "Flights cancelled across Japan after outage hits travel software firm Amadeus",
       "source": "BBC World",
       "description": "Some 14,000 travellers in Japan's airports were affected by outages linked to the aviation services provider.",
@@ -674,30 +1272,6 @@
       "location_precision": "country-centroid",
       "location_method": "headline-keyword",
       "location_verified": false
-    },
-    {
-      "title": "'Please keep the secrets of Avengers: Doomsday', directors tell fans",
-      "source": "BBC Americas",
-      "description": "The Russo brothers ask fans to not to spoil the latest film in the Marvel Cinematic Universe.",
-      "category": "Geopolitics",
-      "region": "Americas",
-      "regions": [
-        "Americas"
-      ],
-      "kind": "news",
-      "url": "https://www.bbc.co.uk/news/articles/c3x291kjrwqpo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-09T14:13:06Z"
-    },
-    {
-      "title": "My Brilliant Career and Tenzing lead 2027 Aacta award nominations",
-      "source": "The Guardian World",
-      "description": "Netflix miniseries based on Miles Franklin classic lands 16 nominations, while Tom Hiddleston drama and horror movie Leviticus dominate film categories Get our weekend culture and lifestyle email Netflix’s adaptation of Miles Franklin’s My Brilliant Career has picked up 16 nominations at the 2027 Australian Academy of Cinema and Television Arts (Aacta) awards, scoring the most nods across all the television categories this year. Mountaineering biopic Tenzing , directed by Australian Jennifer Pee",
-      "category": "Geopolitics",
-      "region": "all",
-      "regions": [],
-      "kind": "news",
-      "url": "https://www.theguardian.com/tv-and-radio/2026/dec/10/aacta-award-nominations-my-brilliant-career-tenzing-2027",
-      "published": "2026-12-09T14:01:40Z"
     },
     {
       "title": "Iranian man denies spying on UK Foreign Office staff",
@@ -804,7 +1378,7 @@
     },
     {
       "title": "They exposed alleged corruption, now two Nigerian journalists face prison",
-      "source": "BBC World",
+      "source": "BBC Africa",
       "description": "The two journalists initially faced 12 charges, including criminal defamation and conspiracy but prosecutors dropped seven after the defence challenged them.",
       "category": "Defence",
       "region": "Africa",
@@ -814,6 +1388,34 @@
       "kind": "news",
       "url": "https://www.bbc.co.uk/news/articles/c6grepy1xyxxo?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-09T12:16:54Z"
+    },
+    {
+      "title": "World News in Brief: $2 billion appeal for Myanmar, Blue Nile displacement doubles in Sudan, pregnant women at risk in Yemen",
+      "source": "UN News",
+      "description": "The UN and partners launched a $2 billion appeal to provide life-saving assistance and protection to 11.1 million people in Myanmar in 2027.",
+      "category": "Humanitarian",
+      "region": "Middle East",
+      "regions": [
+        "Middle East",
+        "Asia-Pacific",
+        "Africa"
+      ],
+      "kind": "news",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168971",
+      "published": "2026-12-09T12:00:00Z"
+    },
+    {
+      "title": "Humanitarian truce needed in DRC to contain Ebola, WHO warns",
+      "source": "UN News",
+      "description": "At a UN Security Council meeting on Wednesday, the head of the World Health Organization called for a six-month humanitarian truce in the Democratic Republic of Congo (DRC) to allow health teams to contain the deadly Ebola epidemic.",
+      "category": "Humanitarian",
+      "region": "Africa",
+      "regions": [
+        "Africa"
+      ],
+      "kind": "news",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168970",
+      "published": "2026-12-09T12:00:00Z"
     },
     {
       "title": "Civilian harm in Ukraine at highest level since early 2022, new report finds",
@@ -894,7 +1496,7 @@
     {
       "title": "‘Highly likely’ Iran was behind cyber-attack on UK firm, says security minister",
       "source": "The Guardian World",
-      "description": "Dan Jarvis says state actors probably carried out global campaign in July that reportedly hit British power plant UK politics live – latest updates Iran was probably behind a cyber-attack that hit a UK company in July as part of an international hacking campaign against “industrial devices”, the British government has confirmed. Dan Jarvis, the UK security minister, said it was “highly likely” that the Iranian state carried out attacks against the equipment and that a British business was affect",
+      "description": "Dan Jarvis says state actors probably carried out global campaign in July that reportedly hit British power plant Iran was probably behind a cyber-attack that hit a UK company in July as part of an international hacking campaign against “industrial devices”, the British government has confirmed. Dan Jarvis, the UK security minister, said it was “highly likely” that the Iranian state carried out attacks against the equipment and that a British business was affected. Continue reading...",
       "category": "Cyber",
       "region": "Middle East",
       "regions": [
@@ -936,19 +1538,6 @@
       "published": "2026-12-09T11:17:27Z"
     },
     {
-      "title": "TikTok first company to be fined under Australia's social media ban",
-      "source": "BBC World",
-      "description": "The company is fined £184,000 after the government accuses it of breaching restrictions for under-16s.",
-      "category": "Geopolitics",
-      "region": "Asia-Pacific",
-      "regions": [
-        "Asia-Pacific"
-      ],
-      "kind": "news",
-      "url": "https://www.bbc.co.uk/news/articles/c64gn0jqnp09o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-09T11:01:36Z"
-    },
-    {
       "title": "Experts alarmed over Harvard manager’s ‘propaganda’ role for Rwanda-backed rebel movement",
       "source": "The Guardian World",
       "description": "Bojana Coulibaly’s activities championing Rwanda-backed M23, which is accused of war crimes in the Democratic Republic of the Congo, drew concerns for years. Harvard said she has left the university This story was supported by the Pulitzer Center . Harvard University has for years been warned by experts that one of its managers has used social media and other outlets to champion a sanctioned rebel movement that is backed by Rwanda and accused of war crimes in the eastern Democratic Republic of t",
@@ -963,11 +1552,12 @@
     },
     {
       "title": "Former premier calls on world to prevent Sudan becoming failed state ‘worse than Somalia’",
-      "source": "The Guardian World",
+      "source": "The Guardian Middle East",
       "description": "Abdalla Hamdok, ousted in 2021 coup, highlights risk of a state collapse, warning ‘all the world has experienced from terrorists before would be a drop in the ocean’ The former prime minister of Sudan has called for international leaders to focus attention on ending the war in their own national interests, warning that the country faces becoming a global security risk as a “failed state”. Abdalla Hamdok, who was ousted from office in a 2021 coup d’état , attacked all sides in the country’s war a",
       "category": "Geopolitics",
-      "region": "Africa",
+      "region": "Middle East",
       "regions": [
+        "Middle East",
         "Africa"
       ],
       "kind": "news",
@@ -1024,17 +1614,6 @@
       "location_verified": false
     },
     {
-      "title": "Global carbon emissions from fossil fuel companies hit record high last year, data shows",
-      "source": "The Guardian Environment",
-      "description": "Emissions from burning and producing gas had risen by more than 10% since 2015 and coal use also grew, study finds Global carbon emissions from fossil fuel majors were the highest ever recorded last year, new data has shown, with emissions from burning and producing gas rising by more than 10% since 2015 and the use of coal also rising. Gas has been touted as a “transition fuel”, while the world moves away from coal, which has higher emissions. But according to data published on Wednesday by the",
-      "category": "Disasters",
-      "region": "all",
-      "regions": [],
-      "kind": "news",
-      "url": "https://www.theguardian.com/environment/2026/dec/09/carbon-emissions-hit-record-high-2025-coal-gas",
-      "published": "2026-12-09T10:00:38Z"
-    },
-    {
       "title": "Tutu review – absorbing and revealing portrait of anti-apartheid hero’s long struggle",
       "source": "The Guardian Africa",
       "description": "Documentary film shows how the charismatic priest and campaigner took on the near-impossible task of reconciling a new South Africa The hugely eventful and consequential political career of the anti-apartheid campaigner and Nobel peace prize winner Archbishop Desmond Tutu is the subject of this documentary study from director Sam Pollard, beginning with his early years as a young Anglican priest in London in the 60s and 70s. (How very humbling for those of us in Britain, who think of that time a",
@@ -1074,19 +1653,6 @@
       "published": "2026-12-09T09:31:05Z"
     },
     {
-      "title": "Changes to Australia’s building code could lead to hotter homes and higher bills, housing advocates warn",
-      "source": "The Guardian World",
-      "description": "Proposed changes to energy efficiency and accessibility rules to speed up new housing builds could hit renters hardest Get our daily political email , free app or daily news podcast Labor’s plans to wind back energy and accessibility regulations for Australia’s housing stock would benefit developer profit margins and leave renters worse off in extreme weather, campaigners have warned. The Albanese government is preparing to begin consultation on changes to the National Construction Code (NCC) as",
-      "category": "Geopolitics",
-      "region": "Asia-Pacific",
-      "regions": [
-        "Asia-Pacific"
-      ],
-      "kind": "news",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/09/building-code-ncc-changes-energy-efficiency-disability-access-australia",
-      "published": "2026-12-09T09:25:32Z"
-    },
-    {
       "title": "South Sudan candidate wants to pay presidential nomination fee in cows",
       "source": "BBC Africa",
       "description": "Independent candidate Tijwog Agwet asked the poll agency to reduce the nomination fees or accept cows instead.",
@@ -1117,30 +1683,6 @@
       "kind": "news",
       "url": "https://www.bbc.co.uk/news/articles/cmx2xl14p1kpo?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-09T07:50:31Z"
-    },
-    {
-      "title": "‘People are desperate for truth-telling’: Labor figures urge Albanese to stand by Uluru pledge",
-      "source": "The Guardian World",
-      "description": "Exclusive: Linda Burney says ‘there is absolutely a place’ for truth-telling process despite failure of voice referendum Get our daily political email , free app or daily news podcast The former minister Linda Burney says Labor should pursue a truth-telling process with Indigenous Australians , saying “there is absolutely a place” for it despite the failure of the voice referendum, as the government faces growing internal pressure to stand by its commitment to the Uluru statement from the heart.",
-      "category": "Geopolitics",
-      "region": "all",
-      "regions": [],
-      "kind": "news",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/09/truth-telling-indigenous-australians-linda-burney-albanese-voice-to-parliament-ntwnfb",
-      "published": "2026-12-09T07:19:04Z"
-    },
-    {
-      "title": "NAB internet banking access being restored after customers locked out of online accounts",
-      "source": "The Guardian World",
-      "description": "Customers initially told internet banking unavailable on Wednesday night, while banking app appeared to also not be working Get our breaking news email , free app or daily news podcast National Australia Bank (NAB) online banking and app services are being gradually restored after an outage lasting for a number of hours, leaving customers unable to access their accounts. Users first reported issues shortly after 4pm AEDT on Wednesday, according to the network outage monitoring website Downdetect",
-      "category": "Geopolitics",
-      "region": "Asia-Pacific",
-      "regions": [
-        "Asia-Pacific"
-      ],
-      "kind": "news",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/09/nab-customers-locked-out-of-online-accounts-as-internet-banking-goes-offline",
-      "published": "2026-12-09T07:13:24Z"
     },
     {
       "title": "The row about ‘new homes v wildlife’ was bogus. Now I see it was about datacentres all along | George Monbiot",
@@ -1176,17 +1718,6 @@
       "kind": "news",
       "url": "https://www.theguardian.com/world/2026/dec/09/elephants-deployed-as-part-of-massive-hunt-for-man-eating-tiger-that-escaped-zoo-in-india",
       "published": "2026-12-09T06:37:56Z"
-    },
-    {
-      "title": "Could climate change push up sugar prices?",
-      "source": "BBC Business",
-      "description": "Slough sugar factory warns climate change could drive up prices.",
-      "category": "Economics",
-      "region": "all",
-      "regions": [],
-      "kind": "news",
-      "url": "https://www.bbc.co.uk/news/articles/cj4gndlx5e7wo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-09T06:25:53Z"
     },
     {
       "title": "'No timeline' for return of online shopping at Australia's largest supermarket after cyber-attack",
@@ -1248,9 +1779,9 @@
     },
     {
       "title": "‘Extremist’ Polish group accused of ‘witch-hunt’ against abortion and LGBTQ rights groups in Africa",
-      "source": "The Guardian World",
+      "source": "The Guardian Global Development",
       "description": "As it opens an office in Tanzania, Ordo Iuris has issued a ‘hitlist’ survey asking for names of rights organisations across 32 African countries An “extremist” legal organisation from Europe has registered a branch in Tanzania, joining a growing movement of religious conservative groups from the west looking to influence lawmakers across the African continent. As one of its first activities, Ordo Iuris, a Polish thinktank that campaigns against abortion, same-sex relationships and divorce, sent ",
-      "category": "Geopolitics",
+      "category": "Humanitarian",
       "region": "Europe",
       "regions": [
         "Europe",
@@ -1259,32 +1790,6 @@
       "kind": "news",
       "url": "https://www.theguardian.com/global-development/2026/dec/09/polish-religious-conservative-africa-tanzania-ordo-iuris-lgbtq-abortion-sexual-reproductive-rights",
       "published": "2026-12-09T06:00:03Z"
-    },
-    {
-      "title": "Collapse of vital Atlantic current is ‘existential threat’, says Iceland’s climate minister",
-      "source": "The Guardian Environment",
-      "description": "Other governments urged to take risk of weakening Amoc seriously as it would ‘hit almost everything we depend on’ The collapse of the key Atlantic current that warms western Europe is an “existential threat” that would “hit almost everything we depend on”, Iceland’s climate minister has said, urging other governments to seriously reckon with its effects. Brutal cold would grip western Europe in winter months if the Atlantic meridional overturning circulation (Amoc) were to shut down , with Icela",
-      "category": "Disasters",
-      "region": "Europe",
-      "regions": [
-        "Europe"
-      ],
-      "kind": "news",
-      "url": "https://www.theguardian.com/environment/2026/dec/09/collapse-atlantic-current-amoc-existential-threat-iceland-climate",
-      "published": "2026-12-09T06:00:02Z"
-    },
-    {
-      "title": "UN warns drug money is fuelling violence across Africa",
-      "source": "BBC Africa",
-      "description": "UN official warns drugs trade in Africa has risen 20-fold in a decade and continues to finance instability.",
-      "category": "Economics",
-      "region": "Africa",
-      "regions": [
-        "Africa"
-      ],
-      "kind": "news",
-      "url": "https://www.bbc.co.uk/news/articles/cmkgdpk822yko?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-09T05:58:34Z"
     },
     {
       "title": "Nurses, rescuers and a librarian: Tracing the dozens killed in a Russian attack in Ukraine",
@@ -1315,19 +1820,6 @@
       "kind": "news",
       "url": "https://www.theguardian.com/world/2026/dec/09/havana-syndrome-house-committee-report-findings-cia",
       "published": "2026-12-09T05:03:03Z"
-    },
-    {
-      "title": "UK climate adviser says she has ‘real worry’ ministers will weaken pledges",
-      "source": "The Guardian Environment",
-      "description": "Julia King says Britain must show global leadership, as CCC says Scottish government failing to act quickly enough on extreme weather ​A leading member of the UK’s climate advisory body has a “real worry” that ministers could start watering down their climate pledges and cut funding for net zero policies. Julia King, the chair of the Climate Change Committee’s adaptation group, said there was “a concern nationally about potential backsliding”, with ministers softening the UK’s targets for phasin",
-      "category": "Disasters",
-      "region": "Europe",
-      "regions": [
-        "Europe"
-      ],
-      "kind": "news",
-      "url": "https://www.theguardian.com/environment/2026/dec/09/uk-climate-adviser-says-she-has-real-worry-ministers-will-weaken-pledges",
-      "published": "2026-12-09T05:00:04Z"
     },
     {
       "title": "Afghan women cannot be seen, heard or even named | Zahra Nader",
@@ -1630,25 +2122,6 @@
       "published": "2026-12-08T20:07:00Z"
     },
     {
-      "title": "Chinese CEO accused of diverting AI chips to China on behalf of Megaspeed",
-      "source": "The Guardian World",
-      "description": "DoJ charges three people of conspiring to illegally divert computer servers featuring Nvidia’s technology to China The US Department of Justice announced charges on Tuesday against three people it accused of conspiring to illegally divert computer servers to China that featured Nvidia’s technology. One of the men charged, a Chinese executive, was allegedly working on behalf of Megaspeed, the Singapore-based company caught up in the affair of the Nvidia CEO, Jensen Huang, with a suspected Chinese",
-      "category": "Geopolitics",
-      "region": "Asia-Pacific",
-      "regions": [
-        "Asia-Pacific"
-      ],
-      "kind": "news",
-      "url": "https://www.theguardian.com/technology/2026/dec/08/chinese-ceo-accused-of-diverting-ai-chips-to-china",
-      "published": "2026-12-08T20:05:39Z",
-      "lat": 35.86,
-      "lon": 104.2,
-      "place": "China",
-      "location_precision": "country-centroid",
-      "location_method": "headline-keyword",
-      "location_verified": false
-    },
-    {
       "title": "John Healey on mission to resolve scotch whisky tariff row on visit to India",
       "source": "The Guardian Asia",
       "description": "Dispute threatens to derail flagship trade deal between both nations, with Delhi refusing to lower tariffs on spirit John Healey is heading to India amid a furious row over how scotch whisky is treated in the flagship trade deal between the two countries, with Delhi agreeing to release seized alcohol held at customs but not reducing tariffs. The chancellor is leading a business delegation to trumpet and cement economic ties between the two nations this week. Continue reading...",
@@ -1836,19 +2309,6 @@
       "published": "2026-12-08T17:14:28Z"
     },
     {
-      "title": "Carney’s Liberals lose seat over climate crisis amid Canadian byelection gains",
-      "source": "The Guardian World",
-      "description": "Prime minister strengthens grip on power by gaining two federal districts despite surprise loss in Montreal Mark Carney ’s Liberal government has increased its parliamentary majority after a series of byelections in Canada but also lost a previously safe district that progressives said indicated the prime minister’s honeymoon with voters “is over”. The results of the six federal byelections on Monday broadly affirmed the Liberals as Canada’s dominant party, nearly two years after Carney replaced",
-      "category": "Geopolitics",
-      "region": "Americas",
-      "regions": [
-        "Americas"
-      ],
-      "kind": "news",
-      "url": "https://www.theguardian.com/world/2026/dec/08/mark-carney-liberals-canadian-byelections",
-      "published": "2026-12-08T16:52:36Z"
-    },
-    {
       "title": "Ethiopian athlete Frehiwot Gesese found killed at home",
       "source": "BBC World",
       "description": "Gesese, 20, rose to national prominence in 2024 when she won bronze in the 3,000m steeplechase at the World Athletics Under-20 Championships in Peru.",
@@ -1891,17 +2351,6 @@
       "kind": "news",
       "url": "https://www.bbc.co.uk/news/articles/c699ekxd7kpzo?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-08T15:47:05Z"
-    },
-    {
-      "title": "Audi clashes with unions over plans to cut 12,500 jobs to compete with rivals",
-      "source": "The Guardian World",
-      "description": "Volkswagen-owned carmaker says proposed job cuts are needed as its ‘economic survival and future are at stake’ Audi has been plunged into a battle with staff unions after announcing it wants to cut 12,500 jobs as part of 100,000 reductions being made by Volkswagen as it attempts to compete with Chinese rivals. The proposed job cuts at the Volkswagen-owned carmaker, labelled “Operation Axe” by unions, are in addition to a 7,500 reduction in the workforce agreed with staff representatives in 2025.",
-      "category": "Economics",
-      "region": "all",
-      "regions": [],
-      "kind": "news",
-      "url": "https://www.theguardian.com/business/2026/dec/08/audi-unions-carmaker-job-cuts-china-rivals",
-      "published": "2026-12-08T15:27:35Z"
     },
     {
       "title": "First far-right politician elected as German state premier since Nazi era – video",
@@ -1974,7 +2423,7 @@
     },
     {
       "title": "Husband named as suspect in death of Ethiopian athlete Firehiwot Gesese",
-      "source": "The Guardian World",
+      "source": "The Guardian Africa",
       "description": "Firehiwot, 20, found dead at home in Addis Ababa is latest in string of murders involving east African female runners The Ethiopian athlete Firehiwot Gesese has been found dead at her home and her husband has been named as a suspect in the case. Firehiwot, a 20-year-old steeplechaser, was found at her house in the capital, Addis Ababa, on Sunday. Her husband, Getahun Eshetu, had taken his own life and was a suspect in her death, a senior police official told Reuters. Reuters contributed to this ",
       "category": "Geopolitics",
       "region": "Africa",
@@ -2012,7 +2461,7 @@
     },
     {
       "title": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
-      "source": "BBC World",
+      "source": "BBC Europe",
       "description": "The move is intended to pressure Democrats and Republicans to come to an agreement on a budget by the 11 December deadline.",
       "category": "Humanitarian",
       "region": "Europe",
@@ -2188,7 +2637,7 @@
     },
     {
       "title": "Retail giant Woolworths and Australia Post hit by suspected cyber-attacks",
-      "source": "BBC World",
+      "source": "BBC Business",
       "description": "The data of more than five million people have also been compromised in a separate cyber-attack, Australia's postal service says.",
       "category": "Cyber",
       "region": "Asia-Pacific",
@@ -2256,32 +2705,6 @@
       "location_verified": false
     },
     {
-      "title": "My father was being framed for murder. The police couldn’t find him – so they threw me into a cell instead",
-      "source": "The Guardian Asia",
-      "description": "Seventeen-year-old Nawaz Hanif was in Kashmir for a family holiday when a man was shot dead and fingers were pointed at his blameless father. It was the beginning of a four-year ordeal Nawaz Hanif hadn’t heard a gunshot in real life before, but he recognised the sound immediately. In the dimly lit courtyard outside his family home in Pakistan-administered Kashmir, where a power cut had once again plunged the city into darkness, Hanif and his teenage relatives ducked for cover. Smoke wafted up fr",
-      "category": "Geopolitics",
-      "region": "Asia-Pacific",
-      "regions": [
-        "Asia-Pacific"
-      ],
-      "kind": "news",
-      "url": "https://www.theguardian.com/lifeandstyle/2026/dec/08/my-father-was-being-framed-for-the-police-couldnt-find-him-so-they-threw-me-into-a-cell-instead",
-      "published": "2026-12-08T10:00:56Z"
-    },
-    {
-      "title": "Kenya court declares $2.5bn US health deal unconstitutional",
-      "source": "BBC World",
-      "description": "The court found the Kenyan government in breach of public participation and data protection rules.",
-      "category": "Geopolitics",
-      "region": "Africa",
-      "regions": [
-        "Africa"
-      ],
-      "kind": "news",
-      "url": "https://www.bbc.co.uk/news/articles/cmdx1p9z4n3ko?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-08T09:21:13Z"
-    },
-    {
       "title": "NewJeans to return as duo after bruising battle with record label",
       "source": "BBC Asia",
       "description": "Only two of the original five members will release a new album as NewJeans, the record label Ador said.",
@@ -2293,17 +2716,6 @@
       "kind": "news",
       "url": "https://www.bbc.co.uk/news/articles/cmq5vpdw4ne9o?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-08T09:07:06Z"
-    },
-    {
-      "title": "We earn $290,000 - how our seesaw marriage has helped our careers",
-      "source": "BBC World",
-      "description": "So-called \"seesaw marriages\" see partners toggle who can focus entirely on their job ambitions.",
-      "category": "Geopolitics",
-      "region": "all",
-      "regions": [],
-      "kind": "news",
-      "url": "https://www.bbc.co.uk/news/articles/cwp837n1v3yvo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-08T08:53:27Z"
     },
     {
       "title": "Speed merchant Mbaye only getting started at Villa",
@@ -2324,17 +2736,6 @@
       "location_precision": "city-reference",
       "location_method": "description-lead-keyword",
       "location_verified": false
-    },
-    {
-      "title": "Zimbabwe brings home remains of 12 ancestors from UK",
-      "source": "BBC World",
-      "description": "Officials are examining historic records and consulting traditional leaders to identify the remains.",
-      "category": "Geopolitics",
-      "region": "all",
-      "regions": [],
-      "kind": "news",
-      "url": "https://www.bbc.co.uk/news/articles/cv4gn0zj4zelo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-08T08:09:19Z"
     },
     {
       "title": "Tax the rich, fund schools and invest in clean energy – what Guardian readers want from Andy Burnham’s 10-year plan",
@@ -2359,19 +2760,6 @@
       "kind": "news",
       "url": "https://www.theguardian.com/world/2026/dec/07/this-is-india-narendra-modi-hindu-delimitation-electoral-changes",
       "published": "2026-12-08T07:30:53Z"
-    },
-    {
-      "title": "Australian man accused of murdering Thai teenager found in suitcase claims ‘she tried to kill me’ as trial begins",
-      "source": "The Guardian Asia",
-      "description": "Simon Peter Carman has pleaded not guilty to the murder of Tunchanok Donhomla, 17, whose naked body was found in a large black suitcase in Pattaya An Australian man accused of murdering a Thai teenager before cramming her body inside a suitcase has told a court as his trial got under way the girl “was trying to kill me”. Perth man Simon Peter Carman has pleaded not guilty to the premeditated murder of Tunchanok Donhomla in late June in Pattaya, a coastal city about 150km southeast of Bangkok kno",
-      "category": "Geopolitics",
-      "region": "Asia-Pacific",
-      "regions": [
-        "Asia-Pacific"
-      ],
-      "kind": "news",
-      "url": "https://www.theguardian.com/world/2026/dec/08/australian-man-simon-peter-carman-suitcase-murder-trial-thai-teenager-tunchanok-donhomla-ntwnfb",
-      "published": "2026-12-08T07:03:55Z"
     },
     {
       "title": "From Swansea to Sweden - the Cinderella story of a Welsh woman who became a Nordic princess",
@@ -2499,19 +2887,6 @@
       "published": "2026-12-08T05:00:50Z"
     },
     {
-      "title": "‘Please don’t get angry’: South Korea’s banks struggle to keep up with demand for free calendars",
-      "source": "The Guardian World",
-      "description": "Cherished as a symbol of good fortune, the freebie is being seized from the walls of bank branches and even resold online South Korean bank branches have begun taping apologetic notices to their doors after running out of the free new-year calendars that many customers believe will bring them wealth. “We have no calendars. We really don’t have any”, read a sign posted on Monday at a branch of NH NongHyup in Incheon, about 30km west of Seoul. “Please don’t get angry.” Continue reading...",
-      "category": "Geopolitics",
-      "region": "Asia-Pacific",
-      "regions": [
-        "Asia-Pacific"
-      ],
-      "kind": "news",
-      "url": "https://www.theguardian.com/world/2026/dec/08/south-korea-banks-free-calendars",
-      "published": "2026-12-08T04:47:01Z"
-    },
-    {
       "title": "North Koreans told to use app to donate for warships",
       "source": "BBC World",
       "description": "North Korea officially ended its tax system in 1974, but the government imposes fundraising contributions, reports say.",
@@ -2525,46 +2900,8 @@
       "published": "2026-12-08T04:19:33Z"
     },
     {
-      "title": "Israel’s anti-Netanyahu government takes shape – podcast",
-      "source": "The Guardian Middle East",
-      "description": "Gadi Eisenkot has finally managed to cobble together a coalition to form a government. What does it mean for Israel – and Palestinians? Julian Borger reports. For weeks Israel has been in a state of political suspension. The bitterly fought election of October returned no clear winner. Since then, political newcomer Gadi Eisenkot has been desperately trying to pull together an alliance from across the political spectrum to force Benjamin Netanyahu from power. He had until Sunday night to make a ",
-      "category": "Geopolitics",
-      "region": "Middle East",
-      "regions": [
-        "Middle East"
-      ],
-      "kind": "podcast",
-      "url": "https://www.theguardian.com/news/audio/2026/dec/08/israels-anti-netanyahu-government-takes-shape-podcast",
-      "published": "2026-12-08T03:00:47Z",
-      "lat": 31.05,
-      "lon": 34.85,
-      "place": "Israel",
-      "location_precision": "country-centroid",
-      "location_method": "headline-keyword",
-      "location_verified": false
-    },
-    {
-      "title": "Houthis strike Riyadh’s Al Faisaliah Tower and power plant on Saudi resort island",
-      "source": "The Guardian Middle East",
-      "description": "Iran-backed rebel group claims Saudi airstrikes in Yemen kill nine a day after the attack on landmark Riyadh skyscraper Yemen’s Houthis on Sunday struck a landmark skyscraper in Saudi Arabia’s capital and a power plant on the kingdom’s Farasan Island in the Red Sea, officials said, escalating tensions in the latest front in the Iran war. Houthi official media said Saudi Arabia responded with a wave of attacks on Monday, killing two restaurant workers in a dawn air raid on a market in Yemen’s cap",
-      "category": "Defence",
-      "region": "Middle East",
-      "regions": [
-        "Middle East"
-      ],
-      "kind": "news",
-      "url": "https://www.theguardian.com/world/2026/dec/07/houthis-drone-strike-al-faisaliah-tower-riyadh-farasan-island-power-plant-saudi-arabia",
-      "published": "2026-12-08T02:59:17Z",
-      "lat": 24.71,
-      "lon": 46.68,
-      "place": "Riyadh",
-      "location_precision": "city-reference",
-      "location_method": "headline-keyword",
-      "location_verified": false
-    },
-    {
       "title": "Can Nigeria's opposition unite to stop Tinubu from winning a second term?",
-      "source": "BBC World",
+      "source": "BBC Africa",
       "description": "The biggest obstacle facing the opposition coalition is deciding which candidate should emerge as its flagbearer.",
       "category": "Geopolitics",
       "region": "Africa",
@@ -2577,7 +2914,7 @@
     },
     {
       "title": "Indigenous deaths in custody jump to record level in Australia",
-      "source": "BBC World",
+      "source": "BBC Asia",
       "description": "Overall deaths in custody jumped by 30 per cent to 147, the highest number since records began in 1979-80.",
       "category": "Geopolitics",
       "region": "Asia-Pacific",
@@ -2589,25 +2926,6 @@
       "published": "2026-12-08T02:28:45Z"
     },
     {
-      "title": "Moment French billionaire is slapped in the face as he arrives at court",
-      "source": "BBC Business",
-      "description": "French billionaire Vincent Bolloré was hit in the face by a bystander, as he entered a court in Paris to stand trial on corruption and breach of trust charges.",
-      "category": "Economics",
-      "region": "Europe",
-      "regions": [
-        "Europe"
-      ],
-      "kind": "news",
-      "url": "https://www.bbc.co.uk/news/videos/cx24e80149deo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-08T02:05:35Z",
-      "lat": 48.86,
-      "lon": 2.35,
-      "place": "Paris",
-      "location_precision": "city-reference",
-      "location_method": "description-lead-keyword",
-      "location_verified": false
-    },
-    {
       "title": "More than 10,000 homes built on flood-risk land this year",
       "source": "BBC Business",
       "description": "Thousands of new homes have been built on flood zones this year, analysis by Ordnance Survey finds.",
@@ -2617,20 +2935,6 @@
       "kind": "news",
       "url": "https://www.bbc.co.uk/news/articles/c6eq41p88n0eo?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-08T01:30:12Z"
-    },
-    {
-      "title": "'We cannot accept this' - Cousin of NYC subway attack victim decries assault",
-      "source": "BBC Americas",
-      "description": "Liang Jie Cai, a 42-year-old chef and Chinese immigrant, was travelling home from work on 25 November when he was attacked by three young people on the train and platform.",
-      "category": "Geopolitics",
-      "region": "Americas",
-      "regions": [
-        "Americas",
-        "Asia-Pacific"
-      ],
-      "kind": "news",
-      "url": "https://www.bbc.co.uk/news/videos/c6742vk2q898o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-08T01:13:37Z"
     },
     {
       "title": "Foreign investors return to India but its economy faces fresh challenges",
@@ -2683,28 +2987,6 @@
       "published": "2026-12-07T22:21:01Z"
     },
     {
-      "title": "Nasa publishes first images of the Universe from new space telescope",
-      "source": "BBC World",
-      "description": "Take a look at the first photos captured by Nasa's super-powerful Nancy Grace Roman telescope of our Universe.",
-      "category": "Geopolitics",
-      "region": "all",
-      "regions": [],
-      "kind": "news",
-      "url": "https://www.bbc.co.uk/news/articles/cq782zn2p104o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-07T21:42:06Z"
-    },
-    {
-      "title": "Nvidia shares fall further as Huang's affair delays financial filing",
-      "source": "BBC Business",
-      "description": "Nvidia said it found \"material weaknesses\" in its internal controls over financial reporting related to Huang's affair.",
-      "category": "Economics",
-      "region": "all",
-      "regions": [],
-      "kind": "news",
-      "url": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-07T21:16:30Z"
-    },
-    {
       "title": "Roy May obituary",
       "source": "The Guardian Africa",
       "description": "My friend Roy May, who has died aged 88, was emeritus professor of African politics at Coventry University, where he was a popular figure, known for his dedication to students and sense of humour as well as his research. With his colleague Oliver Furley, Roy co-edited three collections: Peacekeeping in Africa (1998), African Interventionist States (2001) and Ending Africa’s Wars: Progressing to Peace (2006). Unlike many of the UK’s Africanists, Roy was interested in the study of Francophone Afri",
@@ -2732,7 +3014,7 @@
     },
     {
       "title": "Israel is on the verge of a new government. What next?",
-      "source": "BBC World",
+      "source": "BBC Middle East",
       "description": "Gadi Eisenkot says he is ready to form the next government, but there are still a number of hurdles to clear.",
       "category": "Geopolitics",
       "region": "Middle East",
@@ -2780,44 +3062,6 @@
       "location_verified": false
     },
     {
-      "title": "Severe weather in Gaza damages more than 100,000 tents sheltering displaced Palestinians",
-      "source": "The Guardian Middle East",
-      "description": "Hundreds of thousands affected as local authorities declare more than 1,000 camps disaster areas Gaza has been hit by the most severe weather yet this winter, with high winds and heavy rain flooding or damaging the homes of hundreds of thousands of displaced Palestinians. Local authorities have declared more than 1,000 displacement sites disaster areas, with at least 103,600 tents flooded or damaged in recent days. Continue reading...",
-      "category": "Humanitarian",
-      "region": "Middle East",
-      "regions": [
-        "Middle East"
-      ],
-      "kind": "news",
-      "url": "https://www.theguardian.com/world/2026/dec/07/gaza-severe-weather-flooding-displaced-palestinians-tents",
-      "published": "2026-12-07T18:07:21Z",
-      "lat": 31.5,
-      "lon": 34.47,
-      "place": "Gaza",
-      "location_precision": "city-reference",
-      "location_method": "headline-keyword",
-      "location_verified": false
-    },
-    {
-      "title": "NAZA directors: why we are making Gaza film available to all – The Latest",
-      "source": "The Guardian Middle East",
-      "description": "After being seen by more than 1.6 million people in cinemas across the world, NAZA, the award-winning documentary about the technological systems behind Israel’s mass killing of Palestinian civilians in Gaza, is now free to stream on the Guardian website. The Oscar-winning filmmakers Yuval Abraham and Rachel Szor join Michael Safi to discuss why they want to ensure as many people as possible can access the film and how they hope it will draw attention to the killing in Gaza Continue reading...",
-      "category": "Geopolitics",
-      "region": "Middle East",
-      "regions": [
-        "Middle East"
-      ],
-      "kind": "news",
-      "url": "https://www.theguardian.com/film/video/2026/dec/07/naza-directors-why-we-are-making-gaza-film-available-to-all-the-latest",
-      "published": "2026-12-07T17:51:23Z",
-      "lat": 31.5,
-      "lon": 34.47,
-      "place": "Gaza",
-      "location_precision": "city-reference",
-      "location_method": "headline-keyword",
-      "location_verified": false
-    },
-    {
       "title": "Belgian woman escapes prison after swapping places with teenage daughter",
       "source": "BBC Europe",
       "description": "Jessica Lancini swapped clothes and places with her teenage daughter on Sunday in order to escape prison in Belgium.",
@@ -2831,21 +3075,8 @@
       "published": "2026-12-07T17:32:07Z"
     },
     {
-      "title": "Pilot who dropped leaflets over Cuba reportedly missing after crash in Florida",
-      "source": "The Guardian World",
-      "description": "Canadian pilot Steven Mylrea, 37, appeared to be active on social media after reported plane crash in the Everglades A Canadian pilot who recently dropped leaflets over Cuba’s capital while flying a small plane on Friday is said to be missing after a crash in the Florida Everglades during a separate trip. However, in an unusual twist, a social media profile linked to the missing pilot, 37-year-old Steven Mylrea, appeared to be active after the reported crash. Continue reading...",
-      "category": "Geopolitics",
-      "region": "Americas",
-      "regions": [
-        "Americas"
-      ],
-      "kind": "news",
-      "url": "https://www.theguardian.com/us-news/2026/dec/07/pilot-leaflets-cuba-missing-florida",
-      "published": "2026-12-07T17:22:04Z"
-    },
-    {
       "title": "Belgian murderer swaps clothes with daughter to escape prison",
-      "source": "BBC World",
+      "source": "BBC Europe",
       "description": "Jessica Lancini was serving 30 years in prison near Brussels for the murder of her ex-husband in 2019.",
       "category": "Geopolitics",
       "region": "Europe",
@@ -2872,38 +3103,6 @@
       "kind": "news",
       "url": "https://www.bbc.co.uk/news/articles/cmq5v9qpz638o?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-07T14:50:45Z"
-    },
-    {
-      "title": "Zelensky comes to UK with 'stark warning' on Russia",
-      "source": "BBC Europe",
-      "description": "It comes as Andy Burnham announces a new package of long-range missiles for Ukraine.",
-      "category": "Defence",
-      "region": "Europe",
-      "regions": [
-        "Europe"
-      ],
-      "kind": "news",
-      "url": "https://www.bbc.co.uk/news/videos/ckvg201xz731o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-07T14:46:39Z",
-      "lat": 61.52,
-      "lon": 105.32,
-      "place": "Russia",
-      "location_precision": "country-centroid",
-      "location_method": "headline-keyword",
-      "location_verified": false
-    },
-    {
-      "title": "New stained-glass windows unveiled in Notre-Dame Cathedral",
-      "source": "BBC Europe",
-      "description": "The new windows replace windows from the 1860s, which were undamaged by the 2019 fire that destroyed much of the cathedral.",
-      "category": "Geopolitics",
-      "region": "Europe",
-      "regions": [
-        "Europe"
-      ],
-      "kind": "news",
-      "url": "https://www.bbc.co.uk/news/articles/cmd71jr7p5qzo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-07T13:43:25Z"
     },
     {
       "title": "Eisenkot's plan could make him Israel's next PM - but it's a gamble",
@@ -3093,25 +3292,6 @@
       "published": "2026-12-07T11:51:28Z"
     },
     {
-      "title": "Zelensky warns UK that Russia 'hates you'",
-      "source": "BBC Europe",
-      "description": "During a visit to the UK Ukraine's president says Russia will increase its hybrid attacks and target the financial markets.",
-      "category": "Economics",
-      "region": "Europe",
-      "regions": [
-        "Europe"
-      ],
-      "kind": "news",
-      "url": "https://www.bbc.co.uk/news/articles/crwy4j7yvw4do?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-07T11:38:45Z",
-      "lat": 61.52,
-      "lon": 105.32,
-      "place": "Russia",
-      "location_precision": "country-centroid",
-      "location_method": "headline-keyword",
-      "location_verified": false
-    },
-    {
       "title": "Search for MH370 plane which vanished 12 years ago resumes as families cling to hope",
       "source": "BBC Asia",
       "description": "The Malaysia Airlines jet vanished in 2014, sparking one of the largest search operations in aviation history.",
@@ -3162,17 +3342,6 @@
       "published": "2026-12-07T10:49:32Z"
     },
     {
-      "title": "Warning ticket prices will rise if more budget airlines collapse",
-      "source": "BBC Business",
-      "description": "Airlines are struggling with a deep and sustained rise in fuel costs triggered by the Middle East conflict.",
-      "category": "Economics",
-      "region": "all",
-      "regions": [],
-      "kind": "news",
-      "url": "https://www.bbc.co.uk/news/articles/cklyew7pg22go?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-07T09:09:20Z"
-    },
-    {
       "title": "Norway’s towering ‘queen of the forest’ comes to London for Christmas",
       "source": "The Guardian Environment",
       "description": "Every year Oslo fells a giant spruce for Trafalgar Square. But as bark beetles spread through Europe’s warming forests, how long can the tradition survive? A few steps into Oslomarka forest, fresh snow crunching underfoot, nature offers its own gaudy Christmas decoration: bright red guelder rose berries tangled in the needles of a young Norway spruce, sparkling in the low winter sun. Elk tracks vanish between the conifers. Goldcrests call from the treetops, their high-pitched “tse-tse-tse” barel",
@@ -3190,6 +3359,19 @@
       "location_precision": "city-reference",
       "location_method": "headline-keyword",
       "location_verified": false
+    },
+    {
+      "title": "North Korea calls on its citizens to crowdfund warship construction",
+      "source": "The Guardian Asia",
+      "description": "State TV aired footage of citizens donating to national projects using a smartphone app, as Kim Jong-un pushes to expand the country’s navy North Korea has turned to its citizens to crowdfund the construction of warships, with the country’s state broadcaster airing footage of citizens donating to state projects through a smartphone app, as Pyongyang presses ahead to expand its navy. The footage was aired on North Korean state broadcaster Korean Central Television on 3 December in a programme abo",
+      "category": "Geopolitics",
+      "region": "Asia-Pacific",
+      "regions": [
+        "Asia-Pacific"
+      ],
+      "kind": "news",
+      "url": "https://www.theguardian.com/world/2026/dec/07/north-korea-crowdfunding-warship-construction-smartphone-app-kim-jong-un",
+      "published": "2026-12-07T05:58:28Z"
     },
     {
       "title": "Nothing but highlights: is Power Slap the sport we deserve? – podcast",
@@ -3430,26 +3612,6 @@
       "published": "2026-12-06T08:58:29Z"
     },
     {
-      "title": "UK prosecution of ousted Myanmar ambassador ‘undermines’ ICJ genocide ruling",
-      "source": "The Guardian World",
-      "description": "Ed Miliband urged to drop case against Kyaw Zwar Minn who refused to vacate London residence after backing Aung San Suu Kyi during 2021 military coup The UK’s prosecution of Myanmar’s ousted ambassador “undermines” sanctions and a recent judgment by the world’s highest court that found the south-east Asia country guilty of genocide, a human rights campaigner has warned. The former ambassador is on trial over trespassing charges for refusing to leave a London diplomatic residence in 2021. He was ",
-      "category": "Defence",
-      "region": "Europe",
-      "regions": [
-        "Europe",
-        "Asia-Pacific"
-      ],
-      "kind": "news",
-      "url": "https://www.theguardian.com/world/2026/dec/06/uk-prosecution-ousted-myanmar-ambassador-kyaw-zwar-minn-icj-genocide-ruling",
-      "published": "2026-12-06T07:00:49Z",
-      "lat": 51.51,
-      "lon": -0.13,
-      "place": "London",
-      "location_precision": "city-reference",
-      "location_method": "description-lead-keyword",
-      "location_verified": false
-    },
-    {
       "title": "‘No one feels safe’: doctors at one of Gaza’s last hospitals speak out after deadly attack",
       "source": "The Guardian Global Development",
       "description": "British surgeon Goher Rahbour was among those working at Nasser hospital, which serves half of the territory’s population, when an Israeli airstrike hit in November In the early hours of 12 November, Dr Goher Rahbour, a British doctor two weeks into a volunteer mission in Gaza, was in a rest room on the fourth floor of Nasser hospital when he heard the swoosh of the incoming missiles. “It was this sound that was completely different from the other bomb blasts,” he says. “This was a super-fast mi",
@@ -3593,25 +3755,6 @@
       "published": "2026-12-05T08:54:40Z"
     },
     {
-      "title": "Highway tunnel fire in China kills 26, state media reports",
-      "source": "BBC Asia",
-      "description": "A lorry caught fire inside a highway tunnel in a southern province of China, according to state media.",
-      "category": "Geopolitics",
-      "region": "Asia-Pacific",
-      "regions": [
-        "Asia-Pacific"
-      ],
-      "kind": "news",
-      "url": "https://www.bbc.co.uk/news/articles/cmg46g5657e6o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-05T06:05:38Z",
-      "lat": 35.86,
-      "lon": 104.2,
-      "place": "China",
-      "location_precision": "country-centroid",
-      "location_method": "headline-keyword",
-      "location_verified": false
-    },
-    {
       "title": "The biggest revelations of Jensen Huang's week in Washington",
       "source": "BBC Americas",
       "description": "The Nvidia boss was questioned for many hours by lawmakers in public and private hearings.",
@@ -3694,26 +3837,6 @@
       "published": "2026-12-04T14:46:45Z"
     },
     {
-      "title": "‘A dark chapter in our history’: France returns remains of six Indigenous people kept in ‘human zoo’",
-      "source": "The Guardian Asia",
-      "description": "President Macron calls handover of four men and two women exhibited at Paris amusement park in 19th century an ‘act of truth’ France has returned the remains of six Indigenous people who died while on exhibit at a “human zoo” in 19th-century Paris, in a move that Emmanuel Macron described as confronting “a dark chapter in France’s history”. After 134 years in France, the remains of the four men and two women were handed over at a ceremony at Paris’s Musée de l’Homme. The president described the ",
-      "category": "Geopolitics",
-      "region": "Asia-Pacific",
-      "regions": [
-        "Asia-Pacific",
-        "Europe"
-      ],
-      "kind": "news",
-      "url": "https://www.theguardian.com/world/2026/dec/04/france-returns-remains-indigenous-people-human-zoo-paris",
-      "published": "2026-12-04T13:55:17Z",
-      "lat": 46.6,
-      "lon": 2.21,
-      "place": "France",
-      "location_precision": "country-centroid",
-      "location_method": "headline-keyword",
-      "location_verified": false
-    },
-    {
       "title": "Can a new secretary-general revive the UN?",
       "source": "Chatham House podcasts",
       "description": "The United Nations is in deadlock. Voting for the next secretary-general is frozen, with UN Security Council members threatening vetoes over the front runners. And while all five permanent members of the UN Security Council have expressed support for some form of UN reform, the details remain murky. So, what's next for the UN? Bronwen Maddox discusses the organization's future with Laurel Rapp, director of our US and North America Programme; Mark Weller, research director of our Global Governanc",
@@ -3774,25 +3897,6 @@
       "place": "Gaza",
       "location_precision": "city-reference",
       "location_method": "headline-keyword",
-      "location_verified": false
-    },
-    {
-      "title": "‘We’re short of scale’: UN food agency seeks nearly $3 billion to help 80 million people produce their own food",
-      "source": "UN News",
-      "description": "Azimah Sadiq, a farmer and mother of five in Jabal Habashi, in Yemen’s Taiz, says the support her family has received means they now “produce more food, earn more and can plant again every season”.",
-      "category": "Humanitarian",
-      "region": "Middle East",
-      "regions": [
-        "Middle East"
-      ],
-      "kind": "news",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1168936",
-      "published": "2026-12-04T12:00:00Z",
-      "lat": 15.55,
-      "lon": 48.52,
-      "place": "Yemen",
-      "location_precision": "country-centroid",
-      "location_method": "description-lead-keyword",
       "location_verified": false
     },
     {
@@ -4008,25 +4112,6 @@
       "published": "2026-12-03T16:13:15Z"
     },
     {
-      "title": "Boy drowns and thousands displaced in Gaza as heavy rain causes more flooding",
-      "source": "BBC Middle East",
-      "description": "The boy's family say he drowned in an agricultural pond, as heavy rains and strong winds lash Gaza for the second time in a month.",
-      "category": "Humanitarian",
-      "region": "Middle East",
-      "regions": [
-        "Middle East"
-      ],
-      "kind": "news",
-      "url": "https://www.bbc.co.uk/news/articles/ckx28y0zd5ero?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-03T14:52:17Z",
-      "lat": 31.5,
-      "lon": 34.47,
-      "place": "Gaza",
-      "location_precision": "city-reference",
-      "location_method": "headline-keyword",
-      "location_verified": false
-    },
-    {
       "title": "How Genk goalkeepers became envy of Europe",
       "source": "BBC Europe",
       "description": "Europe's top clubs all want to know how Genk have become so prolific in producing impressive young goalkeepers.",
@@ -4092,19 +4177,6 @@
       "published": "2026-12-03T05:00:43Z"
     },
     {
-      "title": "Voters prepare to drop their marbles in ‘uniquely Gambian’ electoral process",
-      "source": "The Guardian Africa",
-      "description": "System dates back to colonial era and country’s first universal suffrage election, and endures due to simplicity and transparency In the nine presidential elections that the Gambia has held since independence in 1965, polling stations have echoed with the sound of glass marbles being dropped into metal drums. The voting system, unique to the small west African country, dates back to 1960 when the then British colony held its first election with universal suffrage. It is also used for parliamenta",
-      "category": "Geopolitics",
-      "region": "Africa",
-      "regions": [
-        "Africa"
-      ],
-      "kind": "news",
-      "url": "https://www.theguardian.com/world/2026/dec/03/gambia-election-voters-drop-marbles",
-      "published": "2026-12-03T05:00:42Z"
-    },
-    {
       "title": "Malawi motorists spend days in queues as shortages drive up prices",
       "source": "BBC Africa",
       "description": "Malawi has experienced recurring fuel shortages for more than a decade, many linked to its insufficient foreign currency.",
@@ -4135,19 +4207,6 @@
       "location_precision": "country-centroid",
       "location_method": "description-lead-keyword",
       "location_verified": false
-    },
-    {
-      "title": "Ibrahim Mahama tops annual art power list for second consecutive year",
-      "source": "The Guardian Africa",
-      "description": "Ghanaian artist’s retention of top spot is only second time in list’s 25-year history anyone has done so, and first time for an artist The Ghanaian artist Ibrahim Mahama has been named the most influential figure in the art world for the second year in a row in ArtReview magazine’s annual power list – becoming the first artist to top the list in consecutive years. Mahama, whose work often uses found materials including textile remnants, became the first African person to top the annual ranking o",
-      "category": "Geopolitics",
-      "region": "Africa",
-      "regions": [
-        "Africa"
-      ],
-      "kind": "news",
-      "url": "https://www.theguardian.com/artanddesign/2026/dec/03/ibrahim-mahama-tops-annual-art-power-list-for-second-consecutive-year",
-      "published": "2026-12-03T00:01:35Z"
     },
     {
       "title": "Are Tech Outages a Warning of an AI Pearl Harbor?",
@@ -4183,26 +4242,6 @@
       "published": "2026-12-02T21:26:40Z"
     },
     {
-      "title": "UAE exits Sudan alliance as it hopes UK will lift veto on UN secretary general candidate",
-      "source": "The Guardian Africa",
-      "description": "Abu Dhabi’s withdrawal from Quad is apparent attempt to prove its commitment to a ceasefire and civilian rule in Sudan The United Arab Emirates has withdrawn from a diplomatic alliance in an apparent attempt to prove it is committed to a ceasefire and civilian rule in Sudan. The surprise initiative also appears to be linked to an effort to lift the British veto on a former UAE diplomat’s campaign to become the next UN secretary general. Abu Dhabi’s withdrawal from the Quad, a Sudan diplomatic gr",
-      "category": "Defence",
-      "region": "Middle East",
-      "regions": [
-        "Middle East",
-        "Africa"
-      ],
-      "kind": "news",
-      "url": "https://www.theguardian.com/world/2026/dec/02/uae-exits-sudan-quad-alliance-uk-veto-lana-nusseibeh-un-secretary-general",
-      "published": "2026-12-02T16:56:00Z",
-      "lat": 12.86,
-      "lon": 30.22,
-      "place": "Sudan",
-      "location_precision": "country-centroid",
-      "location_method": "headline-keyword",
-      "location_verified": false
-    },
-    {
       "title": "Could This Be Bye Bye for Bibi? Shira Efron on the Next Israeli Government",
       "source": "MEI Taking the Edge Off",
       "description": "Brian is joined by Shira Efron, Distinguished Israel Policy Chair and Senior Fellow at the RAND Corporation, to unpack Israel's coalition talks following the October 27 election, as opposition leader Gadi Eisenkot works to form a government that would replace Benjamin Netanyahu's. In her return as the show's first repeat guest, they discuss what a new government could mean for Israeli democracy, the West Bank and Gaza, Israel's regional foreign policy, and the US-Israel relationship. Listen to T",
@@ -4234,26 +4273,6 @@
       "kind": "news",
       "url": "https://www.bbc.co.uk/sport/football/articles/cxj051nm788qo?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-02T15:54:46Z"
-    },
-    {
-      "title": "EU force boards suspected Russian 'shadow fleet' ship in Arabian Sea",
-      "source": "BBC Middle East",
-      "description": "Analysis of shipping data by BBC Verify shows the tanker also has longstanding links with Iran.",
-      "category": "Geopolitics",
-      "region": "Middle East",
-      "regions": [
-        "Middle East",
-        "Europe"
-      ],
-      "kind": "news",
-      "url": "https://www.bbc.co.uk/news/articles/ckvg2j1ze5xzo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-02T13:50:57Z",
-      "lat": 32.43,
-      "lon": 53.69,
-      "place": "Iran",
-      "location_precision": "country-centroid",
-      "location_method": "description-lead-keyword",
-      "location_verified": false
     },
     {
       "title": "Why a campaign for children to pray at dawn is causing stir in Algeria",
@@ -4408,19 +4427,6 @@
       "published": "2026-12-01T15:17:25Z"
     },
     {
-      "title": "Israeli extremists set fire to West Bank churches as US envoy condemns 'disgusting acts'",
-      "source": "BBC Middle East",
-      "description": "Two churches are damaged, one heavily, with attackers leaving graffiti saying \"holy war\".",
-      "category": "Geopolitics",
-      "region": "Middle East",
-      "regions": [
-        "Middle East"
-      ],
-      "kind": "news",
-      "url": "https://www.bbc.co.uk/news/articles/cmn907005893o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-01T13:46:27Z"
-    },
-    {
       "title": "‘All the pieces came together’: how Uruguay came to lead Latin America’s electric car boom",
       "source": "The Guardian Global Development",
       "description": "Even with a struggling economy and no auto industry, seven in 10 new cars in the country are electric. Green energy policies, tax breaks and a global oil shock made the sums add up Every week, Juan Pablo Gagliardi, 41, has to search for a free public charger, often waiting in line near his flat in Montevideo. Despite having few charging stations near his home, he recently bought his first electric car, as he could buy a far more modern electric vehicle than a petrol or diesel car with the same m",
@@ -4551,25 +4557,6 @@
       "published": "2026-12-01T05:00:14Z"
     },
     {
-      "title": "Estonia's border shutdown with Russia poses dilemma for families",
-      "source": "BBC Europe",
-      "description": "Estonia has shut its road and pedestrian border crossings with Russia for at least six months over national security concerns.",
-      "category": "Geopolitics",
-      "region": "Europe",
-      "regions": [
-        "Europe"
-      ],
-      "kind": "news",
-      "url": "https://www.bbc.co.uk/news/articles/ck0531v1551yo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-11-30T22:03:24Z",
-      "lat": 61.52,
-      "lon": 105.32,
-      "place": "Russia",
-      "location_precision": "country-centroid",
-      "location_method": "headline-keyword",
-      "location_verified": false
-    },
-    {
       "title": "What Spain's election means for Europe",
       "source": "BBC Europe",
       "description": "Spain's is one of a series of elections that could reshape the continent if voters elsewhere follow its lead and embrace parties of the right.",
@@ -4594,17 +4581,6 @@
       "kind": "news",
       "url": "https://www.theguardian.com/world/video/2026/nov/30/rodrigo-duterte-pleads-not-guilty-at-icc-trial-video",
       "published": "2026-11-30T17:12:58Z"
-    },
-    {
-      "title": "‘On the ocean, you can’t doubt yourself’: first Hawaiian women traditional navigators on sailing, storms and kuleana",
-      "source": "The Guardian Environment",
-      "description": "Four women have become the first to be granted pwo in Hawaii, a sacred role that involves steering much more than a canoe Squalls roiled the dark sea as Shantell De Silva sailed away from Tahiti. It was her first stint as lead navigator on Hōkūle’a , a traditional double-hulled sailing canoe – and the first time in at least 600 years that a Polynesian woman had served as the lead wayfinder on a long-distance Pacific voyage. De Silva had scant signs to point her home to Hawaii, more than 2,500 mi",
-      "category": "Disasters",
-      "region": "all",
-      "regions": [],
-      "kind": "news",
-      "url": "https://www.theguardian.com/environment/2026/nov/30/pacific-hawaii-polynesia-micronesia-female-traditional-navigators-women-pwo",
-      "published": "2026-11-30T12:00:54Z"
     },
     {
       "title": "Yemen: WFP scales up emergency aid as conflict fuels hunger and displacement",
@@ -4733,19 +4709,6 @@
       "location_precision": "city-reference",
       "location_method": "headline-keyword",
       "location_verified": false
-    },
-    {
-      "title": "How making documentaries is changing the lives of Nigeria’s teenage brides",
-      "source": "The Guardian Global Development",
-      "description": "In northern Kaduna state, where many girls are taken out of school to be married, making films is offering students – and their families – a brighter future Last year, Ruqqaya Muhammad was gripped by a sense of purpose that had been lost since she was 13 and her parents, at her grandfather’s insistence, had married her off. After two years as a wife, handling household chores and catering for her husband and then their son had become her life, as routine as homework had once been. But then the N",
-      "category": "Humanitarian",
-      "region": "Africa",
-      "regions": [
-        "Africa"
-      ],
-      "kind": "news",
-      "url": "https://www.theguardian.com/global-development/2026/nov/29/nigeria-kaduna-zaria-paged-girls-education-child-brides-film",
-      "published": "2026-11-29T06:00:04Z"
     },
     {
       "title": "Can Kenya's rising political star turn popularity into a presidential bid?",
@@ -5736,19 +5699,6 @@
       "location_precision": "city-reference",
       "location_method": "headline-keyword",
       "location_verified": false
-    },
-    {
-      "title": "‘We can’t be at the bottom indefinitely’: Can Britain’s most maligned service station be turned around?",
-      "source": "The Guardian Long Read",
-      "description": "In 2022 and 2023, Hartshead Moor East, near Leeds, was voted the worst in Great Britain. Ever since, staff have been on a mission to redeem its reputation The crime issue of the Long Read magazine is out now. Click here to order In October 2023, at Skelton Lake service station on the M1 south-east of Leeds, Janine Gray received some bad news. She was surrounded by journalists and leading lights from the transport industry: people from the AA, the RAC, motorway service area chief executives, offi",
-      "category": "Geopolitics",
-      "region": "Europe",
-      "regions": [
-        "Europe"
-      ],
-      "kind": "research",
-      "url": "https://www.theguardian.com/news/ng-interactive/2026/nov/12/motorway-services",
-      "published": "2026-11-12T05:00:10Z"
     },
     {
       "title": "A General and an Admiral Discuss the Pentagon Purge",
@@ -9222,9 +9172,9 @@
   "classification_method": "keyword-heuristic",
   "location_method": "headline-or-lead-reference",
   "content_counts": {
-    "news": 386,
+    "news": 385,
     "podcast": 195,
-    "research": 16
+    "research": 15
   },
   "podcast_sources": [
     {
