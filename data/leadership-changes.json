@@ -1,7 +1,16 @@
 {
-  "updated": "2026-12-13",
+  "updated": "2026-12-14",
   "description": "Changes in collected candidate data; not independently confirmed political transitions.",
   "changes": [
+    {
+      "code": "IL",
+      "country": "Israel",
+      "field": "headOfGovernment",
+      "previous": "Benjamin Netanyahu",
+      "current": "Gadi Eisenkot",
+      "detected": "2026-12-14",
+      "verification": "Unverified source-data change"
+    },
     {
       "code": "RS",
       "country": "Serbia",
