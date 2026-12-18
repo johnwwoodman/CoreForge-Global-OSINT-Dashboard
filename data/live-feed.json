@@ -1,16 +1,267 @@
 {
-  "updated": "2026-12-17T19:44:38.883617Z",
+  "updated": "2026-12-18T00:32:24.520153Z",
   "records": [
     {
-      "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
+      "title": "Crack in California cliffside amid record tides prompts emergency repair work",
+      "source": "The Guardian Environment",
+      "description": "Ritz-Carlton, Laguna Nigel, which is perched on top of the cliff, owns the slope where the crack appeared An alarming crack in a southern California cliffside below a luxury hotel has prompted emergency repair work, as record high tides and storms continue to hit the region’s shoreline during an El Niño year. Video captured by an observer this week showed debris toppled down a slope and dust spewed into the air near Dana Point’s Salt Creek beach as crews removed loose rocks. Continue reading...",
+      "category": "Disasters",
+      "region": "all",
+      "regions": [],
+      "kind": "news",
+      "url": "https://www.theguardian.com/us-news/2026/dec/17/california-cliffside-crack-el-nino-ritz-carlton",
+      "published": "2026-12-18T00:04:50Z"
+    },
+    {
+      "title": "Amazon versus Walmart – the race for faster delivery",
+      "source": "BBC Business",
+      "description": "The two retail giants are investing billions of dollars in speeding up delivery. Who will win?",
+      "category": "Economics",
+      "region": "all",
+      "regions": [],
+      "kind": "news",
+      "url": "https://www.bbc.co.uk/news/articles/cqd01ryg2jy1o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-18T00:02:50Z"
+    },
+    {
+      "title": "Why some cyclists run red lights - and what could stop them",
+      "source": "BBC Business",
+      "description": "What the evidence tell us about how best to tackle it - including a potential role for behavioural science.",
+      "category": "Economics",
+      "region": "all",
+      "regions": [],
+      "kind": "news",
+      "url": "https://www.bbc.co.uk/news/articles/c6kgrr3kxl47o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-18T00:01:55Z"
+    },
+    {
+      "title": "New Epstein files bill becomes law after US Congress overrides Trump veto",
       "source": "BBC World",
-      "description": "Lutnick often appeared agitated during the committee hearing, accusing senators of quoting \"fake news\".",
+      "description": "The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\".",
       "category": "Geopolitics",
       "region": "all",
       "regions": [],
       "kind": "news",
+      "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-17T23:57:19Z"
+    },
+    {
+      "title": "US commerce secretary rejects blame for Nvidia chips going to China in fiery hearing",
+      "source": "BBC World",
+      "description": "The US commerce secretary said senators were citing \"fake news\" while one Republican told him: \"You're hurting your country.\"",
+      "category": "Geopolitics",
+      "region": "Asia-Pacific",
+      "regions": [
+        "Asia-Pacific"
+      ],
+      "kind": "news",
       "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-17T19:29:17Z"
+      "published": "2026-12-17T23:22:33Z",
+      "lat": 35.86,
+      "lon": 104.2,
+      "place": "China",
+      "location_precision": "country-centroid",
+      "location_method": "headline-keyword",
+      "location_verified": false
+    },
+    {
+      "title": "‘If anything happens, it’s my own fault’: inside New Zealand’s blackmarket boom in injectable peptides",
+      "source": "The Guardian Asia",
+      "description": "Body image issues and healthcare inequalities are driving a growing number of people towards ‘dangerous’, unregulated peptides Twenty-nine-year-old New Zealander Alex* describes herself as a “pin-cushion”. At one stage, she was injecting herself with illegal peptides five times a day in pursuit of weight loss, firmer skin, a deeper tan and more energy. She was first introduced to peptides by a friend. She had been trying to lose weight, and it seemed like an affordable, quick option. And then th",
+      "category": "Geopolitics",
+      "region": "Asia-Pacific",
+      "regions": [
+        "Asia-Pacific"
+      ],
+      "kind": "news",
+      "url": "https://www.theguardian.com/world/2026/dec/18/black-market-illegal-peptides-retatrutide-health-nz-au",
+      "published": "2026-12-17T23:09:08Z"
+    },
+    {
+      "title": "Judge orders release of girl, 15, arrested after fatal New York subway attack",
+      "source": "BBC Americas",
+      "description": "The girl is one of three teenagers charged in connection with the fatal beating of Chinese chef Jacky Liang aboard a New York City subway train.",
+      "category": "Geopolitics",
+      "region": "Americas",
+      "regions": [
+        "Americas",
+        "Asia-Pacific"
+      ],
+      "kind": "news",
+      "url": "https://www.bbc.co.uk/news/articles/ck4gnnew6yd1o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-17T22:53:10Z",
+      "lat": 40.71,
+      "lon": -74.01,
+      "place": "New York",
+      "location_precision": "city-reference",
+      "location_method": "headline-keyword",
+      "location_verified": false
+    },
+    {
+      "title": "Former US marines pilot Daniel Duggan accused of ‘profound betrayal’ as he is extradited from Australia",
+      "source": "The Guardian World",
+      "description": "Duggan, accused by the US of illegally training Chinese military pilots, faces up to 65 years in prison Get our breaking news email , free app or daily news podcast Daniel Duggan faces up to 65 years in prison and will appear before a US court as soon as Friday, the United States Department of Justice has confirmed, after he was extradited from Australia over charges of allegedly training Chinese fighter pilots. Duggan, a former US military pilot who became an Australian citizen in 2012, was tak",
+      "category": "Defence",
+      "region": "Asia-Pacific",
+      "regions": [
+        "Asia-Pacific"
+      ],
+      "kind": "news",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/17/daniel-duggan-extradited-australia-us-former-marines-pilot-ntwnfb",
+      "published": "2026-12-17T22:51:33Z"
+    },
+    {
+      "title": "What to know about Epstein Files Transparency Act II and when files could be released",
+      "source": "BBC Americas",
+      "description": "US lawmakers vote to override Trump's veto of the bill, compelling the release of more files related to Epstein, the late convicted sex offender.",
+      "category": "Geopolitics",
+      "region": "Americas",
+      "regions": [
+        "Americas"
+      ],
+      "kind": "news",
+      "url": "https://www.bbc.co.uk/news/articles/cme399v0xq9ro?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-17T22:41:23Z"
+    },
+    {
+      "title": "Watch: Why is the US population growing at its lowest rate in history?",
+      "source": "BBC Americas",
+      "description": "The BBC's Stephanie Hegarty looks at the factors behind the downward trend and what it could mean for the future.",
+      "category": "Geopolitics",
+      "region": "Americas",
+      "regions": [
+        "Americas"
+      ],
+      "kind": "news",
+      "url": "https://www.bbc.co.uk/news/videos/c6zxvv75501po?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-17T22:41:04Z"
+    },
+    {
+      "title": "Police sent to HQ of Spain's far-right Vox party in EU fraud inquiry",
+      "source": "BBC World",
+      "description": "It comes as Vox continues talks on forming a potential coalition government as a junior partner.",
+      "category": "Geopolitics",
+      "region": "Europe",
+      "regions": [
+        "Europe"
+      ],
+      "kind": "news",
+      "url": "https://www.bbc.co.uk/news/articles/c6kgvvkj4q8vo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-17T22:13:02Z"
+    },
+    {
+      "title": "Egypt to train new police force in Gaza after deal with Trump’s Board of Peace",
+      "source": "The Guardian World",
+      "description": "The new civilian police force is a step towards security arrangements to replace Hamas rule in the territory Donald Trump’s Board of Peace and a US-backed Palestinian administration have signed an agreement with ⁠Egypt to train a new ⁠civilian police force ​for Gaza, the board said on Thursday, a step toward establishing security arrangements to replace Hamas rule of the war-ravaged territory. The US-backed National Committee for the Administration of Gaza (NCAG), established ⁠to take over the t",
+      "category": "Geopolitics",
+      "region": "Middle East",
+      "regions": [
+        "Middle East",
+        "Africa"
+      ],
+      "kind": "news",
+      "url": "https://www.theguardian.com/world/2026/dec/17/gaza-police-egypt-trump",
+      "published": "2026-12-17T21:58:47Z",
+      "lat": 31.5,
+      "lon": 34.47,
+      "place": "Gaza",
+      "location_precision": "city-reference",
+      "location_method": "headline-keyword",
+      "location_verified": false
+    },
+    {
+      "title": "A rare rebuke: Congress overrides Trump's veto on Epstein files bill",
+      "source": "BBC Americas",
+      "description": "The House of Representatives and Senate have voted to override a veto from the US president. The BBC's Sarah Smith explains what that means for Trump.",
+      "category": "Geopolitics",
+      "region": "Americas",
+      "regions": [
+        "Americas"
+      ],
+      "kind": "news",
+      "url": "https://www.bbc.co.uk/news/videos/c6vg2218y7zwo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-17T21:41:01Z"
+    },
+    {
+      "title": "At least 13 killed by mudslide in Peruvian Andes",
+      "source": "BBC World",
+      "description": "Excessive rain exacerbated by El Niño caused the landslip that buried houses in a three-storey torrent of mud and rocks.",
+      "category": "Geopolitics",
+      "region": "all",
+      "regions": [],
+      "kind": "news",
+      "url": "https://www.bbc.co.uk/news/articles/cmz6qq8qlj59o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-17T20:51:07Z"
+    },
+    {
+      "title": "House of Lords to be scrapped in Burnham's 10-year plan as Palace seeks assurances on details",
+      "source": "BBC Business",
+      "description": "The PM says he is confident he can address concerns raised by Buckingham Palace about plans to replace the Lords with an indirectly elected senate.",
+      "category": "Economics",
+      "region": "all",
+      "regions": [],
+      "kind": "news",
+      "url": "https://www.bbc.co.uk/news/articles/c50mddrpy3j4o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-17T20:47:12Z"
+    },
+    {
+      "title": "US population grows at lowest rate since records began, as more people leave than enter",
+      "source": "BBC Americas",
+      "description": "New US Census Bureau data covers a 12-month period during which President Trump has carried out an immigration crackdown.",
+      "category": "Geopolitics",
+      "region": "Americas",
+      "regions": [
+        "Americas"
+      ],
+      "kind": "news",
+      "url": "https://www.bbc.co.uk/news/articles/cq4gnn299rddo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-17T20:30:46Z"
+    },
+    {
+      "title": "Charles warned by campaigners to ‘keep out’ of Lords debate, after Burnham says it will be scrapped – as it happened",
+      "source": "The Guardian Europe",
+      "description": "Buckingham Palace spokesperson issues statement after PM announces plan to replace upper chamber with indirectly elected senate Another care worker follows Sam. Gracie says she is from Angola and proud to be part of the “diverse social care workforce”. She has been a care worker for a decade, she says. For me, social care is so much more than a job. It’s about compassion, dignity, making sure everyone has a voice. I was particularly moved when the prime minister spoke about his late father exper",
+      "category": "Geopolitics",
+      "region": "Europe",
+      "regions": [
+        "Europe"
+      ],
+      "kind": "news",
+      "url": "https://www.theguardian.com/politics/live/2026/dec/17/andy-burnham-10-year-plan-for-britain-trains-bus-house-building-water-ownership-latest-news-updates",
+      "published": "2026-12-17T20:13:32Z"
+    },
+    {
+      "title": "What the Middle East Could Expect in the Final Two Years of Trump 2.0",
+      "source": "MEI Middle East Focus",
+      "description": "During the first half of President Donald Trump's second term, the Middle East has been central to his foreign policy, f rom a negotiated cease-fire in Gaza and a new approach on Syria to the unresolved war with Iran. Many members of the incoming Democratic-controlled 120th Congress have vowed to rein in the White House for its remaining two years, especially on Iran — but how much can they actually do? MEI Senior Fellow Brian Katulis joins hosts Alistair Taylor and Matthew Czekaj to assess the ",
+      "category": "Geopolitics",
+      "region": "Middle East",
+      "regions": [
+        "Middle East"
+      ],
+      "kind": "podcast",
+      "audio_url": "https://traffic.libsyn.com/secure/middleeastinst/Middle_East_Focus_12.17.26_edits_mixdown.mp3?dest-id=531685",
+      "url": "https://middleeastinst.libsyn.com/what-the-middle-east-could-expect-in-the-final-two-years-of-trump-20",
+      "published": "2026-12-17T20:11:00Z",
+      "lat": 31.5,
+      "lon": 34.47,
+      "place": "Gaza",
+      "location_precision": "city-reference",
+      "location_method": "description-lead-keyword",
+      "location_verified": false
+    },
+    {
+      "title": "Moment Senate votes to override Trump's veto of Epstein files bill",
+      "source": "BBC Americas",
+      "description": "The Epstein Files Transparency Act II has become law after the US Senate voted 98-1 to override President Donald Trump's veto.",
+      "category": "Geopolitics",
+      "region": "Americas",
+      "regions": [
+        "Americas"
+      ],
+      "kind": "news",
+      "url": "https://www.bbc.co.uk/news/videos/c6jreez4ln7ro?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-17T19:41:17Z"
     },
     {
       "title": "Illinois accuses Bayer of fraud over sales of insecticide-coated seeds",
@@ -24,17 +275,15 @@
       "published": "2026-12-17T19:24:22Z"
     },
     {
-      "title": "Charles warned by campaigners to ‘keep out’ of Lords debate, after Burnham says it will be scrapped – UK politics live",
-      "source": "The Guardian Europe",
-      "description": "Buckingham Palace spokesperson issues statement after PM announces plan to replace upper chamber with indirectly elected senate Burnham’s plan to replace Lords risks royal showdown Another care worker follows Sam. Gracie says she is from Angola and proud to be part of the “diverse social care workforce”. She has been a care worker for a decade, she says. For me, social care is so much more than a job. It’s about compassion, dignity, making sure everyone has a voice. I was particularly moved when",
-      "category": "Geopolitics",
-      "region": "Europe",
-      "regions": [
-        "Europe"
-      ],
+      "title": "ICC seeks arrest of two Venezuelan officials for crimes against humanity",
+      "source": "The Guardian World",
+      "description": "International criminal court unseals warrants issued last year, before US military operation deposed Nicolás Maduro The international criminal court (ICC) unsealed arrest warrants on Thursday for two senior Venezuelan security officials for crimes against humanity allegedly committed as part of a plan to “eradicate opposition” under the regime of the dictator Nicolás Maduro . Maj Gen Iván Rafael Hernández Dala and Col Alexander Enrique Granko Arteaga are accused of committing the crimes of impri",
+      "category": "Defence",
+      "region": "all",
+      "regions": [],
       "kind": "news",
-      "url": "https://www.theguardian.com/politics/live/2026/dec/17/andy-burnham-10-year-plan-for-britain-trains-bus-house-building-water-ownership-latest-news-updates",
-      "published": "2026-12-17T18:56:10Z"
+      "url": "https://www.theguardian.com/world/2026/dec/17/icc-warrants-venezuela",
+      "published": "2026-12-17T19:21:42Z"
     },
     {
       "title": "The Guardian view on the final demise of the Paris Métro ticket: a thin strip of slimline chic that will be missed | Editorial",
@@ -128,6 +377,17 @@
       "published": "2026-12-17T17:46:04Z"
     },
     {
+      "title": "Housing, health and welfare: BBC reporters on what PM's plan means for you",
+      "source": "BBC Business",
+      "description": "Our correspondents break down some of the key announcements made in Burnham’s wide-ranging plan for the UK.",
+      "category": "Economics",
+      "region": "all",
+      "regions": [],
+      "kind": "news",
+      "url": "https://www.bbc.co.uk/news/articles/cmp866zy9ydjo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-17T17:26:57Z"
+    },
+    {
       "title": "Mark Carney fined C$100 for failing to disclose friendship with Telesat CEO",
       "source": "The Guardian World",
       "description": "Satellite firm signed major Arctic contract with Canadian government but PM said he had no role in decision Mark Carney has been fined C$100 by Canada’s ethics commissioner after he failed to disclose his friendship with the head of an Ottawa-based satellite company. The opposition leader called the penalty a “slap on the wrist”. On Wednesday, the conflict of interest and ethics commissioner, Konrad von Finckenstein, said his office had levied the penalty against the prime minister over a decade",
@@ -167,30 +427,16 @@
     },
     {
       "title": "US lawmakers vote to ban Chinese vehicle sales until 2042",
-      "source": "BBC Americas",
+      "source": "BBC Asia",
       "description": "The measure is mostly symbolic as Chinese cars are already effectively banned in the US due to high tariffs.",
       "category": "Economics",
-      "region": "Americas",
+      "region": "Asia-Pacific",
       "regions": [
-        "Americas",
         "Asia-Pacific"
       ],
       "kind": "news",
       "url": "https://www.bbc.co.uk/news/articles/c6g7llryv48ko?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-17T16:30:26Z"
-    },
-    {
-      "title": "US population grows at lowest rate since records began, as more people leave than enter",
-      "source": "BBC Americas",
-      "description": "New US Census Bureau data covers a 12-month period during which President Trump has carried out an immigration crackdown.",
-      "category": "Geopolitics",
-      "region": "Americas",
-      "regions": [
-        "Americas"
-      ],
-      "kind": "news",
-      "url": "https://www.bbc.co.uk/news/articles/cq4gnn299rddo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-17T16:27:47Z"
     },
     {
       "title": "Macron condemns Le Pen’s father at ceremony for Holocaust survivor",
@@ -470,7 +716,7 @@
     {
       "title": "TikTok hit with record €1.9bn EU fine over impact of ‘slot machine-like’ app",
       "source": "The Guardian Europe",
-      "description": "European Commission orders Chinese-owned social media company to change ‘addictive design’ to protect users Business live – latest updates The European Commission has fined TikTok a record €1.91bn (£1.59bn) for its “addictive design” and ordered the social media company to make changes to its app. The EU executive body said the Chinese-owned platform had neglected the harmful impact of its “addictive design” on users, especially minors and vulnerable adults, leading to “excessive and compulsive ",
+      "description": "European Commission orders Chinese-owned social media company to change ‘addictive design’ to protect users The European Commission has fined TikTok a record €1.91bn (£1.59bn) for its “addictive design” and ordered the social media company to make changes to its app. The EU executive body said the Chinese-owned platform had neglected the harmful impact of its “addictive design” on users, especially minors and vulnerable adults, leading to “excessive and compulsive use of the app”. Continue readi",
       "category": "Geopolitics",
       "region": "Europe",
       "regions": [
@@ -611,9 +857,39 @@
       "location_verified": false
     },
     {
+      "title": "Security Council LIVE: Bringing peacekeepers’ killers to justice",
+      "source": "UN News",
+      "description": "Nearly 4,500 UN peacekeepers have lost their lives in service since 1948 – four just on Wednesday due to Israeli fire in the Golan. But bringing those who deliberately target Blue Helmets to justice remains an uphill struggle. Six months after the Security Council unanimously called for stronger action, council members are meeting in New York to take stock of progress and the obstacles still in the way. Follow live meeting coverage below.",
+      "category": "Humanitarian",
+      "region": "all",
+      "regions": [],
+      "kind": "news",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169024",
+      "published": "2026-12-17T12:00:00Z"
+    },
+    {
+      "title": "South Sudan: UN peacekeeping chief presses for aid access as $1.9 billion appeal launches",
+      "source": "UN News",
+      "description": "The UN’s top peacekeeping official has urged South Sudan’s leaders to let humanitarian aid reach people safely and unimpeded, as the UN and partners launched a $1.9 billion appeal for 2027 and new figures showed a sharp rise in violence against civilians.",
+      "category": "Humanitarian",
+      "region": "Africa",
+      "regions": [
+        "Africa"
+      ],
+      "kind": "news",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169023",
+      "published": "2026-12-17T12:00:00Z",
+      "lat": 12.86,
+      "lon": 30.22,
+      "place": "Sudan",
+      "location_precision": "country-centroid",
+      "location_method": "headline-keyword",
+      "location_verified": false
+    },
+    {
       "title": "EU prosecutors raid Madrid HQ of far-right Vox party amid fraud inquiry",
       "source": "The Guardian Europe",
-      "description": "Search comes as Vox seeks to form ruling coalition after successful election campaign focused on state corruption Europe live – latest updates EU anti-corruption prosecutors are searching the Madrid headquarters of Spain’s far-right Vox party as part of an investigation into possible fraud, forgery and misappropriation of public funds. The search, which was announced by the European Public Prosecutor’s Office (EPPO) on Thursday morning, appears to be part of an investigation into contracts relat",
+      "description": "Search comes as Vox seeks to form ruling coalition after successful election campaign focused on state corruption EU anti-corruption prosecutors are searching the Madrid headquarters of Spain’s far-right Vox party as part of an investigation into possible fraud, forgery and misappropriation of public funds. The search, which was announced by the European Public Prosecutor’s Office (EPPO) on Thursday morning, appears to be part of an investigation into contracts relating to assistants within Vox’",
       "category": "Geopolitics",
       "region": "Europe",
       "regions": [
@@ -671,19 +947,6 @@
       "kind": "news",
       "url": "https://www.theguardian.com/world/2026/dec/17/exorcists-caribbean-christianity-demonic-activity-possession",
       "published": "2026-12-17T11:00:40Z"
-    },
-    {
-      "title": "What's in the new Epstein bill and why is Trump trying to block it?",
-      "source": "BBC Americas",
-      "description": "US lawmakers are battling to compel the release of more files related to Epstein, the late convicted sex offender.",
-      "category": "Geopolitics",
-      "region": "Americas",
-      "regions": [
-        "Americas"
-      ],
-      "kind": "news",
-      "url": "https://www.bbc.co.uk/news/articles/cme399v0xq9ro?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-17T10:59:20Z"
     },
     {
       "title": "South Africa criticises Nigeria and Kenya over silence at G20 exclusion",
@@ -812,17 +1075,6 @@
       "published": "2026-12-17T07:52:54Z"
     },
     {
-      "title": "What we know about Andy Burnham's 10-year plan",
-      "source": "BBC Business",
-      "description": "Further announcements are expected today as Andy Burnham unveils his \"10-year plan\".",
-      "category": "Economics",
-      "region": "all",
-      "regions": [],
-      "kind": "news",
-      "url": "https://www.bbc.co.uk/news/videos/c6rrggzlx9v9o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-17T07:10:05Z"
-    },
-    {
       "title": "Great Barrier Reef faces severe coral bleaching amid fifth global heat stress event",
       "source": "The Guardian World",
       "description": "Corals around the world also at risk, new report says, with bleaching of 30% of corals across Australia’s world heritage site forecast Get our breaking news email , free app or daily news podcast The entire length of Australia’s Great Barrier Reef is at risk of suffering severe coral bleaching in the coming months as reefs around the world face a fifth global heat stress event driven by the climate crisis, according to new forecasts. Less than two years after a fourth planet-wide event stressed ",
@@ -847,17 +1099,6 @@
       "kind": "news",
       "url": "https://www.theguardian.com/world/gallery/2026/dec/17/thailand-says-goodbye-to-queen-sirikit-in-pictures",
       "published": "2026-12-17T06:42:37Z"
-    },
-    {
-      "title": "'Life saver' soft play centres close as costs rise",
-      "source": "BBC Business",
-      "description": "The two centres in Taunton and Cheddar are facing \"really high\" bills, say their owners.",
-      "category": "Economics",
-      "region": "all",
-      "regions": [],
-      "kind": "news",
-      "url": "https://www.bbc.co.uk/news/articles/cmn0d6pd279po?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-17T06:31:34Z"
     },
     {
       "title": "India and EU sign 'mother of all deals' as Trump reshapes global trade",
@@ -1138,13 +1379,11 @@
     },
     {
       "title": "Nvidia boss Huang admitted more sexual encounters with foreigners to members of US Congress",
-      "source": "BBC Americas",
+      "source": "BBC Business",
       "description": "It is likely to intensify scrutiny of Huang just weeks after he was reinstated as the AI giant's chief executive.",
-      "category": "Geopolitics",
-      "region": "Americas",
-      "regions": [
-        "Americas"
-      ],
+      "category": "Economics",
+      "region": "all",
+      "regions": [],
       "kind": "news",
       "url": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-17T00:18:13Z"
@@ -1309,7 +1548,7 @@
     },
     {
       "title": "Canada spy chief says Iran probably behind attacks on synagogues and US consulate",
-      "source": "The Guardian World",
+      "source": "The Guardian Asia",
       "description": "Dan Rogers detailed biggest threats facing Canada, including foreign interference by China and Russia The head of Canada ’s spy agency says a gun-for-hire network that targeted synagogues and the US consulate in Toronto is probably linked to the Iranian government. On Wednesday, the director of the Canadian Security Intelligence Service (CSIS), Dan Rogers, said a spate of drive-by shootings of synagogues, Jewish businesses and the consulate “bear the hallmarks of Iranian tradecraft, and we conti",
       "category": "Geopolitics",
       "region": "Middle East",
@@ -1354,20 +1593,6 @@
       "location_precision": "country-centroid",
       "location_method": "headline-keyword",
       "location_verified": false
-    },
-    {
-      "title": "Falling ceiling panel at G20 interrupts Australia prime minister's press conference",
-      "source": "BBC Americas",
-      "description": "The ceiling panel came loose during an event on Tuesday hosted by Prime Minister Anthony Albanese at Trump National Doral Miami.",
-      "category": "Geopolitics",
-      "region": "Americas",
-      "regions": [
-        "Americas",
-        "Asia-Pacific"
-      ],
-      "kind": "news",
-      "url": "https://www.bbc.co.uk/news/videos/c5742p47dg9po?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-16T19:39:48Z"
     },
     {
       "title": "Rockets, Leverage, and Mansaf: Stu Jones on Diplomacy Up Close",
@@ -1992,17 +2217,6 @@
       "location_verified": false
     },
     {
-      "title": "Kourtney Kardashian Barker's Lemme supplement brand sold in reported $1bn deal",
-      "source": "BBC Business",
-      "description": "Lemme, co-founded by the reality star four years ago, produces wellness and dietary supplements for women.",
-      "category": "Economics",
-      "region": "all",
-      "regions": [],
-      "kind": "news",
-      "url": "https://www.bbc.co.uk/news/articles/c3ewve4eqdrdo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-16T03:00:46Z"
-    },
-    {
       "title": "G20 exposes rifts between Trump and allies on Russia",
       "source": "BBC Europe",
       "description": "The BBC's Sarah Smith highlights key moments from the summit - and the disagreements that surfaced between the US and its closest partners.",
@@ -2216,17 +2430,6 @@
       "published": "2026-12-15T16:49:17Z"
     },
     {
-      "title": "Millions of drivers face possible payment delays after car finance compensation scheme axed",
-      "source": "BBC Business",
-      "description": "An estimated 19 million complaints are affected with the average payout to drivers expected to be around £829 per mis-sold agreement.",
-      "category": "Economics",
-      "region": "all",
-      "regions": [],
-      "kind": "news",
-      "url": "https://www.bbc.co.uk/news/articles/crq5vn2nw4jyo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-15T16:46:39Z"
-    },
-    {
       "title": "US environment agency shutting down key tool to fight climate crisis and pollution",
       "source": "The Guardian Environment",
       "description": "Researchers, historians and activists are calling on EPA to reverse its decision to ‘retire’ huge public archive of records The US Environmental Protection Agency (EPA) is planning to shut down a huge public archive of records that chronicles decades of the agency’s policies and responses to environmental disasters. The searchable database of more than 116,000 documents published from the 1990s through the 2010s will be wiped from the EPA’s website on 31 December. The records, many of which can’",
@@ -2307,17 +2510,6 @@
       "location_precision": "city-reference",
       "location_method": "headline-keyword",
       "location_verified": false
-    },
-    {
-      "title": "Sainsbury's hit by data breach as spate of cyber incidents continues",
-      "source": "BBC Business",
-      "description": "Names, phone numbers, email and home addresses are thought to have been infiltrated by criminals targeting its Food to Order website.",
-      "category": "Cyber",
-      "region": "all",
-      "regions": [],
-      "kind": "news",
-      "url": "https://www.bbc.co.uk/news/articles/c6wy94d84533o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-15T13:07:23Z"
     },
     {
       "title": "Jumbo squid may invade California waters warmed by El Niño",
@@ -2560,19 +2752,6 @@
       "location_precision": "country-centroid",
       "location_method": "headline-keyword",
       "location_verified": false
-    },
-    {
-      "title": "What's at stake as Trump and Xi meet for the fourth time this year?",
-      "source": "BBC Asia",
-      "description": "Their relationship faces several hurdles as they prepare to meet for the fourth and final time this year.",
-      "category": "Geopolitics",
-      "region": "Asia-Pacific",
-      "regions": [
-        "Asia-Pacific"
-      ],
-      "kind": "news",
-      "url": "https://www.bbc.co.uk/news/articles/c6y80zv435k3o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-15T08:47:52Z"
     },
     {
       "title": "Palestine has been abandoned again. Stop the excuses and allow us to vote | Samer Sinijlawi",
@@ -2842,17 +3021,6 @@
       "location_verified": false
     },
     {
-      "title": "SpaceX plan to buy Texas state park faces key hearing amid wildlife fears",
-      "source": "The Guardian Environment",
-      "description": "Elon Musk-owned company wants land next to rocket launch site that is important to threatened shorebirds The Texas parks and wildlife commission met on Friday morning to discuss the sale of Boca Chica state park in southern Texas to SpaceX, which owns a rocket launch site nextdoor to the parkland called Starbase. Environmental groups have criticized a potential sale, with one group saying it was concerned about impacts on the threatened piping plover shorebirds, while SpaceX argues it would pay ",
-      "category": "Disasters",
-      "region": "all",
-      "regions": [],
-      "kind": "news",
-      "url": "https://www.theguardian.com/us-news/2026/dec/14/spacex-texas-state-park-hearing-birds",
-      "published": "2026-12-14T15:47:29Z"
-    },
-    {
       "title": "In pictures: Lagos holds pet carnival in bid for Guinness World Record",
       "source": "BBC Africa",
       "description": "Organisers attempted to break the record for the largest gathering of pets in Africa.",
@@ -2931,7 +3099,7 @@
     },
     {
       "title": "Goons for hire: gangs using TikTok to advertise services to Kenyan politicians",
-      "source": "The Guardian World",
+      "source": "The Guardian Africa",
       "description": "Organised groups known as ‘goons’ – recruited by politicians to intimidate rivals – are moving online, research finds Kenyan gangs recruited by politicians to intimidate rivals and disrupt events are using TikTok to advertise their work, according to a study published by a Nairobi-based research organisation. Organised groups known locally as “goons” have unleashed chaos at political rallies and anti-government protests across the country in recent years. Disruption is expected to increase in th",
       "category": "Geopolitics",
       "region": "Africa",
@@ -2984,7 +3152,7 @@
     },
     {
       "title": "China earthquake kills at least 62 as rescuers race to find survivors in sub-zero temperatures",
-      "source": "The Guardian World",
+      "source": "The Guardian Asia",
       "description": "Dozens trapped under rubble after 5.4-magnitude quake in Gansu province A strong earthquake struck a rural area of north-west China early on Monday, toppling houses, killing at least 62 people and trapping dozens more under rubble in freezing temperatures. Footage from the state broadcaster CCTV showed rescue workers searching through collapsed buildings in snowy weather in mountainous rural areas of Gansu province. Continue reading...",
       "category": "Disasters",
       "region": "Asia-Pacific",
@@ -2998,25 +3166,6 @@
       "lon": 104.2,
       "place": "China",
       "location_precision": "country-centroid",
-      "location_method": "headline-keyword",
-      "location_verified": false
-    },
-    {
-      "title": "‘Bigger than one man’: Democrats on what Israel’s new government means for Gaza",
-      "source": "The Guardian Middle East",
-      "description": "Gadi Eisenkot ousting Netanyahu is welcomed as a positive step – but US lawmakers want accountability from Israel Democrats preparing to take control of Congress in January greeted Benjamin Netanyahu ’s fall with open relief last week. But few think the new prime minister will change course on Gaza , the occupied West Bank and a Palestinian state on his own, so it will fall on the new Congress to apply pressure. Gadi Eisenkot, a retired general who led the Israeli military from 2015 to 2019, was",
-      "category": "Humanitarian",
-      "region": "Middle East",
-      "regions": [
-        "Middle East"
-      ],
-      "kind": "news",
-      "url": "https://www.theguardian.com/us-news/2026/dec/14/democrats-congress-gadi-eisenkot-israel-government-gaza",
-      "published": "2026-12-14T12:00:52Z",
-      "lat": 31.5,
-      "lon": 34.47,
-      "place": "Gaza",
-      "location_precision": "city-reference",
       "location_method": "headline-keyword",
       "location_verified": false
     },
@@ -3579,20 +3728,6 @@
       "published": "2026-12-11T13:44:45Z"
     },
     {
-      "title": "French journalist accused of making up visit to North Korea for new book",
-      "source": "The Guardian Asia",
-      "description": "Anne-Isabelle Tollet faces scrutiny over account of running in Pyongyang marathon after experts cast doubt on trip A French journalist is facing scrutiny after claims that her new book about travelling to North Korea to participate in the Pyongyang marathon is a false account and that she did not actually go to the country. Anne-Isabelle Tollet, who has worked for the TV news channel France 24, published the book in October, titled North Korea: A Marathon in a Forbidden Land, with the French pub",
-      "category": "Geopolitics",
-      "region": "Europe",
-      "regions": [
-        "Europe",
-        "Asia-Pacific"
-      ],
-      "kind": "news",
-      "url": "https://www.theguardian.com/world/2026/dec/11/french-journalist-anne-isabelle-tollet-north-korea-book-pyongyang-marathon",
-      "published": "2026-12-11T13:29:19Z"
-    },
-    {
       "title": "Lyse Doucet: Ousted and in opposition, Netanyahu is already plotting his comeback",
       "source": "BBC Middle East",
       "description": "After decades in politics, the mantra \"we don't resign, we fight\" still defines his zeitgeist, writes BBC's chief international correspondent.",
@@ -3644,19 +3779,6 @@
       "regions": [],
       "kind": "news",
       "url": "https://news.un.org/feed/view/en/story/2026/12/1168993",
-      "published": "2026-12-11T12:00:00Z"
-    },
-    {
-      "title": "DR Congo: Ebola cases top 13,000 as fighting hampers response",
-      "source": "UN News",
-      "description": "Fighting and artillery fire near a displacement camp in the eastern Democratic Republic of the Congo (DRC) are hampering efforts to contain an Ebola outbreak that has surpassed 13,000 confirmed cases.",
-      "category": "Humanitarian",
-      "region": "Africa",
-      "regions": [
-        "Africa"
-      ],
-      "kind": "news",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1168991",
       "published": "2026-12-11T12:00:00Z"
     },
     {
@@ -4051,19 +4173,6 @@
       "kind": "news",
       "url": "https://www.theguardian.com/environment/2026/dec/10/top-retailers-sold-real-ostrich-feathers-labelled-as-fake-investigation-finds",
       "published": "2026-12-10T06:00:20Z"
-    },
-    {
-      "title": "Meet the toktokkie, the fog-basking beetle teaching researchers to harvest water",
-      "source": "The Guardian Africa",
-      "description": "Also known as the head-stander beetle, the toktokkie goes out at night to get water by immersing itself in fog Nobody really likes fog, with the exception of the toktokkie or head-stander beetle. This is an unusual insect found in the coastal Namib desert of south-western Africa. And it loves fog. At night during foggy weather, toktokkies climb up sand dunes and stand on their forelegs, hence “head-stander”. Fog-basking behaviour is seen in only two species, both endemic to the region. Tiny drop",
-      "category": "Geopolitics",
-      "region": "Africa",
-      "regions": [
-        "Africa"
-      ],
-      "kind": "news",
-      "url": "https://www.theguardian.com/news/2026/dec/10/meet-the-toktokkie-the-fog-basking-beetle-teaching-researchers-to-harvest-water",
-      "published": "2026-12-10T06:00:19Z"
     },
     {
       "title": "The first time I was told to take off my headscarf, I saw how people feel about Muslim women",
@@ -8086,21 +8195,6 @@
       "published": "2026-03-20T17:50:46Z"
     },
     {
-      "title": "Why the Houthis are Holding Back — For Now",
-      "source": "MEI Middle East Focus",
-      "description": "Despite claiming they are poised to attack, the Yemeni Houthis have yet to join Iran and its other proxies in their fight against the United States and Israel. Hosts Alistair Taylor and Matthew Czekaj speak to MEI Associate Fellow Nadwa Al-Dawsari to unpack why the Houthis continue to stay on the sidelines of the Iran war and what might prompt them to join the fray. They also discuss the Houthis' evolving role within the Axis of Resistance, what the Yemeni group has learned from its earlier roun",
-      "category": "Geopolitics",
-      "region": "Middle East",
-      "regions": [
-        "Middle East",
-        "Americas"
-      ],
-      "kind": "podcast",
-      "audio_url": "https://traffic.libsyn.com/secure/middleeastinst/Middle_East_Focus_3.19.262_20260217T160513.002642_mixdown.mp3?dest-id=531685",
-      "url": "https://middleeastinst.libsyn.com/why-the-houthis-are-holding-back-for-now",
-      "published": "2026-03-19T15:04:00Z"
-    },
-    {
       "title": "Surviving October 7th: Amir Tibon on Trauma, War, and Israel's Future",
       "source": "MEI Taking the Edge Off",
       "description": "Brian is joined by Amir Tibon, a journalist for Haaretz and the author of The Gates of Gaza: A Story of Betrayal, Survival, and Hope in Israel's Borderlands and The Last Palestinian: The Rise and Reign of Mahmoud Abbas. On October 7, 2023, the Tibon family's lives were changed forever when Hamas militants invaded Nahal Oz kibbutz, destroying their community, brutally killing their neighbors, and taking others hostage. Together, Brian and Amir examine the fallout from the events of October 7th, h",
@@ -8878,7 +8972,7 @@
   "classification_method": "keyword-heuristic",
   "location_method": "headline-or-lead-reference",
   "content_counts": {
-    "news": 371,
+    "news": 377,
     "podcast": 193,
     "research": 14
   },
@@ -8916,8 +9010,8 @@
   ],
   "warnings": [
     {
-      "source": "UN News",
-      "message": "Using alternate publisher-hosted RSS endpoint: https://news.un.org/feed/subscribe/en/news/all/rss.xml?output=rss"
+      "source": "UN News Middle East",
+      "message": "Using alternate publisher-hosted RSS endpoint: https://news.un.org/feed/subscribe/en/news/region/middle-east/feed/rss.xml?output=rss"
     }
   ],
   "feed_health": "See errors for failed source names"
