@@ -1,10 +1,59 @@
 {
-  "updated": "2026-12-20T12:10:58.806666Z",
+  "updated": "2026-12-20T17:19:52.723708Z",
   "records": [
     {
-      "title": "Israel security minister accuses Netanyahu of fuelling ‘violence and chaos’ after protesters injure police – latest updates",
+      "title": "First Lady Melania Trump calls Republican's Epstein allegations 'lies'",
+      "source": "BBC World",
+      "description": "Thomas Massie had accused Donald Trump of resisting allowing files relating to Jeffrey Epstein to become public because they contained embarrassing information about his wife.",
+      "category": "Geopolitics",
+      "region": "all",
+      "regions": [],
+      "kind": "news",
+      "url": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-20T17:12:28Z"
+    },
+    {
+      "title": "Hezbollah supporters protest in Beirut amid stand-off with Lebanese government",
+      "source": "BBC Middle East",
+      "description": "More than 150,000 Hezbollah supporters took part in the protest, AFP news agency reported, citing an unnamed security source.",
+      "category": "Geopolitics",
+      "region": "Middle East",
+      "regions": [
+        "Middle East"
+      ],
+      "kind": "news",
+      "url": "https://www.bbc.co.uk/news/videos/cqkgg2n19l4ro?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-20T16:23:27Z",
+      "lat": 33.89,
+      "lon": 35.5,
+      "place": "Beirut",
+      "location_precision": "city-reference",
+      "location_method": "headline-keyword",
+      "location_verified": false
+    },
+    {
+      "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
+      "source": "BBC World",
+      "description": "The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades.",
+      "category": "Geopolitics",
+      "region": "Middle East",
+      "regions": [
+        "Middle East"
+      ],
+      "kind": "news",
+      "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-20T15:59:49Z",
+      "lat": 33.89,
+      "lon": 35.5,
+      "place": "Beirut",
+      "location_precision": "city-reference",
+      "location_method": "headline-keyword",
+      "location_verified": false
+    },
+    {
+      "title": "Israel security minister accuses Netanyahu of ‘inciting hatred’ against police amid anti-government protests – as it happened",
       "source": "The Guardian World",
-      "description": "At least 45 people were injured after a night of protests stoked by former leader Benjamin Netanyahu The new government is under siege by Netanyahu – Saturday’s rally is the fourth the former prime minister has called for and he’s urged supporters to turn out again next week to “bring down” the government. So what does it look like at the moment? Attempts to set the streets of Israel ablaze are dangerous and could exact a heavy toll in blood. Continue reading...",
+      "description": "At least 45 people, including many officers, were injured after a night of protests in Tel Aviv We have video from the streets of Tel Aviv yesterday, where violent protesters wounded a number of police officers. Police responded by deploying water cannon, mounted officers and stun grenades to break up and dispel rioters. Ibrahim Amash: The resident of Jisr az-Zarqa said his armed attackers beat him, shouted racist slogans and extensively damaged his car, and despite his calls for help, police on",
       "category": "Geopolitics",
       "region": "Middle East",
       "regions": [
@@ -12,10 +61,143 @@
       ],
       "kind": "news",
       "url": "https://www.theguardian.com/world/live/2026/dec/20/israel-benjamin-netanyahu-protests-gadi-eisenkot-tel-aviv-yair-golan-police-injured-latest-news-updates",
-      "published": "2026-12-20T12:00:37Z",
+      "published": "2026-12-20T15:52:00Z",
       "lat": 31.05,
       "lon": 34.85,
       "place": "Israel",
+      "location_precision": "country-centroid",
+      "location_method": "headline-keyword",
+      "location_verified": false
+    },
+    {
+      "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
+      "source": "BBC World",
+      "description": "Services across the bridge have been suspended as officials inspect the structure for damage.",
+      "category": "Geopolitics",
+      "region": "Europe",
+      "regions": [
+        "Europe"
+      ],
+      "kind": "news",
+      "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-20T15:50:30Z",
+      "lat": 48.38,
+      "lon": 31.17,
+      "place": "Ukraine",
+      "location_precision": "country-centroid",
+      "location_method": "headline-keyword",
+      "location_verified": false
+    },
+    {
+      "title": "Vance calls out hecklers as he's booed at conservative conference",
+      "source": "BBC World",
+      "description": "The vice-president was speaking at AmericaFest, put on by Turning Point USA, the organisation previously run by his close friend Charlie Kirk, who was shot and killed in 2025.",
+      "category": "Geopolitics",
+      "region": "all",
+      "regions": [],
+      "kind": "news",
+      "url": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-20T15:29:13Z"
+    },
+    {
+      "title": "Ukraine launches fresh attack on Kerch bridge as Russia-Europe tensions rise",
+      "source": "The Guardian World",
+      "description": "Series of incidents in Europe signal apparent steep escalation of Moscow’s war on Ukraine beyond the frontline Ukraine launched an attack on the Kerch bridge connecting annexed Crimea to Russia for the second time in three days on Sunday, as a series of incidents elsewhere in Europe strongly indicated that Moscow was seeking to aggressively heighten tensions in order to erode the continent’s support for Kyiv. The attack, reportedly involving about 200 drones and rockets, brought train traffic on",
+      "category": "Geopolitics",
+      "region": "Europe",
+      "regions": [
+        "Europe"
+      ],
+      "kind": "news",
+      "url": "https://www.theguardian.com/world/2026/dec/20/ukraine-fresh-attack-kerch-bridge-russia-europe-tensions",
+      "published": "2026-12-20T15:28:15Z",
+      "lat": 55.75,
+      "lon": 37.62,
+      "place": "Moscow",
+      "location_precision": "city-reference",
+      "location_method": "description-lead-keyword",
+      "location_verified": false
+    },
+    {
+      "title": "Israeli PM Eisenkot condemns violence at rightwing protests as 43 police injured",
+      "source": "The Guardian World",
+      "description": "Prime minister urges opposition to ‘act responsibly’ after Netanyahu said he would fight against government ‘in the streets and everywhere’ The Israeli prime minister, Gadi Eisenkot, has condemned violence during mass rightwing protests on Saturday night against him and his government, vowing not to give in. “We will not surrender to violence,” Eisenkot said on Sunday at a cabinet meeting, during which he also urged the opposition to “act responsibly”. Continue reading...",
+      "category": "Geopolitics",
+      "region": "all",
+      "regions": [],
+      "kind": "news",
+      "url": "https://www.theguardian.com/world/2026/dec/20/gadi-eisenkot-condemns-violence-rightwing-protests-israel-police-injured",
+      "published": "2026-12-20T14:31:02Z"
+    },
+    {
+      "title": "How did a doctor banned from practicing medicine in Canada get licensed in Florida?",
+      "source": "The Guardian World",
+      "description": "And why does he recommend industrial bleach and antiparasitics to treat Covid, flu and cancer? Viliam “William” Makis lost his medical license in Canada in 2019 and was forbidden this year from referring to himself as a doctor in Alberta. Makis, whose research has been publicly supported by Florida’s surgeon general, Joseph Ladapo, now has an active medical license in Florida and is recommending antiparasitics and industrial bleach for illnesses on social media. He made a name for himself online",
+      "category": "Geopolitics",
+      "region": "Americas",
+      "regions": [
+        "Americas"
+      ],
+      "kind": "news",
+      "url": "https://www.theguardian.com/us-news/2026/dec/20/canada-doctor-florida",
+      "published": "2026-12-20T14:09:17Z",
+      "lat": 56.13,
+      "lon": -106.35,
+      "place": "Canada",
+      "location_precision": "country-centroid",
+      "location_method": "headline-keyword",
+      "location_verified": false
+    },
+    {
+      "title": "Guardian Essential poll: how Labor lost its mojo in 2026 in four charts",
+      "source": "The Guardian World",
+      "description": "One year ago, the government held an election-winning lead. If votes were cast today, Anthony Albanese would be packing his bags Get our breaking news email , free app or daily news podcast Anthony Albanese and his Labor government end the year bruised and on-the-nose with voters. One year ago, they held an election-winning lead, according to the Guardian Essential poll . But if votes were cast today, Albanese would be packing his bags to leave the Lodge. Albanese and Labor were tracking well in",
+      "category": "Geopolitics",
+      "region": "all",
+      "regions": [],
+      "kind": "news",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/21/guardian-essential-poll-how-labor-lost-its-mojo-in-2026-in-four-charts",
+      "published": "2026-12-20T14:00:10Z"
+    },
+    {
+      "title": "Maldives says it has documents showing historic claim to Chagos Islands",
+      "source": "BBC World",
+      "description": "Its government releases documents dating back to the 16th Century it says support the historic claim.",
+      "category": "Geopolitics",
+      "region": "all",
+      "regions": [],
+      "kind": "news",
+      "url": "https://www.bbc.co.uk/news/articles/cjvggrk1g2vgo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-20T13:11:23Z"
+    },
+    {
+      "title": "Protesters take to streets of Tel Aviv against new Israeli government – video",
+      "source": "The Guardian Middle East",
+      "description": "The Israeli prime minister, Gadi Eisenkot, has condemned violence during mass rightwing protests on Saturday night against him and his government, vowing not to give in. Scores of police officers were wounded and rioters were arrested as protests by supporters of the former prime minister Benjamin Netanyahu in Tel Aviv against Eisenkot’s new government turned violent. Police deployed water cannons, mounted officers and stun grenades to remove demonstrators from a road they had blocked Israeli PM",
+      "category": "Geopolitics",
+      "region": "Middle East",
+      "regions": [
+        "Middle East"
+      ],
+      "kind": "news",
+      "url": "https://www.theguardian.com/world/video/2026/dec/20/protesters-take-to-streets-of-tel-aviv-against-new-israeli-government-video",
+      "published": "2026-12-20T12:51:50Z"
+    },
+    {
+      "title": "SNL France gets off to tepid start with crying rappers, crepes and a cost of afterlife crisis",
+      "source": "The Guardian Europe",
+      "description": "Latest stab at a French Saturday Night Live should be on fertile ground but opening show suggests it may struggle Saturday Night Live has long kicked off with its famous “cold open” – a sketch with no intro or preamble. So how would the new French version of the US institution choose to serve up its own entrée froide ? With some easily digestible political satire, it turned out in Saturday’s inaugural instalment of SNL France. The series’ first guest host, the comedy radio, TV and standup stalwa",
+      "category": "Geopolitics",
+      "region": "Europe",
+      "regions": [
+        "Europe"
+      ],
+      "kind": "news",
+      "url": "https://www.theguardian.com/tv-and-radio/2026/dec/20/snl-france-saturday-night-live-tepid-start-review",
+      "published": "2026-12-20T12:44:48Z",
+      "lat": 46.6,
+      "lon": 2.21,
+      "place": "France",
       "location_precision": "country-centroid",
       "location_method": "headline-keyword",
       "location_verified": false
@@ -32,6 +214,17 @@
       "published": "2026-12-20T12:00:11Z"
     },
     {
+      "title": "The courage to speak out and defend human rights",
+      "source": "UN News",
+      "description": "Empathy is what drives Marcela de Jesús Natalia, whose greatest aspiration is for a fair and inclusive society.",
+      "category": "Humanitarian",
+      "region": "all",
+      "regions": [],
+      "kind": "news",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169026",
+      "published": "2026-12-20T12:00:00Z"
+    },
+    {
       "title": "Jordan executes three men over deadly church shooting",
       "source": "BBC World",
       "description": "They were executed alongside six others in what is the country's biggest mass execution in nearly a decade.",
@@ -45,23 +238,15 @@
       "published": "2026-12-20T11:32:25Z"
     },
     {
-      "title": "Eisenkot says government 'will not surrender' as Israel protests turn violent",
+      "title": "Israeli PM Eisenkot says government 'will not surrender' as protests turn violent",
       "source": "BBC World",
       "description": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.",
       "category": "Geopolitics",
-      "region": "Middle East",
-      "regions": [
-        "Middle East"
-      ],
+      "region": "all",
+      "regions": [],
       "kind": "news",
       "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-20T11:14:22Z",
-      "lat": 31.05,
-      "lon": 34.85,
-      "place": "Israel",
-      "location_precision": "country-centroid",
-      "location_method": "headline-keyword",
-      "location_verified": false
+      "published": "2026-12-20T11:14:22Z"
     },
     {
       "title": "Iran bans sale of GTA 6 over violence and nudity",
@@ -99,25 +284,6 @@
       "place": "Lebanon",
       "location_precision": "country-centroid",
       "location_method": "headline-keyword",
-      "location_verified": false
-    },
-    {
-      "title": "Israeli PM Eisenkot condemns violence at rightwing protests as 29 police injured",
-      "source": "The Guardian World",
-      "description": "Prime minister urges opposition to ‘act responsibly’ after Netanyahu said he would fight against government ‘in the streets and everywhere’ Israel protests - latest updates The Israeli prime minister, Gadi Eisenkot, has condemned violence during mass rightwing protests on Saturday night against him and his government, vowing not to give in. “We will not surrender to violence,” Eisenkot said on Sunday at a cabinet meeting, during which he also urged the opposition to “act responsibly”. Continue r",
-      "category": "Geopolitics",
-      "region": "Middle East",
-      "regions": [
-        "Middle East"
-      ],
-      "kind": "news",
-      "url": "https://www.theguardian.com/world/2026/dec/20/gadi-eisenkot-condemns-violence-rightwing-protests-israel-police-injured",
-      "published": "2026-12-20T08:58:49Z",
-      "lat": 31.05,
-      "lon": 34.85,
-      "place": "Israel",
-      "location_precision": "country-centroid",
-      "location_method": "description-lead-keyword",
       "location_verified": false
     },
     {
@@ -236,17 +402,6 @@
       "kind": "news",
       "url": "https://www.theguardian.com/world/2026/dec/20/belarusian-activist-ales-bialiatski-fight-democracy-europe",
       "published": "2026-12-20T05:00:57Z"
-    },
-    {
-      "title": "Vance calls out hecklers as he's booed at conservative conference",
-      "source": "BBC World",
-      "description": "The vice-president was speaking at AmericaFest, put on by Turning Point USA, the organisation previously run by his close friend Charlie Kirk, who was shot and killed in 2025.",
-      "category": "Geopolitics",
-      "region": "all",
-      "regions": [],
-      "kind": "news",
-      "url": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-20T04:15:07Z"
     },
     {
       "title": "Christmas flights cancelled as regional pilots battle Qantas over pay and conditions",
@@ -376,9 +531,9 @@
     },
     {
       "title": "How far back in time do you have to go to find an Australia as hot as 2026? Ancient trees offer clues",
-      "source": "The Guardian World",
+      "source": "The Guardian Environment",
       "description": "Scientists use Tasmanian pines to reveal 2,000 years of temperatures, but say it could be more than 100,000 years since the country was this warm Get our breaking news email , free app or daily news podcast Some of the trees were long dead, lying where they fell hundreds or even thousands of years ago. But as Dr Kathryn Allen tramped through the Tasmanian wilderness, she knew they still held secrets. “It’s logical. They’re out there growing and they care about the rainfall and the temperatures,”",
-      "category": "Geopolitics",
+      "category": "Disasters",
       "region": "Asia-Pacific",
       "regions": [
         "Asia-Pacific"
@@ -408,17 +563,6 @@
       "kind": "news",
       "url": "https://www.theguardian.com/world/2026/dec/19/six-police-injured-during-tel-aviv-protests-against-new-israeli-government",
       "published": "2026-12-19T22:46:48Z"
-    },
-    {
-      "title": "First Lady Melania Trump calls Republican's Epstein allegations 'lies'",
-      "source": "BBC World",
-      "description": "Thomas Massie had accused Donald Trump of resisting allowing files relating to Jeffrey Epstein to become public because they contained embarrassing information about his wife.",
-      "category": "Geopolitics",
-      "region": "all",
-      "regions": [],
-      "kind": "news",
-      "url": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-19T20:38:17Z"
     },
     {
       "title": "Police and courts crack down on France’s pre-Christmas protests",
@@ -457,19 +601,6 @@
       "location_precision": "country-centroid",
       "location_method": "headline-keyword",
       "location_verified": false
-    },
-    {
-      "title": "Anglo American copper mine in Chile ordered to suspend operations after spill",
-      "source": "BBC World",
-      "description": "Chile's environmental watchdog has ordered the mine, east of the capital, to halt work for 10 days.",
-      "category": "Geopolitics",
-      "region": "Americas",
-      "regions": [
-        "Americas"
-      ],
-      "kind": "news",
-      "url": "https://www.bbc.co.uk/news/articles/cm8686eyen6vo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-19T19:07:20Z"
     },
     {
       "title": "Ukraine charges man over Kyiv car bomb that killed military commander",
@@ -522,7 +653,7 @@
     },
     {
       "title": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
-      "source": "BBC World",
+      "source": "BBC Europe",
       "description": "Ukrainian officials have not released the name of the man they want to charge in absentia with terrorism offences.",
       "category": "Geopolitics",
       "region": "Europe",
@@ -577,17 +708,6 @@
       "location_precision": "country-centroid",
       "location_method": "headline-keyword",
       "location_verified": false
-    },
-    {
-      "title": "Sydney to host William's environmental Earthshot Prize in 2027",
-      "source": "BBC World",
-      "description": "The Prince of Wales says the region \"is on the frontline of so many of the challenges our planet faces\".",
-      "category": "Geopolitics",
-      "region": "all",
-      "regions": [],
-      "kind": "news",
-      "url": "https://www.bbc.co.uk/news/articles/c9m2j2kre53po?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-19T13:01:23Z"
     },
     {
       "title": "Girls and women are not a peripheral concern: we owe them more than our outrage | Ashley Judd",
@@ -683,7 +803,7 @@
     },
     {
       "title": "US says thousands of Somali refugees could be deported",
-      "source": "BBC World",
+      "source": "BBC Africa",
       "description": "The State Department claims Somali refugees present a \"persistent terrorist threat\" to the US.",
       "category": "Humanitarian",
       "region": "Africa",
@@ -719,19 +839,6 @@
       "published": "2026-12-19T06:49:56Z"
     },
     {
-      "title": "British man deported from Sweden ended up sleeping rough in UK",
-      "source": "The Guardian World",
-      "description": "Charles lived in Sweden for nearly a decade before he was forcibly separated from his wife and home A 65-year-old British man ended up sleeping rough in the UK after being deported from Sweden and forcibly separated from his wife and his home. Although born in Britain, Charles, an only child with no children himself, does not have family in the UK and had no home to go to when he was expelled from Sweden, where he had lived for almost 10 years. Continue reading...",
-      "category": "Geopolitics",
-      "region": "Europe",
-      "regions": [
-        "Europe"
-      ],
-      "kind": "news",
-      "url": "https://www.theguardian.com/politics/2026/dec/19/british-man-deported-from-sweden-ended-up-sleeping-rough-uk",
-      "published": "2026-12-19T06:00:29Z"
-    },
-    {
       "title": "Churchill's last surviving female spy tells how she smuggled secrets past the Nazis",
       "source": "BBC Europe",
       "description": "Paola Del Din, 103, tells the BBC she fears that the lessons of WW2 are being forgotten.",
@@ -756,17 +863,6 @@
       "kind": "news",
       "url": "https://www.theguardian.com/commentisfree/2026/dec/19/barcelona-catalonia-mayor-president-pasqual-maragall-death-lessons-socialism-celebration",
       "published": "2026-12-19T05:00:27Z"
-    },
-    {
-      "title": "Fiji extends state of disaster as El Niño fuels severe drought",
-      "source": "BBC World",
-      "description": "Water supplies are also under threat, with more than 65% of the country's monitored sources at critical levels.",
-      "category": "Disasters",
-      "region": "all",
-      "regions": [],
-      "kind": "news",
-      "url": "https://www.bbc.co.uk/news/articles/cknv4v5pg1leo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-19T04:47:47Z"
     },
     {
       "title": "Japan approves major defence spending boost in response to 'strong sense of crisis'",
@@ -1028,25 +1124,6 @@
       "published": "2026-12-18T20:06:26Z"
     },
     {
-      "title": "UN peacekeepers to phase out Lebanon withdrawal over next year",
-      "source": "BBC Middle East",
-      "description": "The United Nations Security Council has voted to adopt a resolution that allows the peacekeeping mission in Lebanon to continue to carry out some activities after the end of the force's mandate.",
-      "category": "Geopolitics",
-      "region": "Middle East",
-      "regions": [
-        "Middle East"
-      ],
-      "kind": "news",
-      "url": "https://www.bbc.co.uk/news/articles/c65y1yde4ke1o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-18T19:57:35Z",
-      "lat": 33.85,
-      "lon": 35.86,
-      "place": "Lebanon",
-      "location_precision": "country-centroid",
-      "location_method": "headline-keyword",
-      "location_verified": false
-    },
-    {
       "title": "Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial",
       "source": "BBC Americas",
       "description": "\"We are standing here, not because of hatred but because of love,\" his cousin told the crowd, which included immigrants and people who'd never met \"Jacky\".",
@@ -1149,25 +1226,6 @@
       "lat": 31.05,
       "lon": 34.85,
       "place": "Israel",
-      "location_precision": "country-centroid",
-      "location_method": "headline-keyword",
-      "location_verified": false
-    },
-    {
-      "title": "Canada’s top court cites racial profiling in forbidding arbitrary police stops",
-      "source": "The Guardian World",
-      "description": "Quebec police had wide latitude to pull over drivers, but court found race played large role in who was stopped Canada ’s top court said on Friday that laws allowing police to arbitrarily stop motorists violated their rights, as such powers disproportionately led to racial profiling. The landmark ruling related to Quebec’s highway safety code, which gave police wide latitude to pull over motorists: officers could stop vehicles without having to establish grounds for doing so, and the law provide",
-      "category": "Geopolitics",
-      "region": "Americas",
-      "regions": [
-        "Americas"
-      ],
-      "kind": "news",
-      "url": "https://www.theguardian.com/world/2026/dec/18/canada-court-racial-profiling-police",
-      "published": "2026-12-18T17:18:16Z",
-      "lat": 56.13,
-      "lon": -106.35,
-      "place": "Canada",
       "location_precision": "country-centroid",
       "location_method": "headline-keyword",
       "location_verified": false
@@ -2080,25 +2138,6 @@
       "kind": "news",
       "url": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-17T15:34:08Z"
-    },
-    {
-      "title": "Trump saying Ukraine doesn't want peace deal is 'nonsense', Zelensky says",
-      "source": "BBC Europe",
-      "description": "The Ukrainian president said Trump's remarks at the G20 summit in Miami showed he was \"taking Russia's side\".",
-      "category": "Geopolitics",
-      "region": "Europe",
-      "regions": [
-        "Europe"
-      ],
-      "kind": "news",
-      "url": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-17T14:55:05Z",
-      "lat": 48.38,
-      "lon": 31.17,
-      "place": "Ukraine",
-      "location_precision": "country-centroid",
-      "location_method": "headline-keyword",
-      "location_verified": false
     },
     {
       "title": "Seven missing after fire breaks out on Saudi-linked tanker off Djibouti's coast",
@@ -3027,25 +3066,6 @@
       "published": "2026-12-16T07:12:46Z"
     },
     {
-      "title": "Israel’s new security minister vows prison reforms amid scabies outbreak",
-      "source": "The Guardian Middle East",
-      "description": "Exclusive: Yair Golan to review detention policy after abuse of Palestinians normalised under far-right predecessor Israel’s new security minister has committed to improving conditions in prisons, as the country’s supreme court investigates an outbreak of scabies, an easily treatable disease that has maimed and likely killed Palestinian detainees. Yair Golan promised to review detention policy “as soon as possible” and act swiftly to tackle violations and hold abusers accountable. Continue readi",
-      "category": "Geopolitics",
-      "region": "Middle East",
-      "regions": [
-        "Middle East"
-      ],
-      "kind": "news",
-      "url": "https://www.theguardian.com/world/2026/dec/16/israels-new-security-minister-vows-prison-reforms-amid-scabies-outbreak",
-      "published": "2026-12-16T07:00:32Z",
-      "lat": 31.05,
-      "lon": 34.85,
-      "place": "Israel",
-      "location_precision": "country-centroid",
-      "location_method": "headline-keyword",
-      "location_verified": false
-    },
-    {
       "title": "Clashes erupt in Beirut amid Hezbollah crackdown threat",
       "source": "BBC Middle East",
       "description": "As the government in Lebanon vows to disarm Hezbollah, the militia and political party has been mobilising its supporters, sparking street protests in the capital, Beirut.",
@@ -3746,25 +3766,6 @@
       "lat": 48.38,
       "lon": 31.17,
       "place": "Ukraine",
-      "location_precision": "country-centroid",
-      "location_method": "headline-keyword",
-      "location_verified": false
-    },
-    {
-      "title": "Escalating violence in Sudan’s Blue Nile displaces thousands",
-      "source": "UN News",
-      "description": "Insecurity in Sudan’s Blue Nile state has displaced more than 257,000 people this year, roughly half of them children, the UN Children’s Fund, UNICEF, said on Monday in an update.",
-      "category": "Humanitarian",
-      "region": "Africa",
-      "regions": [
-        "Africa"
-      ],
-      "kind": "news",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1168997",
-      "published": "2026-12-14T12:00:00Z",
-      "lat": 12.86,
-      "lon": 30.22,
-      "place": "Sudan",
       "location_precision": "country-centroid",
       "location_method": "headline-keyword",
       "location_verified": false
@@ -9090,7 +9091,7 @@
   "classification_method": "keyword-heuristic",
   "location_method": "headline-or-lead-reference",
   "content_counts": {
-    "news": 385,
+    "news": 386,
     "podcast": 193,
     "research": 15
   },
