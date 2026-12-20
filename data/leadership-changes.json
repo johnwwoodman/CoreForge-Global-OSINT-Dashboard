@@ -1,7 +1,16 @@
 {
-  "updated": "2026-12-19",
+  "updated": "2026-12-20",
   "description": "Changes in collected candidate data; not independently confirmed political transitions.",
   "changes": [
+    {
+      "code": "GI",
+      "country": "Gibraltar",
+      "field": "headOfGovernment",
+      "previous": "Fabian Picardo",
+      "current": "Gemma Arias-Vasquez",
+      "detected": "2026-12-20",
+      "verification": "Unverified source-data change"
+    },
     {
       "code": "IL",
       "country": "Israel",
