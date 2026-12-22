@@ -1,34 +1,397 @@
 {
-  "updated": "2026-12-22T16:43:45.724548Z",
+  "updated": "2026-12-22T23:03:25.921292Z",
   "records": [
     {
-      "title": "Democrats vow to block reported sale of American Red Cross HQ to Trump library foundation",
-      "source": "BBC World",
-      "description": "The price is reportedly a quarter of the property's value - but a US government agency says \"all applicable laws\" were followed.",
+      "title": "Donald Trump greets Israeli prime minister Gadi Eisenkot with warm words",
+      "source": "The Guardian Middle East",
+      "description": "US president welcomes new leader to Mar-a-Lago, with private discussions likely to include ensuring Iran does not acquire nuclear weapon US politics: live updates Donald Trump has welcomed the Israeli prime minister, Gadi Eisenkot, to Mar-a-Lago for the first meeting since former leader Benjamin Netanyahu was ousted in an election defeat that could signal a shift on Israeli policy on Iran, Gaza, and violence in the West Bank. Trump has spoken positively about Eisenkot and indicated he is not rea",
+      "category": "Defence",
+      "region": "Middle East",
+      "regions": [
+        "Middle East"
+      ],
+      "kind": "news",
+      "url": "https://www.theguardian.com/world/2026/dec/22/donald-trump-israel-gadi-eisenkot-mar-a-lago",
+      "published": "2026-12-22T22:55:51Z",
+      "lat": 32.43,
+      "lon": 53.69,
+      "place": "Iran",
+      "location_precision": "country-centroid",
+      "location_method": "description-lead-keyword",
+      "location_verified": false
+    },
+    {
+      "title": "Rapper 50 Cent pardoned of drug-related crimes he committed at 19",
+      "source": "BBC Americas",
+      "description": "The Grammy Award winner, 51, says the non-violent offences still posed \"very real barriers\" in his life and career.",
       "category": "Geopolitics",
       "region": "Americas",
       "regions": [
         "Americas"
       ],
       "kind": "news",
+      "url": "https://www.bbc.co.uk/news/articles/cm700wj5n2n1o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-22T22:37:13Z"
+    },
+    {
+      "title": "Tech Life",
+      "source": "BBC Technology",
+      "description": "A fictional scenario tests international experts on how to handle an AI emergency.",
+      "category": "Cyber",
+      "region": "all",
+      "regions": [],
+      "kind": "news",
+      "url": "https://www.bbc.co.uk/sounds/play/w3ct8jz1?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-22T22:30:00Z"
+    },
+    {
+      "title": "New Israeli PM Eisenkot meets Trump for first time, with Iran high on agenda",
+      "source": "BBC World",
+      "description": "Israel's new prime minister flies to Florida on a trip which will set the tone of his relationship with Donald Trump.",
+      "category": "Geopolitics",
+      "region": "Middle East",
+      "regions": [
+        "Middle East"
+      ],
+      "kind": "news",
+      "url": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-22T22:17:03Z",
+      "lat": 32.43,
+      "lon": 53.69,
+      "place": "Iran",
+      "location_precision": "country-centroid",
+      "location_method": "headline-keyword",
+      "location_verified": false
+    },
+    {
+      "title": "Why are tensions high between the US and Cuba right now?",
+      "source": "BBC Americas",
+      "description": "A series of economic sanctions and Trump's escalating threats of military action have pushed tensions with Cuba to a new high.",
+      "category": "Defence",
+      "region": "Americas",
+      "regions": [
+        "Americas"
+      ],
+      "kind": "news",
+      "url": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-22T21:44:53Z"
+    },
+    {
+      "title": "Cool change brings some relief as Australia’s Christmas Day weather forecast comes into focus",
+      "source": "The Guardian World",
+      "description": "Temperature forecast to drop as much as 20C on Wednesday across south-east, with cool winds, storms and rain expected Get our breaking news email , free app or daily news podcast Substantial rain and a cool change overnight has helped firefighters battling grassfires in regional Victoria after heatwave temperatures and dangerous conditions sparked blazes across the south-east of Australia on Tuesday. Two days of extreme temperatures spurred by a pocket of hot air peaked on Tuesday afternoon for ",
+      "category": "Humanitarian",
+      "region": "Asia-Pacific",
+      "regions": [
+        "Asia-Pacific"
+      ],
+      "kind": "news",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/23/australia-heatwave-cool-change-christmas-day-weather",
+      "published": "2026-12-22T21:41:13Z"
+    },
+    {
+      "title": "Share Energy set to increase electricity prices by 21%",
+      "source": "BBC Business",
+      "description": "The supplier says it can no longer \"absorb\" an increase to the wholesale cost of electricity.",
+      "category": "Economics",
+      "region": "all",
+      "regions": [],
+      "kind": "news",
+      "url": "https://www.bbc.co.uk/news/articles/cxm224ey379lo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-22T21:37:36Z"
+    },
+    {
+      "title": "At least six killed in Zaporizhzhia by Russian attacks as Kyiv also hit",
+      "source": "The Guardian World",
+      "description": "City comes under intensifying strikes that Zelenskyy says are intended to split it in two by destroying its bridges A three-hour Russian bombardment on Zaporizhzhia has killed at least six people and injured nine, authorities have said, as Kyiv also came under attack. A child was among the injured in the south-eastern city of Zaporizhzhia, which has come under intensified attacks from Moscow this month. It had a prewar population of 700,000 and lies on the Dnipro River close to the frontline. Co",
+      "category": "Geopolitics",
+      "region": "Europe",
+      "regions": [
+        "Europe"
+      ],
+      "kind": "news",
+      "url": "https://www.theguardian.com/world/2026/dec/22/at-least-six-killed-in-zaporizhzhia-by-russian-attacks-as-kyiv-also-hit",
+      "published": "2026-12-22T21:33:45Z",
+      "lat": 50.45,
+      "lon": 30.52,
+      "place": "Kyiv",
+      "location_precision": "city-reference",
+      "location_method": "headline-keyword",
+      "location_verified": false
+    },
+    {
+      "title": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
+      "source": "BBC World",
+      "description": "The strikes on bridges come as Ukraine says it has successfully launched a new domestically produced ballistic missile.",
+      "category": "Defence",
+      "region": "Europe",
+      "regions": [
+        "Europe"
+      ],
+      "kind": "news",
+      "url": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-22T21:32:03Z",
+      "lat": 48.38,
+      "lon": 31.17,
+      "place": "Ukraine",
+      "location_precision": "country-centroid",
+      "location_method": "description-lead-keyword",
+      "location_verified": false
+    },
+    {
+      "title": "Severe weather threatens busy US holiday travel",
+      "source": "BBC Americas",
+      "description": "Powerful winter storms are hitting much of the US this week, bringing heavy rain and snow ahead of Christmas.",
+      "category": "Geopolitics",
+      "region": "Americas",
+      "regions": [
+        "Americas"
+      ],
+      "kind": "news",
+      "url": "https://www.bbc.co.uk/news/articles/crn88j3z3w00o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-22T21:24:46Z"
+    },
+    {
+      "title": "US plan to ‘erase’ a layer of public land management leads to widespread alarm",
+      "source": "The Guardian Environment",
+      "description": "Interior secretary Doug Burgum launches reorganization of frontline agencies managing parks and conservation Public lands advocates are raising deep concerns over a new plan from the Trump administration that will dramatically change how hundreds of millions of acres across the US are managed, potentially reducing already spread-thin parks staff and further hampering the government’s ability to regulate logging, mining, grazing and oil and gas drilling. Doug Burgum, the interior secretary, launc",
+      "category": "Disasters",
+      "region": "all",
+      "regions": [],
+      "kind": "news",
+      "url": "https://www.theguardian.com/us-news/2026/dec/22/trump-public-land-management",
+      "published": "2026-12-22T21:15:51Z"
+    },
+    {
+      "title": "Trump confirms deal to sell historic building near White House to his library foundation",
+      "source": "BBC World",
+      "description": "Critics say the $25m price tag is a fraction of the value of the Red Cross headquarters, while the Trump administration says it followed the law.",
+      "category": "Geopolitics",
+      "region": "all",
+      "regions": [],
+      "kind": "news",
       "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-22T16:34:13Z"
+      "published": "2026-12-22T21:08:21Z"
+    },
+    {
+      "title": "SpaceX makes historic double catch of Starship rocket",
+      "source": "BBC World",
+      "description": "The catch of Starship Flight 16's upper stage marks the first time both stages of an orbital rocket have been recovered.",
+      "category": "Geopolitics",
+      "region": "all",
+      "regions": [],
+      "kind": "news",
+      "url": "https://www.bbc.co.uk/news/videos/cq988yn96773o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-22T20:13:34Z"
+    },
+    {
+      "title": "What we know about Ukraine's new ballistic missile",
+      "source": "BBC World",
+      "description": "President Zelensky claims a ballistic missile developed in the country hit a Russian target successfully for the first time.",
+      "category": "Defence",
+      "region": "Europe",
+      "regions": [
+        "Europe"
+      ],
+      "kind": "news",
+      "url": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-22T20:04:03Z",
+      "lat": 48.38,
+      "lon": 31.17,
+      "place": "Ukraine",
+      "location_precision": "country-centroid",
+      "location_method": "headline-keyword",
+      "location_verified": false
+    },
+    {
+      "title": "Source of Mers virus cases in China remains unexplained",
+      "source": "BBC Asia",
+      "description": "No link between the people infected has been identified, leading scientists to say the outbreak needs to be managed carefully.",
+      "category": "Geopolitics",
+      "region": "Asia-Pacific",
+      "regions": [
+        "Asia-Pacific"
+      ],
+      "kind": "news",
+      "url": "https://www.bbc.co.uk/news/articles/cjn55ze74y5vo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-22T18:28:47Z",
+      "lat": 35.86,
+      "lon": 104.2,
+      "place": "China",
+      "location_precision": "country-centroid",
+      "location_method": "headline-keyword",
+      "location_verified": false
+    },
+    {
+      "title": "Former military officer loses challenge against Afghanistan killings inquiry",
+      "source": "The Guardian World",
+      "description": "Soldier fails in high court legal case against decision to refuse him access to restricted evidence A former senior military officer who served in Afghanistan has lost a legal challenge against the inquiry looking into allegations of unlawful killings there by British special forces. The soldier, known only as witness IIA126, had challenged the Afghanistan inquiry at the high court over its decision to refuse him and his lawyers access to restricted evidence. Continue reading...",
+      "category": "Defence",
+      "region": "Middle East",
+      "regions": [
+        "Middle East"
+      ],
+      "kind": "news",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/22/former-military-officer-loses-challenge-against-afghanistan-killings-inquiry",
+      "published": "2026-12-22T18:17:04Z",
+      "lat": 33.94,
+      "lon": 67.71,
+      "place": "Afghanistan",
+      "location_precision": "country-centroid",
+      "location_method": "headline-keyword",
+      "location_verified": false
+    },
+    {
+      "title": "Johannesburg mayor cuts services to Nigerian diplomatic mission over unpaid bill",
+      "source": "BBC World",
+      "description": "The cash-strapped city faces pressure to raise revenue as it has less than 14 days operating cash.",
+      "category": "Geopolitics",
+      "region": "Africa",
+      "regions": [
+        "Africa"
+      ],
+      "kind": "news",
+      "url": "https://www.bbc.co.uk/news/articles/c6n88y4lkl92o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-22T18:05:19Z"
+    },
+    {
+      "title": "12-day-old boy dies in Gaza as UN says Eisenkot government still blocking aid",
+      "source": "The Guardian World",
+      "description": "Ministers in new Israeli government have acknowledged ‘human tragedy’ but envoy says essential goods still denied The cold has killed a 12-day-old boy in Gaza, the fifth child to die from hypothermia there this winter, as a top UN official said Israel’s new government had not eased a blockade on desperately needed aid supplies. Ali al-Bahtiti died at the Patient’s Friends Benevolent Society hospital in Gaza City on Monday. His parents tried to place him in a hospital nursery at the weekend but i",
+      "category": "Humanitarian",
+      "region": "Middle East",
+      "regions": [
+        "Middle East"
+      ],
+      "kind": "news",
+      "url": "https://www.theguardian.com/world/2026/dec/22/israel-gaza-aid-blockade-un-hypothermia-cold-children",
+      "published": "2026-12-22T18:01:51Z",
+      "lat": 31.5,
+      "lon": 34.47,
+      "place": "Gaza",
+      "location_precision": "city-reference",
+      "location_method": "headline-keyword",
+      "location_verified": false
+    },
+    {
+      "title": "Tough new rules for water firms could blow £4bn hole in public finances, No 10 told",
+      "source": "The Guardian Environment",
+      "description": "Exclusive: Treasury warns liabilities for England and Wales’s water sector will be added to government balance sheet Greater state control of water companies and tough new rules are likely to blow a £4bn hole in the public finances, the Guardian has been told. Treasury officials have warned No 10 and the Department for Environment, Food and Rural Affairs that strict new rules governing bonuses and penalties for pollution at water companies are likely to result in the £80-90bn in liabilities for ",
+      "category": "Disasters",
+      "region": "all",
+      "regions": [],
+      "kind": "news",
+      "url": "https://www.theguardian.com/business/2026/dec/22/tough-new-rules-for-water-firms-could-blow-4bn-hole-in-public-finances-no-10-told",
+      "published": "2026-12-22T18:00:09Z"
     },
     {
       "title": "Six members of Maradona's medical team guilty of contributing to his death",
       "source": "BBC World",
-      "description": "The court has found six members of Maradona's medical team criminally responsible for his death in 2020.",
+      "description": "Maradona died while recovering at home from brain surgery to remove a blood clot.",
       "category": "Geopolitics",
       "region": "all",
       "regions": [],
       "kind": "news",
       "url": "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-22T16:22:21Z"
+      "published": "2026-12-22T17:58:06Z"
+    },
+    {
+      "title": "A better deal for gen Z would be good for us all | Letters",
+      "source": "The Guardian Europe",
+      "description": "Readers respond to an article by Polly Toynbee in which she argues that this maligned generation offers us hope Polly Toynbee is right to highlight concerns over negative stereotypes of younger people ( Ignore the brickbats: gen Z is the most maligned generation – yet it offers the most hope for all our futures, 15 December ). This is a problem for gen Z, but has been common to young people in many generations past too – for example, being apparent in the Equality and Human Rights Commission’s b",
+      "category": "Geopolitics",
+      "region": "Europe",
+      "regions": [
+        "Europe"
+      ],
+      "kind": "news",
+      "url": "https://www.theguardian.com/society/2026/dec/22/a-better-deal-for-gen-z-would-be-good-for-us-all",
+      "published": "2026-12-22T17:49:04Z"
+    },
+    {
+      "title": "Alleged Serbian war criminal to be extradited from UK",
+      "source": "BBC Europe",
+      "description": "Boro Marusic is to face trial in Croatia over alleged war crimes committed in 1991.",
+      "category": "Geopolitics",
+      "region": "Europe",
+      "regions": [
+        "Europe"
+      ],
+      "kind": "news",
+      "url": "https://www.bbc.co.uk/news/articles/cx300l79q1zdo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-22T17:48:49Z"
+    },
+    {
+      "title": "Nigeria shuts border crossings after influx of Arabs expelled from Niger",
+      "source": "BBC World",
+      "description": "Nigeria is in talks with Chad over the possible relocation of nearly 13,000 Arab migrants, authorities say.",
+      "category": "Geopolitics",
+      "region": "Africa",
+      "regions": [
+        "Africa"
+      ],
+      "kind": "news",
+      "url": "https://www.bbc.co.uk/news/articles/cxvgg3pz8zl2o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-22T17:38:10Z"
+    },
+    {
+      "title": "Major Xbox outage resolved after gamers were unable to log in and play games",
+      "source": "BBC Technology",
+      "description": "Xbox said it was investigating and \"working to get things back to normal as soon as possible\".",
+      "category": "Cyber",
+      "region": "all",
+      "regions": [],
+      "kind": "news",
+      "url": "https://www.bbc.co.uk/news/articles/cqvggl7ee3j3o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-22T17:21:29Z"
+    },
+    {
+      "title": "Houthis and Yemen government trade blame after strike kills 17",
+      "source": "BBC World",
+      "description": "The Houthis say Saudi aircraft bombed a camp of civilians, but the government says a Houthi ballistic missile hit the area.",
+      "category": "Economics",
+      "region": "Middle East",
+      "regions": [
+        "Middle East"
+      ],
+      "kind": "news",
+      "url": "https://www.bbc.co.uk/news/articles/crz99pyd2xn3o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-22T17:11:51Z",
+      "lat": 15.55,
+      "lon": 48.52,
+      "place": "Yemen",
+      "location_precision": "country-centroid",
+      "location_method": "headline-keyword",
+      "location_verified": false
+    },
+    {
+      "title": "Vulnerable sea turtle species at risk from microplastics in their eggs",
+      "source": "The Guardian Environment",
+      "description": "Eggs of olive ridleys on Panama coast that did not develop contained at least twice as much of the pollutant, research finds Mother sea turtles are passing fragments of plastic into their eggs, revealing an intergenerational transfer of contamination that scientists described as “heartbreaking”. Microplastics were found in more than three-quarters of the eggs of olive ridley sea turtles collected at two locations on the Pacific coast of Panama, according to a study published on Tuesday. Continue",
+      "category": "Disasters",
+      "region": "all",
+      "regions": [],
+      "kind": "news",
+      "url": "https://www.theguardian.com/environment/2026/dec/22/sea-turtles-olive-ridley-at-risk-microplastics-eggs",
+      "published": "2026-12-22T16:53:01Z"
+    },
+    {
+      "title": "Spain's Supreme Court upholds Luis Rubiales conviction over World Cup kiss",
+      "source": "BBC World",
+      "description": "Rubiales was convicted for kissing captain Jenni Hermoso without her consent after the 2023 World Cup final.",
+      "category": "Geopolitics",
+      "region": "Europe",
+      "regions": [
+        "Europe"
+      ],
+      "kind": "news",
+      "url": "https://www.bbc.co.uk/news/articles/ck799nqplw8eo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-22T16:41:08Z"
     },
     {
       "title": "Six members of Diego Maradona’s medical team convicted over footballer’s death",
       "source": "The Guardian World",
-      "description": "Three defendants guilty of homicide with conditional intent by omission and three of negligent homicide A court in Argentina on Tuesday convicted six members of Diego Maradona’s medical team of homicide over failings and inadequate care that the judges concluded had led to the football legend’s death in 2020. Three defendants were convicted of homicide with conditional intent by omission – including the lead neurosurgeon overseeing the former footballer’s treatment at the time – and three of neg",
+      "description": "Three defendants guilty of homicide with conditional intent by omission and three of negligent homicide A court in Argentina has convicted six members of Diego Maradona’s medical team of homicide over failings and inadequate care that judges concluded led to the football legend’s death in 2020. Three defendants were convicted of homicide with conditional intent by omission, including the lead neurosurgeon overseeing Maradona’s treatment at the time, and three of negligent homicide for failing to",
       "category": "Geopolitics",
       "region": "Americas",
       "regions": [
@@ -41,7 +404,7 @@
     {
       "title": "Luis Rubiales loses appeal against sexual assault conviction for kissing Jennifer Hermoso",
       "source": "The Guardian World",
-      "description": "Spanish supreme court upholds February 2025 ruling ‘Her freedom to decide on contact was compromised’ Spain’s supreme court has upheld Luis Rubiales’ conviction for sexual assault for kissing the Spain forward Jennifer Hermoso without her permission following the World Cup final in August 2023. The former president of the Spanish football federation had appealed against the Court ruling in February 2025 in which he was found guilty of sexual assault but acquitted on charges of coercion. That sen",
+      "description": "Spanish supreme court upholds February 2025 ruling ‘Her freedom to decide on contact was compromised’ Spain’s supreme court has upheld Luis Rubiales’s conviction for sexual assault for kissing the Spain forward Jennifer Hermoso without her permission following the World Cup final in August 2023. The former president of the Spanish football federation had appealed against the court ruling in February 2025 in which he was found guilty of sexual assault but acquitted on charges of coercion. That se",
       "category": "Geopolitics",
       "region": "Europe",
       "regions": [
@@ -63,25 +426,6 @@
       "published": "2026-12-22T15:19:34Z"
     },
     {
-      "title": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
-      "source": "BBC World",
-      "description": "The strikes on bridges come as Ukraine says it has successfully launched a new domestically produced ballistic missile.",
-      "category": "Defence",
-      "region": "Europe",
-      "regions": [
-        "Europe"
-      ],
-      "kind": "news",
-      "url": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-22T15:18:27Z",
-      "lat": 48.38,
-      "lon": 31.17,
-      "place": "Ukraine",
-      "location_precision": "country-centroid",
-      "location_method": "description-lead-keyword",
-      "location_verified": false
-    },
-    {
       "title": "Festive 1p supermarket veg sale causes farmer fury",
       "source": "BBC Business",
       "description": "Farmers are angry store vegetable bags are being sold for 1p while they struggle with rising costs.",
@@ -91,17 +435,6 @@
       "kind": "news",
       "url": "https://www.bbc.co.uk/news/articles/cmdxxrky7xpeo?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-22T15:02:11Z"
-    },
-    {
-      "title": "Major Xbox outage stops some gamers from logging in and playing games",
-      "source": "BBC Technology",
-      "description": "Xbox said it was investigating and \"working to get things back to normal as soon as possible\".",
-      "category": "Cyber",
-      "region": "all",
-      "regions": [],
-      "kind": "news",
-      "url": "https://www.bbc.co.uk/news/articles/cqvggl7ee3j3o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-22T15:01:38Z"
     },
     {
       "title": "Britain may veto Argentina joining trade deal over ‘economic warfare’ against Falklands",
@@ -162,25 +495,6 @@
       "published": "2026-12-22T14:11:48Z"
     },
     {
-      "title": "New Israeli PM Eisenkot to meet Trump for first time, with Iran high on agenda",
-      "source": "BBC World",
-      "description": "Israel's new prime minister flies to Florida on a trip which will set the tone of his relationship with Donald Trump.",
-      "category": "Geopolitics",
-      "region": "Middle East",
-      "regions": [
-        "Middle East"
-      ],
-      "kind": "news",
-      "url": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-22T14:07:48Z",
-      "lat": 32.43,
-      "lon": 53.69,
-      "place": "Iran",
-      "location_precision": "country-centroid",
-      "location_method": "headline-keyword",
-      "location_verified": false
-    },
-    {
       "title": "Top Democrat says a US invasion of Cuba would be an 'invitation to disaster'",
       "source": "BBC Americas",
       "description": "Military action, which some believe may happen soon, could lead to a costly occupation, the incoming chairman of the Senate Armed Services Committee tells the BBC.",
@@ -226,7 +540,7 @@
     {
       "title": "Chinese spies thought to have targeted US news site reporting on national security",
       "source": "The Guardian World",
-      "description": "Investigation by Hewa Network finds link between attack on The Intercept tip line and Chinese hacking tools Suspected Chinese spies took control of a confidential tip line for a US news website specialising in national security stories, according to an investigation that has led to fresh concerns about cyber-espionage threats to journalism. It emerged in July that an account on the encrypted messaging app Signal intended for use by confidential sources to contact The Intercept , a New York outle",
+      "description": "Investigation by Hewa Network finds link between attack on the Intercept tip line and Chinese hacking tools Suspected Chinese spies took control of a confidential tip line for a US news website specialising in national security stories, according to an investigation that has led to fresh concerns about cyber-espionage threats to journalism. It emerged in July that an account on the encrypted messaging app Signal intended for use by confidential sources to contact the Intercept , a New York outle",
       "category": "Cyber",
       "region": "Asia-Pacific",
       "regions": [
@@ -261,12 +575,14 @@
       "published": "2026-12-22T13:01:04Z"
     },
     {
-      "title": "Nearly one in 10 recently-bought properties selling at a loss as house price downturn hits",
+      "title": "Nearly one in 10 recently bought properties selling at a loss as Australia’s house price downturn hits",
       "source": "The Guardian World",
-      "description": "Those selling homes in Melbourne, ACT and Sydney most likely to lose money, as experts says recent buyers have had little time to accumulate gains Get our breaking news email , free app or daily news podcast Almost one in 10 recent property buyers who sold in the September quarter recorded a loss, as the nation’s largest housing downturn in 40 years puts the squeeze on new homeowners looking to sell. Continue reading...",
+      "description": "Those selling homes in Melbourne, ACT and Sydney most likely to lose money, as experts says recent buyers have had little time to accumulate gains Get our breaking news email , free app or daily news podcast Almost one in 10 recent property buyers who sold in the September quarter recorded a loss, as Australia’s largest housing downturn in 40 years puts the squeeze on new homeowners looking to sell. Of the properties bought within the past two years and sold during that quarter, 9.9% ended up in",
       "category": "Geopolitics",
-      "region": "all",
-      "regions": [],
+      "region": "Asia-Pacific",
+      "regions": [
+        "Asia-Pacific"
+      ],
       "kind": "news",
       "url": "https://www.theguardian.com/australia-news/2026/dec/23/one-in-10-recently-bought-properties-selling-at-a-loss-as-housing-downturn-squeezes-new-owners",
       "published": "2026-12-22T13:01:03Z"
@@ -274,7 +590,7 @@
     {
       "title": "Packed in cages, cowering and soiled – the ducks and geese force-fed and fattened for foie gras",
       "source": "The Guardian Europe",
-      "description": "For many, the delicacy is the star of the table at Christmas and new year but the brutal feeding process used to enlarge the birds’ liver is hard to stomach At first sight, it looks idyllic. Crowds of curious grey geese with skirts of white feathers come to the fence. During the day they roam outside and then are shut in barns at night, safe from predators such as foxes and pine martens. But once the ducks and geese are about three months old, their lives drastically change – they are moved from",
+      "description": "For many, the delicacy is the star of the table at Christmas and new year but the brutal feeding process used to enlarge the birds’ liver is hard to stomach At first sight, it looks idyllic. Crowds of curious grey geese with skirts of white feathers come to the fence. During the day they roam outside and then are shut in barns at night, safe from predators such as foxes and pine martens. But once the ducks and geese are about three months old, their lives change – they are moved from the pasture",
       "category": "Geopolitics",
       "region": "Europe",
       "regions": [
@@ -392,6 +708,56 @@
       "location_verified": false
     },
     {
+      "title": "World News in Brief: UN aid reaches 95 million people in 2026,Yemen displacement could double, DR Congo Ebola response disrupted",
+      "source": "UN News",
+      "description": "The UN and its partners reached 95 million people with life-saving support in 2026 despite deep cuts to aid – proof, UN relief chief Tom Fletcher said on Tuesday, that coordination, local partners and pooled funds deliver, even against immense odds.",
+      "category": "Humanitarian",
+      "region": "Middle East",
+      "regions": [
+        "Middle East",
+        "Africa"
+      ],
+      "kind": "news",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169058",
+      "published": "2026-12-22T12:00:00Z",
+      "lat": 15.55,
+      "lon": 48.52,
+      "place": "Yemen",
+      "location_precision": "country-centroid",
+      "location_method": "headline-keyword",
+      "location_verified": false
+    },
+    {
+      "title": "Catherine Pollard: A career behind the scenes at the United Nations",
+      "source": "UN News",
+      "description": "Catherine Pollard, a veteran UN official with decades of experience in the Organization, has been recommended by the UN Security Council to serve as caretaker Secretary-General, a position that would make her the first woman to lead the United Nations if appointed by the General Assembly.",
+      "category": "Humanitarian",
+      "region": "all",
+      "regions": [],
+      "kind": "news",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169057",
+      "published": "2026-12-22T12:00:00Z"
+    },
+    {
+      "title": "Childhood goes underground in Ukraine as fifth Christmas of full-scale war nears",
+      "source": "UN News",
+      "description": "Relentless attacks are forcing hundreds of thousands of children in Ukraine to spend more of their childhood underground, where they learn, sleep and in some cases undergo surgery, the UN children’s agency (UNICEF) warned on Tuesday.",
+      "category": "Humanitarian",
+      "region": "Europe",
+      "regions": [
+        "Europe"
+      ],
+      "kind": "news",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169054",
+      "published": "2026-12-22T12:00:00Z",
+      "lat": 48.38,
+      "lon": 31.17,
+      "place": "Ukraine",
+      "location_precision": "country-centroid",
+      "location_method": "headline-keyword",
+      "location_verified": false
+    },
+    {
       "title": "As super El Niño peaks, impact will last through 2027",
       "source": "UN News",
       "description": "As 2026 comes to an end, the super El Niño phenomenon is approaching its peak before gradually weakening, the World Meteorological Organization (WMO) announced on Tuesday.",
@@ -414,22 +780,9 @@
       "published": "2026-12-22T11:56:42Z"
     },
     {
-      "title": "Nigeria shuts border crossings after influx of Arabs expelled from Niger",
-      "source": "BBC World",
-      "description": "Nigeria is in talks with Chad over the possible relocation of nearly 13,000 Arab migrants, authorities say.",
-      "category": "Geopolitics",
-      "region": "Africa",
-      "regions": [
-        "Africa"
-      ],
-      "kind": "news",
-      "url": "https://www.bbc.co.uk/news/articles/cxvgg3pz8zl2o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-22T11:40:09Z"
-    },
-    {
       "title": "Tribunal overturns order for Mark Latham to pay Sydney MP Alex Greenwich $100,000",
       "source": "The Guardian World",
-      "description": "New South Wales civil and administrative tribunal (Ncat) finds it lacks authority to judge Latham’s claim of constitutional breach A tribunal has thrown out a previous decision ordering Mark Latham to pay $100,000 to independent Sydney MP Alex Greenwich as compensation for alleged homosexual vilification and workplace sexual harassment. Greenwich vowed to appeal the “deeply frustrating” decision, after the New South Wales civil and administrative tribunal (Ncat) found it lacked authority to judg",
+      "description": "New South Wales civil and administrative tribunal finds it lacks authority to judge Latham’s claim of constitutional breach A tribunal has thrown out a previous decision ordering Mark Latham to pay $100,000 to independent Sydney MP Alex Greenwich as compensation for alleged homosexual vilification and workplace sexual harassment. Greenwich vowed to appeal the “deeply frustrating” decision, after the New South Wales civil and administrative tribunal (Ncat) found it lacked authority to judge Latha",
       "category": "Geopolitics",
       "region": "all",
       "regions": [],
@@ -451,7 +804,7 @@
     {
       "title": "‘Our mission was to hold on as long as we could’: 320 days in a bunker on Ukraine’s frontline",
       "source": "The Guardian World",
-      "description": "Kyrylo and his comrades were prepared to hunker down for up to six weeks. But the time for the relief unit to arrive came and went When Kyrylo and three colleagues from Ukraine’s 65th Brigade approached the frontline position near Zaporizhzhia that they had been ordered to hold, he believed they would be in the dugout for a month – perhaps six weeks at most Two metres long by two metres wide, the crude shelter was too small for them to stand up in. The nearest Russian forces were so close that K",
+      "description": "Kyrylo and his comrades were prepared to hunker down for up to six weeks. But the time for the relief unit to arrive came and went When Kyrylo and three colleagues from Ukraine’s 65th Brigade approached the frontline position near Zaporizhzhia that they had been ordered to hold, he believed they would be in the dugout for a month – perhaps six weeks at most. Two metres long by two metres wide, the crude shelter was too small for them to stand up in. The nearest Russian forces were so close that ",
       "category": "Humanitarian",
       "region": "Europe",
       "regions": [
@@ -536,17 +889,6 @@
       "published": "2026-12-22T09:00:02Z"
     },
     {
-      "title": "Guardian readers raise more than £400,000 for charity appeal",
-      "source": "The Guardian Environment",
-      "description": "Donations from thousands of people will help emergency responses to climate-related disasters around the world Donate to the 2026 Guardian charity appeal here More than £400,000 has been raised so far by generous readers for this year’s Guardian charity appeal , which is in support of some of the world’s poorest communities devastated by climate breakdown, including severe floods, drought and fires. The Guardian has partnered with three charities for the 2026 appeal, which runs into the new year",
-      "category": "Disasters",
-      "region": "all",
-      "regions": [],
-      "kind": "news",
-      "url": "https://www.theguardian.com/society/2026/dec/22/guardian-charity-appeal-2026-climate-disasters",
-      "published": "2026-12-22T08:14:35Z"
-    },
-    {
       "title": "Deal to unify Libya after 15 years of east-west division falters over incendiary report",
       "source": "The Guardian World",
       "description": "Man proposed by US to become president allegedly linked to destabilisation plot against western Libya this summer A deal to end to 15 years of military and political divisions between east and west Libya has been put in jeopardy by an internal military report claiming the man proposed by the US to become president of a united Libya was linked to a plot in August to destabilise the country’s west and assassinate some of its key leaders. The report, seen by the Guardian, names those involved in th",
@@ -610,21 +952,8 @@
       "published": "2026-12-22T07:28:17Z"
     },
     {
-      "title": "Hack involving Queensland Health affects 30,000 people as cyber-attacks in Australia surge 70% in a year",
-      "source": "The Guardian World",
-      "description": "State Trustees Victoria and JB Hi-Fi among latest organisations to report being affected by hacks Get our breaking news email , free app or daily news podcast The data of nearly 30,000 people and 6,900 businesses have been accessed in a hack involving Queensland Health as security agencies reveal cyber-attacks in Australia have surged by more than 70% compared with 2025. The latest reported cybersecurity breach, which affected Queensland Health’s third-party licensing and regulatory compliance p",
-      "category": "Cyber",
-      "region": "Asia-Pacific",
-      "regions": [
-        "Asia-Pacific"
-      ],
-      "kind": "news",
-      "url": "https://www.theguardian.com/technology/2026/dec/22/australia-cyber-attacks-national-cabinet-protect-yourself-online-albanese-warns",
-      "published": "2026-12-22T07:12:12Z"
-    },
-    {
       "title": "Sweden has highest rate of post-Brexit residency rejections in EU, data shows",
-      "source": "The Guardian World",
+      "source": "The Guardian Europe",
       "description": "Country-by-country data analysed by UK Foreign Office reveals one in 10 refused applications were in Sweden British people had a higher chance of being refused post-Brexit residency in Sweden than in any other country in the EU, data shows. Country-by-country data analysed by the UK Foreign Office reveals that one in 10 refused applications for post-Brexit residency were in Sweden, even though it is estimated to have hosted fewer than one in 50 of all British citizens living across the EU in 202",
       "category": "Geopolitics",
       "region": "Europe",
@@ -664,19 +993,6 @@
       "kind": "news",
       "url": "https://www.bbc.co.uk/news/articles/cr3wg95qg53eo?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-22T06:16:27Z"
-    },
-    {
-      "title": "TV drama based on Cachou the poisoned bear sparks row in rural Spain",
-      "source": "The Guardian Europe",
-      "description": "Authorities in region where animal died have accused series of peddling rural stereotypes, but makers say it is fictional Authorities in a small region of the Spanish Pyrenees have accused the makers of a new TV drama based on the notorious poisoning of a brown bear of peddling urban-centric “stereotypes and distortions” that are damaging the reputation of the area and its inhabitants. The thriller Matar a un oso (The Killing of a Bear) is inspired by the death of Cachou, a six-year-old 140kg (3",
-      "category": "Geopolitics",
-      "region": "Europe",
-      "regions": [
-        "Europe"
-      ],
-      "kind": "news",
-      "url": "https://www.theguardian.com/world/2026/dec/22/matar-a-un-oso-cachou-bear-spain-sparks-row",
-      "published": "2026-12-22T06:00:56Z"
     },
     {
       "title": "Human rights experts urge Oman to call off deportation of Guantánamo Yemenis",
@@ -810,25 +1126,6 @@
       "kind": "news",
       "url": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-22T02:55:57Z"
-    },
-    {
-      "title": "Ukraine war briefing: Kyiv says 100 sq km of frontline territory reclaimed across eastern Donbas",
-      "source": "The Guardian Europe",
-      "description": "Ukrainian military says land captured as part of ‘Operation Vivaldi’, in industrial heartland that Vladimir Putin has long coveted. What we know on day 1,763 Continue reading...",
-      "category": "Defence",
-      "region": "Europe",
-      "regions": [
-        "Europe"
-      ],
-      "kind": "news",
-      "url": "https://www.theguardian.com/world/2026/dec/22/ukraine-war-briefing-kyiv-says-100-sq-km-of-frontline-territory-reclaimed-across-eastern-donbas",
-      "published": "2026-12-22T00:48:33Z",
-      "lat": 50.45,
-      "lon": 30.52,
-      "place": "Kyiv",
-      "location_precision": "city-reference",
-      "location_method": "headline-keyword",
-      "location_verified": false
     },
     {
       "title": "Laundry, shopping or hit the town - how New York parents are using a night of free childcare",
@@ -987,11 +1284,13 @@
     },
     {
       "title": "Two polar bears killed in Iceland after rare sighting in country",
-      "source": "BBC World",
+      "source": "BBC Europe",
       "description": "The animals, thought to be mother and cub, were shot as they were \"unpredictable predators\", police said.",
       "category": "Geopolitics",
-      "region": "all",
-      "regions": [],
+      "region": "Europe",
+      "regions": [
+        "Europe"
+      ],
       "kind": "news",
       "url": "https://www.bbc.co.uk/news/articles/c5evvjwm0l7no?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-21T18:58:37Z"
@@ -1041,11 +1340,13 @@
     },
     {
       "title": "Large mosaic unearthed at school where Aristotle taught Alexander the Great",
-      "source": "BBC World",
+      "source": "BBC Europe",
       "description": "Greece's culture minister says the discovery is \"one of the most beautiful\" mosaics from the Classical era.",
       "category": "Geopolitics",
-      "region": "all",
-      "regions": [],
+      "region": "Europe",
+      "regions": [
+        "Europe"
+      ],
       "kind": "news",
       "url": "https://www.bbc.co.uk/news/articles/c9j3356xl2rno?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-21T17:59:27Z"
@@ -1096,7 +1397,7 @@
     },
     {
       "title": "Israel tightens minister’s protection as he warns of ‘Netanyahu’s intifada’",
-      "source": "The Guardian World",
+      "source": "The Guardian Middle East",
       "description": "Yair Golan says ‘elected officials are under attack’ after violent far-right protests and incitement by opposition politicians Israel has increased protection for the security minister, Yair Golan, after a week of violent far-right protests and incitement by opposition politicians prompted warnings that Benjamin Netanyahu is attempting a violent insurrection in an attempt to return to power. Crowds thousands strong have blocked roads, hunted down Palestinian drivers while shouting “death to Arab",
       "category": "Geopolitics",
       "region": "Middle East",
@@ -1115,11 +1416,12 @@
     },
     {
       "title": "Greenland's PM says plan made in case he was seized by US",
-      "source": "BBC World",
+      "source": "BBC Europe",
       "description": "Jens-Frederik Nielsen says a plan was put in place after the US capture of Venezuela's leader raised fears of a similar operation.",
       "category": "Geopolitics",
-      "region": "Americas",
+      "region": "Europe",
       "regions": [
+        "Europe",
         "Americas"
       ],
       "kind": "news",
@@ -1216,19 +1518,6 @@
       "kind": "news",
       "url": "https://www.bbc.co.uk/news/articles/cmn002vzxyg9o?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-21T14:02:10Z"
-    },
-    {
-      "title": "Four Seasons frontman Frankie Valli dies aged 92",
-      "source": "BBC Americas",
-      "description": "The American singer rose to fame in the 60s and 70s and was known for hits such as Oh What a Night and Can't Take My Eyes Off You.",
-      "category": "Geopolitics",
-      "region": "Americas",
-      "regions": [
-        "Americas"
-      ],
-      "kind": "news",
-      "url": "https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-21T13:26:08Z"
     },
     {
       "title": "Buzz off! Swarm of bees stops game in Benin",
@@ -2079,17 +2368,6 @@
       "location_verified": false
     },
     {
-      "title": "BBQ was used to heat home, fire service says",
-      "source": "BBC Business",
-      "description": "Fires involving portable heaters are also on the rise, according to an officer based in Hull.",
-      "category": "Economics",
-      "region": "all",
-      "regions": [],
-      "kind": "news",
-      "url": "https://www.bbc.co.uk/news/articles/ckg5rjlgnj69o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-20T07:40:58Z"
-    },
-    {
       "title": "Kenya’s Ogiek people accuse scientists of ‘robbery’ over study on self-medicating elephants",
       "source": "The Guardian World",
       "description": "The Indigenous minority has condemned researchers for publishing traditional knowledge without consent An academic paper that drew international headlines with its accounts of elephants self-medicating has been condemned by members of Kenya’s Indigenous Ogiek minority, who say their traditional knowledge was published without their collective consent. The study, published in the journal Scientific Reports in September, documented observations of how African elephants are thought to use dozens of",
@@ -2576,45 +2854,6 @@
       "location_verified": false
     },
     {
-      "title": "Miliband warns US against renewing hostilities against Iran",
-      "source": "The Guardian Middle East",
-      "description": "UK foreign secretary underlines impact of conflict on cost of living during summit of European and Middle Eastern ministers in Berlin The start of 2027 must bring an end to the Iran conflict through diplomacy and not escalation, Ed Miliband, the UK foreign secretary, said in an attempt to send a clear message to the US that renewed military hostilities would not be welcomed. Speaking at a meeting of eight foreign ministers in Berlin on Friday, Miliband underlined the continuing impact of the war",
-      "category": "Geopolitics",
-      "region": "Middle East",
-      "regions": [
-        "Middle East",
-        "Europe"
-      ],
-      "kind": "news",
-      "url": "https://www.theguardian.com/world/2026/dec/18/miliband-warns-us-against-renewing-hostilities-against-iran",
-      "published": "2026-12-18T17:17:44Z",
-      "lat": 32.43,
-      "lon": 53.69,
-      "place": "Iran",
-      "location_precision": "country-centroid",
-      "location_method": "headline-keyword",
-      "location_verified": false
-    },
-    {
-      "title": "Gadi Eisenkot accuses Israeli far right of inciting racist violence after attacks on Palestinians",
-      "source": "The Guardian Middle East",
-      "description": "Prime minister points finger at predecessor and promises his government will crack down on the violence Israel’s prime minister, Gadi Eisenkot, has said that the country’s far-right opposition is inciting racist violence for political gain, after days of attacks on Palestinian citizens including a bus driver and municipal landscape gardeners. In the week since Eisenkot took power, anti-government protests have escalated repeatedly into mob assaults by crowds chanting “Death to Arabs”, “May their",
-      "category": "Geopolitics",
-      "region": "Middle East",
-      "regions": [
-        "Middle East"
-      ],
-      "kind": "news",
-      "url": "https://www.theguardian.com/world/2026/dec/18/gadi-eisenkot-israel-far-right-racist-violence-attacks-palestinians",
-      "published": "2026-12-18T17:00:44Z",
-      "lat": 31.05,
-      "lon": 34.85,
-      "place": "Israel",
-      "location_precision": "country-centroid",
-      "location_method": "description-lead-keyword",
-      "location_verified": false
-    },
-    {
       "title": "We have never seen this many cyber-attacks. This is why they're happening",
       "source": "BBC Business",
       "description": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
@@ -2997,17 +3236,6 @@
       "published": "2026-12-18T00:17:57Z"
     },
     {
-      "title": "Crack in California cliffside amid record tides prompts emergency repair work",
-      "source": "The Guardian Environment",
-      "description": "Ritz-Carlton, Laguna Nigel, which is perched on top of the cliff, owns the slope where the crack appeared An alarming crack in a southern California cliffside below a luxury hotel has prompted emergency repair work, as record high tides and storms continue to hit the region’s shoreline during an El Niño year. Video captured by an observer this week showed debris toppled down a slope and dust spewed into the air near Dana Point’s Salt Creek beach as crews removed loose rocks. Continue reading...",
-      "category": "Disasters",
-      "region": "all",
-      "regions": [],
-      "kind": "news",
-      "url": "https://www.theguardian.com/us-news/2026/dec/17/california-cliffside-crack-el-nino-ritz-carlton",
-      "published": "2026-12-18T00:04:50Z"
-    },
-    {
       "title": "Amazon versus Walmart – the race for faster delivery",
       "source": "BBC Business",
       "description": "The two retail giants are investing billions of dollars in speeding up delivery. Who will win?",
@@ -3054,19 +3282,6 @@
       "kind": "news",
       "url": "https://www.bbc.co.uk/news/articles/cme399v0xq9ro?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-17T22:41:23Z"
-    },
-    {
-      "title": "Police sent to HQ of Spain's far-right Vox party in EU fraud inquiry",
-      "source": "BBC Europe",
-      "description": "It comes as Vox continues talks on forming a potential coalition government as a junior partner.",
-      "category": "Geopolitics",
-      "region": "Europe",
-      "regions": [
-        "Europe"
-      ],
-      "kind": "news",
-      "url": "https://www.bbc.co.uk/news/articles/c6kgvvkj4q8vo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-17T22:13:02Z"
     },
     {
       "title": "Egypt to train new police force in Gaza after deal with Trump’s Board of Peace",
@@ -3348,19 +3563,6 @@
       "published": "2026-12-17T06:42:37Z"
     },
     {
-      "title": "India and EU sign 'mother of all deals' as Trump reshapes global trade",
-      "source": "BBC Asia",
-      "description": "India and EU sign landmark trade deal, opening markets and reshaping ties amid Trump's global tariff wars.",
-      "category": "Economics",
-      "region": "Asia-Pacific",
-      "regions": [
-        "Asia-Pacific"
-      ],
-      "kind": "news",
-      "url": "https://www.bbc.co.uk/news/articles/c61wrrqwve1do?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-17T06:22:05Z"
-    },
-    {
       "title": "Toxic fumes, trespassers and 100lb fish: the strange final days of the UK’s last coal plant",
       "source": "The Guardian Long Read",
       "description": "How do you take an industrial behemoth out of action? And how do you keep out the people desperate for a last look inside? The crime issue of the Long Read magazine is out now. Click here to order The beginning of Sean Atton’s long watch happened to fall in January 2024, during a cold spell, when temperatures across Britain dropped below freezing. At the time, Atton was site manager at the Ratcliffe-on-Soar power station in Nottinghamshire. As the only coal-dependent plant of its kind in the cou",
@@ -3632,17 +3834,6 @@
       "location_verified": false
     },
     {
-      "title": "Bhutan certified malaria-free by WHO",
-      "source": "UN News",
-      "description": "Bhutan has been certified malaria-free by the World Health Organization (WHO), which on Wednesday hailed the country's decades-long commitment to tackling the potentially deadly disease.",
-      "category": "Humanitarian",
-      "region": "all",
-      "regions": [],
-      "kind": "news",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169011",
-      "published": "2026-12-16T12:00:00Z"
-    },
-    {
       "title": "Tuna sourced from fishery accused of forced labour should have ecolabel suspended, say campaigners",
       "source": "The Guardian Environment",
       "description": "Unions and rights groups call on the UK’s Marine Stewardship Council to act, saying ‘a blue tick must never hide human rights abuses’ A UK-based “blue tick” seafood sustainability label is under pressure from unions, migrant workers and rights groups to suspend a large tuna fishery from its certification assessment , after widespread allegations of forced labour onboard its distant water vessels. The Trans-Pacific tuna longline fishery supplies tuna to StarKist, a leading US canned tuna brand, a",
@@ -3843,30 +4034,6 @@
       "published": "2026-12-15T14:29:54Z"
     },
     {
-      "title": "Be ‘clear-eyed’ about AI risks, embrace opportunities: General Assembly President",
-      "source": "UN News",
-      "description": "Artificial intelligence (AI) has immense potential to accelerate development, but growing inequalities in access and mounting safety concerns threaten to undermine its benefits, the UN General Assembly heard on Tuesday.",
-      "category": "Humanitarian",
-      "region": "all",
-      "regions": [],
-      "kind": "news",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169009",
-      "published": "2026-12-15T12:00:00Z"
-    },
-    {
-      "title": "Cuba facing its ‘most difficult year’ in decades",
-      "source": "UN News",
-      "description": "Health, water and food needs across Cuba have grown dramatically since US sanctions were tightened in January, in what may be the most difficult year in the country’s recent history, the UN’s top official there told journalists on Tuesday.",
-      "category": "Humanitarian",
-      "region": "Americas",
-      "regions": [
-        "Americas"
-      ],
-      "kind": "news",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169010",
-      "published": "2026-12-15T12:00:00Z"
-    },
-    {
       "title": "‘Send them back’: how remigration entered the political mainstream - video",
       "source": "The Guardian Europe",
       "description": "Germany has just elected its first far-right state premier since the second world war, after Ulrich Siegmund campaigned on a policy of ‘remigration’. It calls for the mass deportation of people with migrant backgrounds and has been described by critics as a euphemism for ethnic cleansing. Championed for years by the Austrian extremist Martin Sellner, the idea is now gaining ground across Europe, with Spain’s Vox party also preparing to enter government after campaigning on the issue. The Guardia",
@@ -3928,19 +4095,6 @@
       "location_precision": "country-centroid",
       "location_method": "headline-keyword",
       "location_verified": false
-    },
-    {
-      "title": "How Simi Garewal’s chatshow changed celebrity interviews in India",
-      "source": "The Guardian World",
-      "description": "Long before social media gave fans access to celebrities’ lives, Garewal asked the biggest stars, from Rekha to Ratan Tata, questions that most wouldn’t • Don’t get This is India delivered to your inbox? Sign up here Simi Garewal asked questions most interviewers would hesitate to put to India’s biggest names. On Rendezvous with Simi Garewal, which first aired in 1997, the intimate conversations with her celebrity guests, along with the show’s all-white set and Garewal’s signature white ensemble",
-      "category": "Geopolitics",
-      "region": "Asia-Pacific",
-      "regions": [
-        "Asia-Pacific"
-      ],
-      "kind": "news",
-      "url": "https://www.theguardian.com/world/2026/dec/14/how-simi-garewals-chatshow-changed-celebrity-interviews-in-india",
-      "published": "2026-12-15T07:30:14Z"
     },
     {
       "title": "Survivors struggle to find help as sexual violence surges in DRC, doctors report",
@@ -4166,19 +4320,6 @@
       "published": "2026-12-13T20:26:25Z"
     },
     {
-      "title": "Inside Serbian town of Baric after deadly factory blast",
-      "source": "BBC Europe",
-      "description": "Europe correspondent Nick Beake reports from inside Baric a day after a deadly blast killed 13 people.",
-      "category": "Geopolitics",
-      "region": "Europe",
-      "regions": [
-        "Europe"
-      ],
-      "kind": "news",
-      "url": "https://www.bbc.co.uk/news/videos/crz9dzpv5d8qo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-13T12:57:57Z"
-    },
-    {
       "title": "How conflict is changing bird migration in Nigeria as ‘Africa’s feathered locusts’ strip crops",
       "source": "The Guardian Environment",
       "description": "As farms are abandoned due to the bandit crisis, huge flocks of birds have moved north in search of crops, pushing parts of the country into acute food insecurity In the early hours of an October morning, Jibrin Inusa, 45, strolls through the rows of rice plants on his farm in Gurdo, a farming community in Kano state, northern Nigeria. The thriving crops provide a sharp contrast with his land eight months ago. It was a Friday morning when he set out alongside his labourers to harvest the ripe cr",
@@ -4261,19 +4402,6 @@
       "kind": "news",
       "url": "https://www.bbc.co.uk/news/videos/c9772gv4elk3o?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-12T11:33:13Z"
-    },
-    {
-      "title": "Can Nigeria's 'Obidient' movement turn their online energy into political power again?",
-      "source": "BBC Africa",
-      "description": "Peter Obi races for president with a fractured movement and a country under economic strain.",
-      "category": "Economics",
-      "region": "Africa",
-      "regions": [
-        "Africa"
-      ],
-      "kind": "news",
-      "url": "https://www.bbc.co.uk/news/articles/ck3wg3yd3yp4o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-12T03:26:49Z"
     },
     {
       "title": "Tech Now",
@@ -4518,25 +4646,6 @@
       "lon": 34.47,
       "place": "Gaza",
       "location_precision": "city-reference",
-      "location_method": "headline-keyword",
-      "location_verified": false
-    },
-    {
-      "title": "What can Germany's far-right AfD do with its new power in east?",
-      "source": "BBC Europe",
-      "description": "The AfD has spelt out its plans in a lengthy manifesto as well as a 100-day action plan for government.",
-      "category": "Geopolitics",
-      "region": "Europe",
-      "regions": [
-        "Europe"
-      ],
-      "kind": "news",
-      "url": "https://www.bbc.co.uk/news/articles/cm2d92w5ze3do?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-10T16:12:12Z",
-      "lat": 51.17,
-      "lon": 10.45,
-      "place": "Germany",
-      "location_precision": "country-centroid",
       "location_method": "headline-keyword",
       "location_verified": false
     },
@@ -5580,17 +5689,6 @@
       "kind": "podcast",
       "url": "https://www.theguardian.com/news/audio/2026/nov/25/from-the-archive-dismantling-sellafield-the-epic-task-of-shutting-down-a-nuclear-site-podcast",
       "published": "2026-11-25T05:00:07Z"
-    },
-    {
-      "title": "Tech Life",
-      "source": "BBC Technology",
-      "description": "Experts from around the world plot the progress of AI development every five years.",
-      "category": "Cyber",
-      "region": "all",
-      "regions": [],
-      "kind": "news",
-      "url": "https://www.bbc.co.uk/sounds/play/w3ct8jyx?at_medium=RSS&at_campaign=rss",
-      "published": "2026-11-24T21:00:00Z"
     },
     {
       "title": "Gaza war has undone 77 years of human development, UN warns",
@@ -9072,7 +9170,7 @@
   "classification_method": "keyword-heuristic",
   "location_method": "headline-or-lead-reference",
   "content_counts": {
-    "news": 382,
+    "news": 387,
     "podcast": 193,
     "research": 17
   },
