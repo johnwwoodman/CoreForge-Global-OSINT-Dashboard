@@ -1,7 +1,79 @@
 {
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "description": "Changes in collected candidate data; not independently confirmed political transitions.",
   "changes": [
+    {
+      "code": "AI",
+      "country": "Anguilla",
+      "field": "headOfGovernment",
+      "previous": "Ellis Webster",
+      "current": "Cora Richardson-Hodge",
+      "detected": "2026-12-22",
+      "verification": "Unverified source-data change"
+    },
+    {
+      "code": "AW",
+      "country": "Aruba",
+      "field": "headOfGovernment",
+      "previous": "Evelyn Wever-Croes",
+      "current": "Mike Eman",
+      "detected": "2026-12-22",
+      "verification": "Unverified source-data change"
+    },
+    {
+      "code": "FO",
+      "country": "Faroe Islands",
+      "field": "headOfGovernment",
+      "previous": "Aksel V. Johannesen",
+      "current": "Beinir Johannesen",
+      "detected": "2026-12-22",
+      "verification": "Unverified source-data change"
+    },
+    {
+      "code": "IR",
+      "country": "Iran",
+      "field": "headOfState",
+      "previous": "Mojtaba Khamenei",
+      "current": "Mojtaba Khamenei is dead",
+      "detected": "2026-12-22",
+      "verification": "Unverified source-data change"
+    },
+    {
+      "code": "JE",
+      "country": "Jersey",
+      "field": "headOfGovernment",
+      "previous": "John Le Fondré",
+      "current": "Lyndon Farnham",
+      "detected": "2026-12-22",
+      "verification": "Unverified source-data change"
+    },
+    {
+      "code": "IM",
+      "country": "Isle of Man",
+      "field": "headOfGovernment",
+      "previous": "Alfred Cannan",
+      "current": "Chris Thomas",
+      "detected": "2026-12-22",
+      "verification": "Unverified source-data change"
+    },
+    {
+      "code": "SX",
+      "country": "Sint Maarten (Dutch part)",
+      "field": "headOfGovernment",
+      "previous": "Leona Marlin-Romeo",
+      "current": "Luc Mercelina",
+      "detected": "2026-12-22",
+      "verification": "Unverified source-data change"
+    },
+    {
+      "code": "VG",
+      "country": "Virgin Islands, British",
+      "field": "headOfGovernment",
+      "previous": "Andrew Fahie",
+      "current": "Natalio D. Wheatley",
+      "detected": "2026-12-22",
+      "verification": "Unverified source-data change"
+    },
     {
       "code": "GI",
       "country": "Gibraltar",
