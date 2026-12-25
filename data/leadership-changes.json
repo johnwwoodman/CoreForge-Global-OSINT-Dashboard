@@ -1,7 +1,16 @@
 {
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "description": "Changes in collected candidate data; not independently confirmed political transitions.",
   "changes": [
+    {
+      "code": "IR",
+      "country": "Iran",
+      "field": "headOfState",
+      "previous": "Mojtaba Khamenei is dead",
+      "current": "Mojtaba Khamenei",
+      "detected": "2026-12-25",
+      "verification": "Unverified source-data change"
+    },
     {
       "code": "AI",
       "country": "Anguilla",
