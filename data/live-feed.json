@@ -1,16 +1,173 @@
 {
-  "updated": "2026-12-24T18:43:16.738873Z",
+  "updated": "2026-12-25T01:18:34.484408Z",
   "records": [
     {
-      "title": "Where's Santa? Follow his sleigh with US military's annual tracker",
+      "title": "‘People should stay well away’: strong winds, dangerous surf and high tides usher in a wet Christmas for south-east Australia",
+      "source": "The Guardian World",
+      "description": "Unseasonal conditions dampen festivities in Australia’s south-east but WA is hot and dry with potential for extreme fire danger Get our breaking news email , free app or daily news podcast Australians have woken to heavy rain, damaging winds and unseasonably chilly conditions on Christmas Day, amid warnings to stay away from some New South Wales beaches due to dangerous conditions. While many on the east coast have shivered through a wet – if not white – Christmas morning, in Western Australia t",
+      "category": "Geopolitics",
+      "region": "Asia-Pacific",
+      "regions": [
+        "Asia-Pacific"
+      ],
+      "kind": "news",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/25/christmas-day-warnings-issued-to-avoid-dangerous-surf-on-nsw-beaches-amid-windy-wet-weather",
+      "published": "2026-12-25T00:36:33Z"
+    },
+    {
+      "title": "Why the world's seemingly unshakeable powers may be more fragile than they look",
+      "source": "BBC Europe",
+      "description": "Could sudden change come more quickly than anyone thinks, asks the BBC's world affairs editor.",
+      "category": "Geopolitics",
+      "region": "Europe",
+      "regions": [
+        "Europe"
+      ],
+      "kind": "news",
+      "url": "https://www.bbc.co.uk/news/articles/c6rrg41ljqe8o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-25T00:02:53Z"
+    },
+    {
+      "title": "Australian mainland set for first white Christmas in 20 years",
       "source": "BBC World",
-      "description": "The tradition began 71 years ago when a child accidentally called a military hotline after seeing a misprinted department store ad for Santa.",
+      "description": "Summer flurries in parts of New South Wales raise the prospect of a rare snowy Christmas.",
+      "category": "Geopolitics",
+      "region": "Asia-Pacific",
+      "regions": [
+        "Asia-Pacific"
+      ],
+      "kind": "news",
+      "url": "https://www.bbc.co.uk/news/articles/cq399ndx0wwzo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-24T23:45:25Z"
+    },
+    {
+      "title": "Christmas Eve storm bring flight chaos and flood warnings to US",
+      "source": "BBC World",
+      "description": "Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut.",
+      "category": "Disasters",
+      "region": "Americas",
+      "regions": [
+        "Americas"
+      ],
+      "kind": "news",
+      "url": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-24T23:14:29Z",
+      "lat": 56.13,
+      "lon": -106.35,
+      "place": "Canada",
+      "location_precision": "country-centroid",
+      "location_method": "description-lead-keyword",
+      "location_verified": false
+    },
+    {
+      "title": "Where's Santa? Trump answers kids' calls to Norad tracker",
+      "source": "BBC World",
+      "description": "The Norad tradition began 71 years ago when a child accidentally called a military hotline after seeing a misprinted department store ad for Santa.",
       "category": "Defence",
       "region": "all",
       "regions": [],
       "kind": "news",
       "url": "https://www.bbc.co.uk/news/videos/cmd99ngq5yz0o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-24T18:08:52Z"
+      "published": "2026-12-24T22:55:49Z"
+    },
+    {
+      "title": "No turkey and a dip in the hot tub - living off-grid over the festive season",
+      "source": "BBC Business",
+      "description": "Christmas Day for this family involves, pies, prawn rings and - weather permitting - tree lights.",
+      "category": "Economics",
+      "region": "Middle East",
+      "regions": [
+        "Middle East"
+      ],
+      "kind": "news",
+      "url": "https://www.bbc.co.uk/news/articles/cq2d96w5jrldo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-24T22:54:03Z"
+    },
+    {
+      "title": "Why are tensions high between the US and Cuba right now?",
+      "source": "BBC Americas",
+      "description": "A series of economic sanctions and Trump's escalating threats of military action have pushed tensions with Cuba to a new high.",
+      "category": "Defence",
+      "region": "Americas",
+      "regions": [
+        "Americas"
+      ],
+      "kind": "news",
+      "url": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-24T21:56:13Z"
+    },
+    {
+      "title": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
+      "source": "BBC World",
+      "description": "Troops near Sumy tell the BBC they won't hesitate to act if Russian forces appear to be preparing to attack.",
+      "category": "Defence",
+      "region": "Europe",
+      "regions": [
+        "Europe"
+      ],
+      "kind": "news",
+      "url": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-24T20:56:02Z",
+      "lat": 48.38,
+      "lon": 31.17,
+      "place": "Ukraine",
+      "location_precision": "country-centroid",
+      "location_method": "headline-keyword",
+      "location_verified": false
+    },
+    {
+      "title": "Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station",
+      "source": "BBC World",
+      "description": "Two astronauts floated outside for the urgent mission but could not disconnect one of four ammonia lines on the failing coolant pump.",
+      "category": "Geopolitics",
+      "region": "all",
+      "regions": [],
+      "kind": "news",
+      "url": "https://www.bbc.co.uk/news/articles/c6999rjzyrnlo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-24T20:54:43Z"
+    },
+    {
+      "title": "'The silence frightens us': Ceasefire brings uneasy Christmas calm for Ukrainians",
+      "source": "BBC World",
+      "description": "A family tells the BBC's Paul Adams how the Christmas truce brings little reprieve for the war-weary city of Sumy.",
+      "category": "Defence",
+      "region": "all",
+      "regions": [],
+      "kind": "news",
+      "url": "https://www.bbc.co.uk/news/videos/c37004k7zk2ro?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-24T19:53:56Z"
+    },
+    {
+      "title": "Why talk of US military action against Cuba is growing",
+      "source": "BBC World",
+      "description": "BBC's Ione Wells explains three reasons why speculation about possible US military action against Cuba is intensifying.",
+      "category": "Defence",
+      "region": "Americas",
+      "regions": [
+        "Americas"
+      ],
+      "kind": "news",
+      "url": "https://www.bbc.co.uk/news/videos/ckedd9l0edl9o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-24T19:30:36Z"
+    },
+    {
+      "title": "Demand for cash jumps in Canada after cyber-attack warning",
+      "source": "BBC World",
+      "description": "Some Canadians have reported problems withdrawing cash after Ottawa advised residents to keep some on hand in case a cyber-attack or digital outage disrupted online banking.",
+      "category": "Cyber",
+      "region": "Americas",
+      "regions": [
+        "Americas"
+      ],
+      "kind": "news",
+      "url": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-24T19:16:27Z",
+      "lat": 56.13,
+      "lon": -106.35,
+      "place": "Canada",
+      "location_precision": "country-centroid",
+      "location_method": "headline-keyword",
+      "location_verified": false
     },
     {
       "title": "Index on Censorship blocked by countries named on its ‘tyrant of the year’ list",
@@ -103,19 +260,6 @@
       "kind": "news",
       "url": "https://www.theguardian.com/film/2026/dec/24/marta-meszaros-obituary",
       "published": "2026-12-24T16:23:22Z"
-    },
-    {
-      "title": "Why talk of US military action against Cuba is growing",
-      "source": "BBC World",
-      "description": "BBC's Ione Wells explains three reasons why speculation about possible US military action against Cuba is intensifying.",
-      "category": "Defence",
-      "region": "Americas",
-      "regions": [
-        "Americas"
-      ],
-      "kind": "news",
-      "url": "https://www.bbc.co.uk/news/videos/ckedd9l0edl9o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-24T15:55:15Z"
     },
     {
       "title": "Council seeks to reassure people over bank details request",
@@ -245,6 +389,25 @@
       "published": "2026-12-24T14:22:48Z"
     },
     {
+      "title": "Kremlin dismisses calls to extend 48-hour Ukraine truce",
+      "source": "BBC Europe",
+      "description": "It follows calls from the Ukrainian President and several European countries for a longer ceasefire.",
+      "category": "Defence",
+      "region": "Europe",
+      "regions": [
+        "Europe"
+      ],
+      "kind": "news",
+      "url": "https://www.bbc.co.uk/news/videos/c9e88dn0m567o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-24T14:15:54Z",
+      "lat": 48.38,
+      "lon": 31.17,
+      "place": "Ukraine",
+      "location_precision": "country-centroid",
+      "location_method": "headline-keyword",
+      "location_verified": false
+    },
+    {
       "title": "Russia has violated Christmas ceasefire but most parts are ‘calm’, says Zelenskyy – as it happened",
       "source": "The Guardian World",
       "description": "Ukrainian leader says there have been no missile attacks but accuses Moscow of artillery shelling and munitions dropped from drones Zelenskyy calls for two-week Christmas ceasefire Ukraine received the bodies of 251 slain soldiers in an exchange with Russia, according to the Ukrainian security service (SBU), while Moscow reported it brought home 22 military personnel killed in the war . Writing on Telegram, the SBU said “251 bodies of the fallen defenders of Ukraine were returned”. Continue read",
@@ -290,7 +453,7 @@
     {
       "title": "When will house prices stop falling in Australia? Your burning property questions, answered",
       "source": "The Guardian World",
-      "description": "As property prices in Australia’s capital cities and elsewhere dropping, there are key questions prospective home buyers, current owners and renters alike want answered Get our breaking news email , free app or daily news podcast Australia’s biggest property price drop in decades is set to deepen in 2027, according to forecasts, giving first home buyers hope of entering the market but providing little relief for owners and renters. Prices are expected to keep falling in most capital cities, befo",
+      "description": "As property prices in Australia’s capital cities and elsewhere continue dropping, there are key questions prospective home buyers, current owners and renters alike want answered Get our breaking news email , free app or daily news podcast Australia’s biggest property price drop in decades is set to deepen in 2027, according to forecasts, giving first home buyers hope of entering the market but providing little relief for owners and renters. Prices are expected to keep falling in most capital cit",
       "category": "Geopolitics",
       "region": "Asia-Pacific",
       "regions": [
@@ -393,7 +556,7 @@
     },
     {
       "title": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
-      "source": "BBC World",
+      "source": "BBC Europe",
       "description": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity.",
       "category": "Defence",
       "region": "Europe",
@@ -436,7 +599,7 @@
     },
     {
       "title": "'We wish it could last longer' - Ukrainians enjoy calm during ceasefire",
-      "source": "BBC World",
+      "source": "BBC Europe",
       "description": "Authorities say a two-day Christmas ceasefire between Russia and Ukraine appears to be holding.",
       "category": "Defence",
       "region": "Europe",
@@ -446,19 +609,6 @@
       "kind": "news",
       "url": "https://www.bbc.co.uk/news/videos/c8e33y26x5ezo?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-24T12:22:55Z"
-    },
-    {
-      "title": "Why the world's seemingly unshakeable powers may be more fragile than they look",
-      "source": "BBC Europe",
-      "description": "Could sudden change come more quickly than anyone thinks, asks the BBC's world affairs editor.",
-      "category": "Geopolitics",
-      "region": "Europe",
-      "regions": [
-        "Europe"
-      ],
-      "kind": "news",
-      "url": "https://www.bbc.co.uk/news/articles/c6rrg41ljqe8o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-24T12:05:07Z"
     },
     {
       "title": "Brazil dream turns to nightmare for crisis-hit Indian football",
@@ -636,19 +786,6 @@
       "published": "2026-12-24T11:29:23Z"
     },
     {
-      "title": "Australian mainland set for first white Christmas in 20 years",
-      "source": "BBC World",
-      "description": "Summer flurries in parts of New South Wales raise the prospect of a rare snowy Christmas.",
-      "category": "Geopolitics",
-      "region": "Asia-Pacific",
-      "regions": [
-        "Asia-Pacific"
-      ],
-      "kind": "news",
-      "url": "https://www.bbc.co.uk/news/articles/cq399ndx0wwzo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-24T11:29:05Z"
-    },
-    {
       "title": "Charity plans to restore Devon rainforest ‘where wildlife doesn’t just survive but thrives’",
       "source": "The Guardian Environment",
       "description": "Devon Wildlife Trust given first option to buy 50-hectare Muxworthy site in Exmoor national park, where it proposes to plant 39,000 trees A wooded ravine in Exmoor national park could become a temperate rainforest under plans to plant 39,000 native trees and restore one of the rarest and most biodiverse habitats in the UK. Temperate rainforests are lush, wet forests that grow in mild, mid-latitude climates. They once covered much of the UK’s western seaboard but have been destroyed over thousand",
@@ -778,17 +915,6 @@
       "kind": "news",
       "url": "https://www.theguardian.com/business/2026/dec/24/sixty-litres-of-custard-woolworths-weird-christmas-eve-bargains-after-weeks-of-cyber-attack-drama",
       "published": "2026-12-24T06:59:34Z"
-    },
-    {
-      "title": "Anthony Albanese and Angus Taylor acknowledge cost-of-living pressures in Christmas messages",
-      "source": "The Guardian World",
-      "description": "Prime minister also thanks emergency services, military, healthcare and charity workers Get our breaking news email , free app or daily news podcast Anthony Albanese has acknowledged people will be doing it tough this festive season, as the federal government finishes a difficult year. In his Christmas message to the nation, the prime minister urged people to keep safe and look out for one another. Continue reading...",
-      "category": "Defence",
-      "region": "all",
-      "regions": [],
-      "kind": "news",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/24/anthony-albanese-and-angus-taylor-acknowledge-cost-of-living-pressures-in-christmas-messages",
-      "published": "2026-12-24T06:17:25Z"
     },
     {
       "title": "Grotto believed to be birthplace of Jesus gets first makeover for 600 years",
@@ -1117,7 +1243,7 @@
     },
     {
       "title": "Finland says unmanned object shot down after crossing eastern border with Russia",
-      "source": "BBC World",
+      "source": "BBC Europe",
       "description": "Officials said the object was likely an unmanned aircraft or missile, but refused to say on whether it had been fired from Russia.",
       "category": "Defence",
       "region": "Europe",
@@ -1168,11 +1294,13 @@
     },
     {
       "title": "Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96",
-      "source": "BBC World",
+      "source": "BBC Americas",
       "description": "Arnold Schwarzenegger is among the stars paying tribute to the acclaimed actor and director.",
       "category": "Geopolitics",
-      "region": "all",
-      "regions": [],
+      "region": "Americas",
+      "regions": [
+        "Americas"
+      ],
       "kind": "news",
       "url": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-23T16:02:19Z"
@@ -1271,19 +1399,6 @@
       "kind": "news",
       "url": "https://www.theguardian.com/environment/2026/dec/23/mirliton-squash-new-orleans-hurricane-katrina",
       "published": "2026-12-23T15:00:37Z"
-    },
-    {
-      "title": "Why are tensions high between the US and Cuba right now?",
-      "source": "BBC Americas",
-      "description": "A series of economic sanctions and Trump's escalating threats of military action have pushed tensions with Cuba to a new high.",
-      "category": "Defence",
-      "region": "Americas",
-      "regions": [
-        "Americas"
-      ],
-      "kind": "news",
-      "url": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-23T14:58:02Z"
     },
     {
       "title": "Oil price falls after Trump says no immediate plans for strikes on Iran",
@@ -1385,19 +1500,6 @@
       "location_precision": "country-centroid",
       "location_method": "headline-keyword",
       "location_verified": false
-    },
-    {
-      "title": "Severe weather threatens busy US holiday travel",
-      "source": "BBC Americas",
-      "description": "Powerful winter storms are hitting much of the US this week, bringing heavy rain and snow ahead of Christmas.",
-      "category": "Geopolitics",
-      "region": "Americas",
-      "regions": [
-        "Americas"
-      ],
-      "kind": "news",
-      "url": "https://www.bbc.co.uk/news/articles/crn88j3z3w00o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-23T12:54:11Z"
     },
     {
       "title": "From cheese bread to Mackeson punch, the festive traditions that make hearts and tastebuds sing",
@@ -1673,11 +1775,13 @@
     },
     {
       "title": "Serbia's student movement finally agrees choice for PM two months after ousting Vučić",
-      "source": "BBC World",
+      "source": "BBC Europe",
       "description": "As former governor of the National Bank of Serbia, Dejan Šoškić is one of very few from the Student List with experience of running a major state institution.",
       "category": "Geopolitics",
-      "region": "all",
-      "regions": [],
+      "region": "Europe",
+      "regions": [
+        "Europe"
+      ],
       "kind": "news",
       "url": "https://www.bbc.co.uk/news/articles/cm4ggdqgv0e1o?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-23T08:03:46Z"
@@ -1864,19 +1968,6 @@
       "kind": "news",
       "url": "https://www.theguardian.com/us-news/2026/dec/22/trump-public-land-management",
       "published": "2026-12-22T21:15:51Z"
-    },
-    {
-      "title": "SpaceX makes historic double catch of Starship rocket",
-      "source": "BBC Americas",
-      "description": "The catch of Starship Flight 16's upper stage marks the first time both stages of an orbital rocket have been recovered.",
-      "category": "Geopolitics",
-      "region": "Americas",
-      "regions": [
-        "Americas"
-      ],
-      "kind": "news",
-      "url": "https://www.bbc.co.uk/news/videos/cq988yn96773o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-22T20:13:34Z"
     },
     {
       "title": "What we know about Ukraine's new ballistic missile",
@@ -3331,25 +3422,6 @@
       "published": "2026-12-20T12:00:00Z"
     },
     {
-      "title": "Iran bans sale of GTA 6 over violence and nudity",
-      "source": "BBC Business",
-      "description": "The country's gaming regulator says it also features \"unconventional relationships\" unsuitable for children.",
-      "category": "Economics",
-      "region": "Middle East",
-      "regions": [
-        "Middle East"
-      ],
-      "kind": "news",
-      "url": "https://www.bbc.co.uk/news/articles/ckddd77d0769o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-20T09:37:08Z",
-      "lat": 32.43,
-      "lon": 53.69,
-      "place": "Iran",
-      "location_precision": "country-centroid",
-      "location_method": "headline-keyword",
-      "location_verified": false
-    },
-    {
       "title": "Kenya’s Ogiek people accuse scientists of ‘robbery’ over study on self-medicating elephants",
       "source": "The Guardian Environment",
       "description": "The Indigenous minority has condemned researchers for publishing traditional knowledge without consent An academic paper that drew international headlines with its accounts of elephants self-medicating has been condemned by members of Kenya’s Indigenous Ogiek minority, who say their traditional knowledge was published without their collective consent. The study, published in the journal Scientific Reports in September, documented observations of how African elephants are thought to use dozens of",
@@ -4102,19 +4174,6 @@
       "published": "2026-12-16T18:21:00Z"
     },
     {
-      "title": "Russia accused of using AI to lure foreigners into Ukraine war",
-      "source": "BBC Europe",
-      "description": "OpenAI, Anthropic and Meta say they have uncovered a sophisticated AI-powered scheme to lure foreigners from at least 20 countries into fighting for Russia in Ukraine.",
-      "category": "Geopolitics",
-      "region": "Europe",
-      "regions": [
-        "Europe"
-      ],
-      "kind": "news",
-      "url": "https://www.bbc.co.uk/news/videos/ck0jx0x48pejo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-16T18:09:42Z"
-    },
-    {
       "title": "'Injustice' and safety behind Senegal's Afcon final walk-off - Thiaw",
       "source": "BBC Africa",
       "description": "Former Senegal boss Pape Thiaw says a sense of \"injustice\" and safety concerns for his players were the reasons he called his side off the pitch in the Afcon 2025 final.",
@@ -4320,19 +4379,6 @@
       "kind": "news",
       "url": "https://www.bbc.co.uk/sounds/play/w3ct8jz0?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-15T21:00:00Z"
-    },
-    {
-      "title": "Watch: Crowds cross border in major Ukraine-Russia prisoner swap",
-      "source": "BBC Europe",
-      "description": "Around 1,000 prisoners were exchanged on Tuesday, with more expected in coming days.",
-      "category": "Geopolitics",
-      "region": "Europe",
-      "regions": [
-        "Europe"
-      ],
-      "kind": "news",
-      "url": "https://www.bbc.co.uk/news/videos/ckx27dqq15gjo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-15T17:42:03Z"
     },
     {
       "title": "The killings began in Guatemala’s rural areas. Now the whole country is paying for ignoring them",
@@ -9108,7 +9154,7 @@
   "classification_method": "keyword-heuristic",
   "location_method": "headline-or-lead-reference",
   "content_counts": {
-    "news": 383,
+    "news": 385,
     "podcast": 192,
     "research": 18
   },
