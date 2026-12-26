@@ -1,6 +1,113 @@
 {
-  "updated": "2026-12-26T17:39:34.174093Z",
+  "updated": "2026-12-26T21:47:57.920186Z",
   "records": [
+    {
+      "title": "Hezbollah's top military commander targeted in air strike, Israel says",
+      "source": "BBC World",
+      "description": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
+      "category": "Defence",
+      "region": "Middle East",
+      "regions": [
+        "Middle East"
+      ],
+      "kind": "news",
+      "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-26T21:38:10Z",
+      "lat": 31.05,
+      "lon": 34.85,
+      "place": "Israel",
+      "location_precision": "country-centroid",
+      "location_method": "headline-keyword",
+      "location_verified": false
+    },
+    {
+      "title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
+      "source": "BBC Americas",
+      "description": "UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour.",
+      "category": "Defence",
+      "region": "Americas",
+      "regions": [
+        "Americas"
+      ],
+      "kind": "news",
+      "url": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-26T21:21:45Z"
+    },
+    {
+      "title": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
+      "source": "BBC World",
+      "description": "The incident comes a day after at least 19 people died in similar incidents in southern Nigeria.",
+      "category": "Geopolitics",
+      "region": "Africa",
+      "regions": [
+        "Africa"
+      ],
+      "kind": "news",
+      "url": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-26T20:45:16Z"
+    },
+    {
+      "title": "Watch: Landslide captured on CCTV in Indonesia",
+      "source": "BBC World",
+      "description": "The landslide in the Mandeh area caused power outages and damage to roads and vehicles.",
+      "category": "Disasters",
+      "region": "Asia-Pacific",
+      "regions": [
+        "Asia-Pacific"
+      ],
+      "kind": "news",
+      "url": "https://www.bbc.co.uk/news/videos/c32lldq57wppo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-26T20:33:37Z"
+    },
+    {
+      "title": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
+      "source": "BBC World",
+      "description": "The official claims Turkey told Khalil al-Hayya they had tracked secret messages indicating an Israeli plot to kill Hamas leaders there.",
+      "category": "Geopolitics",
+      "region": "Middle East",
+      "regions": [
+        "Middle East"
+      ],
+      "kind": "news",
+      "url": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-26T19:03:59Z",
+      "lat": 31.05,
+      "lon": 34.85,
+      "place": "Israel",
+      "location_precision": "country-centroid",
+      "location_method": "headline-keyword",
+      "location_verified": false
+    },
+    {
+      "title": "Hezbollah protests hit airport again after Christmas pause in Beirut",
+      "source": "BBC World",
+      "description": "Travellers once again have to drag their cases as roads are blocked in the worst showdown between Hezbollah and the government in years.",
+      "category": "Geopolitics",
+      "region": "Middle East",
+      "regions": [
+        "Middle East"
+      ],
+      "kind": "news",
+      "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-26T18:27:47Z",
+      "lat": 33.89,
+      "lon": 35.5,
+      "place": "Beirut",
+      "location_precision": "city-reference",
+      "location_method": "headline-keyword",
+      "location_verified": false
+    },
+    {
+      "title": "Boxing Day sales footfall down 11% year on year",
+      "source": "BBC Business",
+      "description": "Figures from MRI Software show footfall across all UK retail destinations was 11% below last year's level.",
+      "category": "Economics",
+      "region": "all",
+      "regions": [],
+      "kind": "news",
+      "url": "https://www.bbc.co.uk/news/articles/cvy00939y8ydo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-26T18:08:04Z"
+    },
     {
       "title": "Why are tensions high between the US and Cuba right now?",
       "source": "BBC World",
@@ -13,17 +120,6 @@
       "kind": "news",
       "url": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-26T17:10:46Z"
-    },
-    {
-      "title": "Boxing Day sales off to steady start, early data suggests",
-      "source": "BBC Business",
-      "description": "Figures from MRI Software show footfall across all UK retail destinations was 0.2% below last year's level.",
-      "category": "Economics",
-      "region": "all",
-      "regions": [],
-      "kind": "news",
-      "url": "https://www.bbc.co.uk/news/articles/cvy00939y8ydo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-26T16:51:44Z"
     },
     {
       "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
@@ -73,6 +169,19 @@
       "kind": "news",
       "url": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-26T16:14:23Z"
+    },
+    {
+      "title": "Bavuma battles before England dismiss SA for 247",
+      "source": "BBC Africa",
+      "description": "England are held up by the grit of South Africa captain Temba Bavuma on a fluctuating first day of the Boxing Day Test at Centurion Park.",
+      "category": "Geopolitics",
+      "region": "Africa",
+      "regions": [
+        "Africa"
+      ],
+      "kind": "news",
+      "url": "https://www.bbc.co.uk/sport/cricket/articles/cqkgg1wm9ry3o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-26T16:04:16Z"
     },
     {
       "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
@@ -150,9 +259,9 @@
       "location_verified": false
     },
     {
-      "title": "Russia resumes strikes across Ukraine after ceasefire ends",
+      "title": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
       "source": "BBC World",
-      "description": "One person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa.",
+      "description": "His warning comes after one person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa.",
       "category": "Defence",
       "region": "Europe",
       "regions": [
@@ -551,7 +660,7 @@
     {
       "title": "Iran designates Australian navy as terrorist organisation in political retaliation",
       "source": "The Guardian World",
-      "description": "Move is in response to Australia’s classification of the Iranian Revolutionary Guards Corps as a state sponsor of terrorism Get our breaking news email , free app or daily news podcast The Iranian government has declared the Royal Australian Navy a terrorist organisation in response to Australia’s classification of the Iranian Revolutionary Guards Corps as a state sponsor of terrorism. In a statement on Friday, Iran’s foreign minister said the move from Australia violated “the fundamental princi",
+      "description": "Move is in response to Australia’s classification of the Islamic Revolutionary Guards Corps as a state sponsor of terrorism Get our breaking news email , free app or daily news podcast The Iranian government has declared the Royal Australian Navy a terrorist organisation in response to Australia’s classification of the Islamic Revolutionary Guards Corps as a state sponsor of terrorism. In a statement on Friday, Iran’s foreign minister said the move from Australia violated “the fundamental princi",
       "category": "Geopolitics",
       "region": "Middle East",
       "regions": [
@@ -593,6 +702,25 @@
       "kind": "news",
       "url": "https://www.bbc.co.uk/news/articles/c6grrygj2ndwo?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-26T00:02:20Z"
+    },
+    {
+      "title": "Canada's bet to make Niagara Falls the Las Vegas of the north faces long odds",
+      "source": "BBC Americas",
+      "description": "The Canadian province of Ontario wants to double the number of tourists to Niagara Falls with luxury casinos, but can the destination draw in gamblers?",
+      "category": "Geopolitics",
+      "region": "Americas",
+      "regions": [
+        "Americas"
+      ],
+      "kind": "news",
+      "url": "https://www.bbc.co.uk/news/articles/cw0k66dg5dn3o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-26T00:00:17Z",
+      "lat": 56.13,
+      "lon": -106.35,
+      "place": "Canada",
+      "location_precision": "country-centroid",
+      "location_method": "headline-keyword",
+      "location_verified": false
     },
     {
       "title": "Nato to bolster defences after suspected Russian missile shot down over Finland",
@@ -1088,17 +1216,6 @@
       "published": "2026-12-24T17:51:08Z"
     },
     {
-      "title": "'Absolutely dumping': Australians revel in rare Christmas snowfall",
-      "source": "BBC World",
-      "description": "Australians shared footage of the summer snowfall in the Snowy Mountains, home to the region's ski resorts.",
-      "category": "Geopolitics",
-      "region": "all",
-      "regions": [],
-      "kind": "news",
-      "url": "https://www.bbc.co.uk/news/videos/cm799zrlxxx2o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-24T17:33:06Z"
-    },
-    {
       "title": "Belgium's king uses Christmas message to call for end to political crisis",
       "source": "BBC Europe",
       "description": "King Philippe accuses \"partisan interests\" of prevailing over \"the common good\" in his speech following the resignation of the prime minister.",
@@ -1113,11 +1230,13 @@
     },
     {
       "title": "Sale of Meta smart glasses banned in Netherlands",
-      "source": "BBC World",
+      "source": "BBC Europe",
       "description": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections.",
       "category": "Geopolitics",
-      "region": "all",
-      "regions": [],
+      "region": "Europe",
+      "regions": [
+        "Europe"
+      ],
       "kind": "news",
       "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-24T16:40:54Z"
@@ -1173,19 +1292,6 @@
       "location_precision": "city-reference",
       "location_method": "description-lead-keyword",
       "location_verified": false
-    },
-    {
-      "title": "A stormy Christmas Eve and more travel disruption ahead for millions of Americans",
-      "source": "BBC Americas",
-      "description": "The US North East and North West will wake up to heavy rain and flood warnings as hundreds more flights are delayed or cancelled.",
-      "category": "Disasters",
-      "region": "Americas",
-      "regions": [
-        "Americas"
-      ],
-      "kind": "news",
-      "url": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-24T14:53:43Z"
     },
     {
       "title": "US-China trade truce extended by six months",
@@ -1279,19 +1385,6 @@
       "kind": "news",
       "url": "https://www.bbc.co.uk/news/articles/crn44yd9q1d5o?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-24T12:46:02Z"
-    },
-    {
-      "title": "Prominent Zimbabwean anti-sanctions activist shot dead in South Africa",
-      "source": "BBC Africa",
-      "description": "The 40-year-old campaigned against sanctions though he was more critical of Zimbabwe's president of late.",
-      "category": "Geopolitics",
-      "region": "Africa",
-      "regions": [
-        "Africa"
-      ],
-      "kind": "news",
-      "url": "https://www.bbc.co.uk/news/articles/cw0779pndgngo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-24T12:35:23Z"
     },
     {
       "title": "'We wish it could last longer' - Ukrainians enjoy calm during ceasefire",
@@ -1713,44 +1806,6 @@
       "location_verified": false
     },
     {
-      "title": "Hezbollah supporters disrupt Beirut airport access as protests intensify",
-      "source": "BBC Middle East",
-      "description": "Protesters in Beirut block roads, disrupting access to the city's airport, as demonstrations against the disarmament of Hezbollah intensify.",
-      "category": "Geopolitics",
-      "region": "Middle East",
-      "regions": [
-        "Middle East"
-      ],
-      "kind": "news",
-      "url": "https://www.bbc.co.uk/news/articles/cme33zrnk2ero?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-23T16:56:28Z",
-      "lat": 33.89,
-      "lon": 35.5,
-      "place": "Beirut",
-      "location_precision": "city-reference",
-      "location_method": "headline-keyword",
-      "location_verified": false
-    },
-    {
-      "title": "Finland says unmanned object shot down after crossing eastern border with Russia",
-      "source": "BBC Europe",
-      "description": "Officials said the object was likely an unmanned aircraft or missile, but refused to say on whether it had been fired from Russia.",
-      "category": "Defence",
-      "region": "Europe",
-      "regions": [
-        "Europe"
-      ],
-      "kind": "news",
-      "url": "https://www.bbc.co.uk/news/articles/cw200m0pekdro?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-23T16:54:36Z",
-      "lat": 61.52,
-      "lon": 105.32,
-      "place": "Russia",
-      "location_precision": "country-centroid",
-      "location_method": "headline-keyword",
-      "location_verified": false
-    },
-    {
       "title": "World Central Kitchen chef José Andrés presses Israel to ease import restrictions in Gaza",
       "source": "The Guardian World",
       "description": "Andrés says new Israeli government has yet to ease the restrictions, and it’s making a desperate life even harder José Andrés, the chef whose World Central Kitchen is serving hundreds of thousands of meals a day in Gaza, is pressing Israel’s new government to loosen sweeping import restrictions that he says are making a desperate life there even harder. Andrés spoke to the Guardian after a visit last week, his third to Gaza since Israel’s war began. It also came as a new Israeli government under",
@@ -1815,19 +1870,6 @@
       "location_precision": "country-centroid",
       "location_method": "headline-keyword",
       "location_verified": false
-    },
-    {
-      "title": "'Camera captures a lot if you allow it': Eastwood on being an introvert",
-      "source": "BBC Americas",
-      "description": "Presenter Michael Parkinson asked Clint Eastwood about his introverted personality in 2003.",
-      "category": "Geopolitics",
-      "region": "Americas",
-      "regions": [
-        "Americas"
-      ],
-      "kind": "news",
-      "url": "https://www.bbc.co.uk/news/videos/c8e33z3yg1d4o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-23T15:16:52Z"
     },
     {
       "title": "Pet owners given more information on vet costs as reforms kick in",
@@ -3537,25 +3579,6 @@
       "kind": "news",
       "url": "https://www.bbc.co.uk/news/articles/c5yx1gxdvy1o?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-21T04:50:40Z"
-    },
-    {
-      "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
-      "source": "BBC Middle East",
-      "description": "The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades.",
-      "category": "Geopolitics",
-      "region": "Middle East",
-      "regions": [
-        "Middle East"
-      ],
-      "kind": "news",
-      "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-21T03:20:39Z",
-      "lat": 33.89,
-      "lon": 35.5,
-      "place": "Beirut",
-      "location_precision": "city-reference",
-      "location_method": "headline-keyword",
-      "location_verified": false
     },
     {
       "title": "Many at Stanford want to know why a student charged with rape returned to class",
@@ -9112,7 +9135,7 @@
   "classification_method": "keyword-heuristic",
   "location_method": "headline-or-lead-reference",
   "content_counts": {
-    "news": 382,
+    "news": 383,
     "podcast": 193,
     "research": 16
   },
