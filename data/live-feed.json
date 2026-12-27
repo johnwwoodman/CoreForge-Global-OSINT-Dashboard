@@ -1,8 +1,19 @@
 {
-  "updated": "2026-12-26T21:47:57.920186Z",
+  "updated": "2026-12-27T05:41:32.534357Z",
   "records": [
     {
-      "title": "Hezbollah's top military commander targeted in air strike, Israel says",
+      "title": "People killed in crush at Cameroon stadium before Tiakola concert",
+      "source": "BBC World",
+      "description": "A number of people died during a crowd surge before a stadium concert in Yaoundé, officials say.",
+      "category": "Geopolitics",
+      "region": "all",
+      "regions": [],
+      "kind": "news",
+      "url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-27T05:20:03Z"
+    },
+    {
+      "title": "Hezbollah's top military commander killed in Israeli air strike",
       "source": "BBC World",
       "description": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
       "category": "Defence",
@@ -12,12 +23,61 @@
       ],
       "kind": "news",
       "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-26T21:38:10Z",
-      "lat": 31.05,
-      "lon": 34.85,
-      "place": "Israel",
-      "location_precision": "country-centroid",
-      "location_method": "headline-keyword",
+      "published": "2026-12-27T05:17:18Z"
+    },
+    {
+      "title": "Up to $88 a swim: Victorian council latest to consider closing or scaling back public pools over cost",
+      "source": "The Guardian World",
+      "description": "Estimated $13.4bn needed to repair or replace 500 Australian public pools reaching end of lifespan, Royal Life Saving Australia says Get our breaking news email , free app or daily news podcast Five public pools in a cluster of small towns in central Victoria have become the latest to face the threat of permanent closure, just as Royal Life Saving Australia launched a national plan to save the nation’s swimming infrastructure. The regional council of Loddon Shire, north of Bendigo, voted this mo",
+      "category": "Geopolitics",
+      "region": "Asia-Pacific",
+      "regions": [
+        "Asia-Pacific"
+      ],
+      "kind": "news",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/27/up-to-88-per-swim-victorian-council-latest-to-consider-closing-or-scaling-back-public-pools-over-cost",
+      "published": "2026-12-27T05:12:28Z"
+    },
+    {
+      "title": "Bunnings warns all online customers they may have been affected in cyber-attack",
+      "source": "The Guardian World",
+      "description": "Hardware giant’s emails come as Electrolux reveals 18,000 online customers’ credit card details could have been stolen Get our breaking news email , free app or daily news podcast Bunnings has warned all its online shoppers they may have been affected by a hack earlier this month, as appliance giant Electrolux revealed credit card details of about 18,000 customers could have been compromised. Electrolux discovered a “potential breach” and shut down its e-commerce operations on Christmas Day, tel",
+      "category": "Cyber",
+      "region": "all",
+      "regions": [],
+      "kind": "news",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/27/electrolux-online-payments-restored-on-australian-websites-after-malicious-script-discovered-in-cyber-attack",
+      "published": "2026-12-27T04:26:39Z"
+    },
+    {
+      "title": "‘The church abandoned us’: Kerala nun on her fight for justice against Catholic bishop",
+      "source": "The Guardian World",
+      "description": "When Bishop Franco Mulakkal was acquitted in 2022 of the alleged rape of Sister Ranit, she was forced into business making clothes with fellow nuns while awaiting her appeal In the backroom of a crumbling convent, the gentle hum of sewing machines cuts through the heady afternoon heat of Kottayam. Three nuns sit quietly at work, embroidering flowers on to collars and arranging racks of red gingham dresses for sale. For Sister Ranit and her fellow nuns, this small clothing enterprise is not simpl",
+      "category": "Geopolitics",
+      "region": "all",
+      "regions": [],
+      "kind": "news",
+      "url": "https://www.theguardian.com/world/2026/dec/27/kerala-nun-fight-for-justice-catholic-bishop",
+      "published": "2026-12-27T04:00:40Z"
+    },
+    {
+      "title": "Ukraine war briefing: Zelenskyy warns Russia planning ‘massive’ attacks before next ceasefire",
+      "source": "The Guardian Europe",
+      "description": "President calls on Ukrainians to be vigilant after strikes on Kyiv and says some of the missiles used were from North Korea. What we know on day 1,768 Volodymyr Zelenskyy has warned of possible “massive” Russian attacks before New Year, after strikes “almost immediately” after a Christmas ceasefire ended left thousands without heating in Ukraine’s capital in cold temperatures. At least 3,000 apartment blocks in Kyiv were without heating, with Moscow firing 11 ballistic missiles and dozens of dro",
+      "category": "Defence",
+      "region": "Europe",
+      "regions": [
+        "Europe",
+        "Asia-Pacific"
+      ],
+      "kind": "news",
+      "url": "https://www.theguardian.com/world/2026/dec/27/ukraine-war-briefing-zelenskyy-warns-russia-planning-massive-attacks",
+      "published": "2026-12-27T02:51:11Z",
+      "lat": 50.45,
+      "lon": 30.52,
+      "place": "Kyiv",
+      "location_precision": "city-reference",
+      "location_method": "description-lead-keyword",
       "location_verified": false
     },
     {
@@ -31,7 +91,125 @@
       ],
       "kind": "news",
       "url": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-26T21:21:45Z"
+      "published": "2026-12-27T02:07:06Z"
+    },
+    {
+      "title": "Large protest against new government in Israel erupts into ‘severe violence’",
+      "source": "The Guardian World",
+      "description": "Gadi Eisenkot warns against ‘dangerous incitement’ and says several people arrested for threatening elected officials and ‘plotting murder’ Israeli police reported “severe violence” as they struggled to calm a large protest against the new Eisenkot government early on Sunday, after some of the thousands of people summoned by former prime minister Benjamin Netanyahu clashed with officers and spilled on to Tel Aviv’s main highway. Police said 31 officers were wounded and about 100 people arrested ",
+      "category": "Geopolitics",
+      "region": "Middle East",
+      "regions": [
+        "Middle East"
+      ],
+      "kind": "news",
+      "url": "https://www.theguardian.com/world/2026/dec/27/protest-eisenkot-government-israel-violent",
+      "published": "2026-12-27T01:52:53Z",
+      "lat": 31.05,
+      "lon": 34.85,
+      "place": "Israel",
+      "location_precision": "country-centroid",
+      "location_method": "headline-keyword",
+      "location_verified": false
+    },
+    {
+      "title": "First cyclone of the season heads for Queensland as Victoria and SA brace for catastrophic bushfire danger",
+      "source": "The Guardian World",
+      "description": "Wild, windy and wet weather in south-east of the country eases as fire risks form in South Australia’s east and Victoria’s west Get our breaking news email , free app or daily news podcast Queenslanders are bracing for their first cyclone of the season, as households at the other end of the country prepare for catastrophic fire danger forecast for next week. Christie Johnson from the Bureau of Meteorology said a tropical low developing off the Cape York peninsula was expected to form a tropical ",
+      "category": "Disasters",
+      "region": "Asia-Pacific",
+      "regions": [
+        "Asia-Pacific"
+      ],
+      "kind": "news",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/27/first-cyclone-of-the-season-heads-for-queensland-as-victoria-and-sa-brace-for-catastrophic-bushfire-danger",
+      "published": "2026-12-27T01:28:23Z"
+    },
+    {
+      "title": "Scores injured as Pro-Netanyahu protesters clash with Israeli police",
+      "source": "BBC World",
+      "description": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.",
+      "category": "Geopolitics",
+      "region": "all",
+      "regions": [],
+      "kind": "news",
+      "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-27T00:40:13Z"
+    },
+    {
+      "title": "Party people - Nigerians find ways to enjoy 'Detty December' despite economic woes",
+      "source": "BBC World",
+      "description": "How do Nigerians enjoy the month-long season of parties without spending money they cannot afford?",
+      "category": "Economics",
+      "region": "all",
+      "regions": [],
+      "kind": "news",
+      "url": "https://www.bbc.co.uk/news/articles/c98rrdk7p86yo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-27T00:03:03Z"
+    },
+    {
+      "title": "Watch: Korean food is disappearing across the country - the BBC cooks some to find out why",
+      "source": "BBC World",
+      "description": "The BBC's Jake Kwon makes Korean dishes, as he explains why traditional restaurants are slowly disappearing across the country.",
+      "category": "Geopolitics",
+      "region": "Asia-Pacific",
+      "regions": [
+        "Asia-Pacific"
+      ],
+      "kind": "news",
+      "url": "https://www.bbc.co.uk/news/videos/c62kkdd52l3go?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-26T23:06:43Z"
+    },
+    {
+      "title": "Korean food is having a global moment - but is struggling at home",
+      "source": "BBC World",
+      "description": "The unique culinary traditions that have long defined Korean food are becoming harder to keep alive.",
+      "category": "Geopolitics",
+      "region": "Asia-Pacific",
+      "regions": [
+        "Asia-Pacific"
+      ],
+      "kind": "news",
+      "url": "https://www.bbc.co.uk/news/articles/ck987736p3v4o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-26T23:05:52Z"
+    },
+    {
+      "title": "Beirut suspends all flights as protests block roads again after Christmas pause",
+      "source": "BBC World",
+      "description": "Travellers were forced to drag luggage on foot amid worst showdown between Hezbollah and the government in years.",
+      "category": "Geopolitics",
+      "region": "Middle East",
+      "regions": [
+        "Middle East"
+      ],
+      "kind": "news",
+      "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-26T23:03:13Z",
+      "lat": 33.89,
+      "lon": 35.5,
+      "place": "Beirut",
+      "location_precision": "city-reference",
+      "location_method": "headline-keyword",
+      "location_verified": false
+    },
+    {
+      "title": "Israel hits ‘military target’ near Beirut in worst breach of June ceasefire",
+      "source": "The Guardian World",
+      "description": "Israeli army radio says head of Hezbollah’s military wing targeted as armed group’s supporters paralyse Lebanon’s capital The Israeli military killed Hezbollah’s military ⁠commander south of Beirut, the Iran-backed militant group said on Sunday, the first such strike on a senior Hezbollah figure under Israel’s new leadership. Saturday’s ⁠strike in the Mount ⁠Lebanon area ​was the closest to the capital, Beirut, since Israel and Lebanon agreed to a US-brokered ceasefire in June. Continue reading.",
+      "category": "Defence",
+      "region": "Middle East",
+      "regions": [
+        "Middle East"
+      ],
+      "kind": "news",
+      "url": "https://www.theguardian.com/world/2026/dec/26/israel-hits-military-target-near-beirut-in-worst-breach-of-june-ceasefire",
+      "published": "2026-12-26T21:51:28Z",
+      "lat": 33.89,
+      "lon": 35.5,
+      "place": "Beirut",
+      "location_precision": "city-reference",
+      "location_method": "headline-keyword",
+      "location_verified": false
     },
     {
       "title": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
@@ -75,25 +253,6 @@
       "lon": 34.85,
       "place": "Israel",
       "location_precision": "country-centroid",
-      "location_method": "headline-keyword",
-      "location_verified": false
-    },
-    {
-      "title": "Hezbollah protests hit airport again after Christmas pause in Beirut",
-      "source": "BBC World",
-      "description": "Travellers once again have to drag their cases as roads are blocked in the worst showdown between Hezbollah and the government in years.",
-      "category": "Geopolitics",
-      "region": "Middle East",
-      "regions": [
-        "Middle East"
-      ],
-      "kind": "news",
-      "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-26T18:27:47Z",
-      "lat": 33.89,
-      "lon": 35.5,
-      "place": "Beirut",
-      "location_precision": "city-reference",
       "location_method": "headline-keyword",
       "location_verified": false
     },
@@ -736,25 +895,6 @@
       "published": "2026-12-25T22:54:57Z"
     },
     {
-      "title": "Russia and Ukraine ceasefire ends with accusations of breaches but no major strikes",
-      "source": "The Guardian Europe",
-      "description": "First of three truces over holiday period largely holds but Moscow rejects calls for extension A truce between Russia and Ukraine ended on Friday evening without reports of major strikes, although both sides accused each other of violating the ceasefire. Russia rejected Ukrainian and European calls for the truce to be extended. Continue reading...",
-      "category": "Defence",
-      "region": "Europe",
-      "regions": [
-        "Europe"
-      ],
-      "kind": "news",
-      "url": "https://www.theguardian.com/world/2026/dec/25/russian-attacks-ukraine-christmas-truce-violations",
-      "published": "2026-12-25T21:54:32Z",
-      "lat": 55.75,
-      "lon": 37.62,
-      "place": "Moscow",
-      "location_precision": "city-reference",
-      "location_method": "description-lead-keyword",
-      "location_verified": false
-    },
-    {
       "title": "Bruce Willis' wife calls for US dementia registry",
       "source": "BBC World",
       "description": "Emma Heming Willis says it would increase research into the condition that has taken her husband's ability to say his famous movie line.",
@@ -843,33 +983,6 @@
       "location_verified": false
     },
     {
-      "title": "Italian town votes on granting rights to bees as sentient beings in European first",
-      "source": "The Guardian Environment",
-      "description": "Campaign launched in Peru to change ‘way humanity understands relationship’ with the insects goes global An Italian town is on the brink of becoming the first municipality in Europe to assign rights to bees, marking a significant step forward in a project that started in the Amazon and is spreading around the world. Sant’Angelo Limosano is a small commune in southern Italy, with just a few hundred people. But its radical ordinance will make it the first place on the continent to recognise bees a",
-      "category": "Disasters",
-      "region": "Europe",
-      "regions": [
-        "Europe",
-        "Americas"
-      ],
-      "kind": "news",
-      "url": "https://www.theguardian.com/environment/2026/dec/25/italy-town-votes-bees-rights-first-europe",
-      "published": "2026-12-25T14:00:56Z"
-    },
-    {
-      "title": "From world-first teen social media ban to AI-fuelled cyber-attacks, Australia faces 2027 in tech turmoil",
-      "source": "The Guardian World",
-      "description": "Datacentres, smartglasses and teens dodging the social media ban have kept the government on its digital toes this year Get our breaking news email , free app or daily news podcast Australia earned a reputation globally of taking on big tech in 2026, after the introduction of the under 16s social media ban, but the end of the year being dominated by cyber-attacks fuelled by AI suggests there will be much more to be done in 2027. After much fanfare and celebration from the Australian government, ",
-      "category": "Cyber",
-      "region": "Asia-Pacific",
-      "regions": [
-        "Asia-Pacific"
-      ],
-      "kind": "news",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/26/from-world-first-teen-social-media-ban-to-ai-fuelled-cyber-attacks-australia-faces-2027-in-tech-turmoil",
-      "published": "2026-12-25T14:00:54Z"
-    },
-    {
       "title": "We can be heroes: the inspiring people we met around the world in 2026",
       "source": "The Guardian Middle East",
       "description": "From an elephant conservationist in Kenya to whistleblowers exposing Sierra Leone’s narco-state, these are some of the people whose dedication and fearlessness stood out Edwin Lusichi had planned on being a priest. As a young man, he left his Kenyan countryside home for the capital city to join a seminary. But in Nairobi he found a new calling. Continue reading...",
@@ -933,20 +1046,6 @@
       "location_verified": false
     },
     {
-      "title": "Mainland Australia experiences rare Christmas snow in midst of summer",
-      "source": "The Guardian World",
-      "description": "Sweep of cool Antarctic air turns rain to snow in higher ground of New South Wales after heatwave While north-west Europe experiences one of its warmest Christmases on record, one part of Australia, in the midst of summer, has seen rare Christmas snow. High pressure moving east to the south of Australia drew a pool of cool Antarctic air into southern parts of the continent earlier this week, sweeping away heatwave conditions. Over two days, maximum temperatures across much of low-lying south-eas",
-      "category": "Geopolitics",
-      "region": "Europe",
-      "regions": [
-        "Europe",
-        "Asia-Pacific"
-      ],
-      "kind": "news",
-      "url": "https://www.theguardian.com/environment/2026/dec/25/mainland-australia-rare-christmas-snow-summer",
-      "published": "2026-12-25T08:50:57Z"
-    },
-    {
       "title": "No turkey and a dip in the hot tub - living off-grid over the festive season",
       "source": "BBC Business",
       "description": "Christmas Day for this family involves, pies, prawn rings and - weather permitting - tree lights.",
@@ -988,19 +1087,6 @@
       "location_precision": "city-reference",
       "location_method": "headline-keyword",
       "location_verified": false
-    },
-    {
-      "title": "Even on Christmas Day, the wheels of justice turn as people make their bid for freedom in online courtrooms",
-      "source": "The Guardian World",
-      "description": "NSW bail court among the few Australian institutions operating as judges, lawyers and prisoners gather online from around the state Get our breaking news email , free app or daily news podcast While millions of Australians gather around the table with their families for Christmas lunch, others are stuck in police station cells, waiting on judges in cyberspace to decide their fates. The New South Wales bail division courts are some of the only institutions in Australia that continue operating on ",
-      "category": "Geopolitics",
-      "region": "Asia-Pacific",
-      "regions": [
-        "Asia-Pacific"
-      ],
-      "kind": "news",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/25/christmas-day-wheels-of-justice-in-cyberspace-as-prisoners-make-bid-for-freedom-ntwnfb",
-      "published": "2026-12-25T05:24:13Z"
     },
     {
       "title": "Rare all-white panda in China makes ‘amazing’ survival into adulthood",
@@ -1114,18 +1200,20 @@
     },
     {
       "title": "Why the world's seemingly unshakeable powers may be more fragile than they look",
-      "source": "BBC World",
+      "source": "BBC Europe",
       "description": "Could sudden change come more quickly than anyone thinks, asks the BBC's world affairs editor.",
       "category": "Geopolitics",
-      "region": "all",
-      "regions": [],
+      "region": "Europe",
+      "regions": [
+        "Europe"
+      ],
       "kind": "news",
       "url": "https://www.bbc.co.uk/news/articles/c6rrg41ljqe8o?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-25T00:02:53Z"
     },
     {
       "title": "DR Congo floods kill at least 115 in Kinshasa",
-      "source": "BBC World",
+      "source": "BBC Africa",
       "description": "Some of the victims drowned this week, while others were electrocuted or killed when buildings collapsed, officials say.",
       "category": "Disasters",
       "region": "Africa",
@@ -1149,11 +1237,13 @@
     },
     {
       "title": "Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station",
-      "source": "BBC World",
+      "source": "BBC Americas",
       "description": "Two astronauts floated outside for the urgent mission but could not disconnect one of four ammonia lines on the failing coolant pump.",
       "category": "Geopolitics",
-      "region": "all",
-      "regions": [],
+      "region": "Americas",
+      "regions": [
+        "Americas"
+      ],
       "kind": "news",
       "url": "https://www.bbc.co.uk/news/articles/c6999rjzyrnlo?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-24T20:54:43Z"
@@ -1685,7 +1775,7 @@
     },
     {
       "title": "The doctor taking on India's healthcare giants to save children",
-      "source": "BBC World",
+      "source": "BBC Asia",
       "description": "An Indian paediatrician has become a public figure by taking on powerful pharmaceutical companies.",
       "category": "Geopolitics",
       "region": "Asia-Pacific",
@@ -1895,7 +1985,7 @@
     },
     {
       "title": "Oil price falls after Trump says no immediate plans for strikes on Iran",
-      "source": "The Guardian World",
+      "source": "The Guardian Middle East",
       "description": "Brent crude slips about 3% to $91.01 a barrel, bringing five-day run of rising prices to end The price of oil has fallen after Donald Trump said there were no “immediate” plans for US military action against Iran, and there are forecasts of a further slide in 2027. The price of Brent crude slipped by about 3% on Wednesday to $91.01 a barrel, ending a five-day run of rising prices that had lifted it from $83.10 a week ago. Continue reading...",
       "category": "Defence",
       "region": "Middle East",
@@ -2121,7 +2211,7 @@
     },
     {
       "title": "Eisenkot meeting shows Trump ready to move on from Netanyahu",
-      "source": "The Guardian World",
+      "source": "The Guardian Middle East",
       "description": "Having backed Israel’s former PM in election, Trump talked of him in past tense while hosting ‘other guy’ at Mar-a-Lago Donald Trump’s first meeting as president with an Israeli prime minister other than Benjamin Netanyahu has the potential to define the final two years of his presidency. The great loser from the two hours Gadi Eisenkot spent at Mar-a-Lago on Tuesday was potentially Netanyahu, and the destructive legacy of a foreign policy in search of security that has left wars in Lebanon, Gaz",
       "category": "Geopolitics",
       "region": "Middle East",
@@ -3171,32 +3261,12 @@
       "location_verified": false
     },
     {
-      "title": "Israel tightens minister’s protection as he warns of ‘Netanyahu’s intifada’",
-      "source": "The Guardian Middle East",
-      "description": "Yair Golan says ‘elected officials are under attack’ after violent far-right protests and incitement by opposition politicians Israel has increased protection for the security minister, Yair Golan, after a week of violent far-right protests and incitement by opposition politicians prompted warnings that Benjamin Netanyahu is attempting a violent insurrection in an attempt to return to power. Crowds thousands strong have blocked roads, hunted down Palestinian drivers while shouting “death to Arab",
-      "category": "Geopolitics",
-      "region": "Middle East",
-      "regions": [
-        "Middle East"
-      ],
-      "kind": "news",
-      "url": "https://www.theguardian.com/world/2026/dec/21/israel-increases-protection-security-minister-yair-golan-violent-rightwing-protests",
-      "published": "2026-12-21T16:50:44Z",
-      "lat": 31.05,
-      "lon": 34.85,
-      "place": "Israel",
-      "location_precision": "country-centroid",
-      "location_method": "headline-keyword",
-      "location_verified": false
-    },
-    {
       "title": "King of Egyptian pop Mohamed Mounir dies aged 72",
-      "source": "The Guardian Middle East",
+      "source": "The Guardian Africa",
       "description": "Singer’s hits had a mix of Nubian melodies and rhythms influenced by pop, jazz, reggae and other genres The Egyptian singer Mohamed Mounir, whose distinctive voice and fusion of Nubian melodies with contemporary music made him one of the Arab world’s most influential performers, died on Monday aged 72. In a statement announcing his death, Egypt’s culture ministry described Mounir as a unique artist whose music had resonated across generations. Continue reading...",
       "category": "Geopolitics",
-      "region": "Middle East",
+      "region": "Africa",
       "regions": [
-        "Middle East",
         "Africa"
       ],
       "kind": "news",
@@ -3438,19 +3508,6 @@
       "published": "2026-12-21T08:00:30Z"
     },
     {
-      "title": "Toddler at centre of one of Australia's biggest cold cases is dead, coroner rules",
-      "source": "BBC Asia",
-      "description": "William Tyrrell, whose body has never been found, vanished while playing with his sister and foster mum in 2014.",
-      "category": "Geopolitics",
-      "region": "Asia-Pacific",
-      "regions": [
-        "Asia-Pacific"
-      ],
-      "kind": "news",
-      "url": "https://www.bbc.co.uk/news/articles/cmd99d7pvz74o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-21T07:25:04Z"
-    },
-    {
       "title": "Big tech fines, political falls and fixing mega methane leaks: how Guardian reporting helped shape 2026",
       "source": "The Guardian Africa",
       "description": "Here are just 10 of the deeply impactful stories our audience helped us to bring to life in 2026 Support impactful journalism today Guardian US stories that drove change this year What is it that you expect when you come to the Guardian? We hope that you come away better informed and that our commitment to reporting the facts calmly and accurately is felt by you every time you read, listen or watch something we have produced. But increasingly, we want you, our audience, to feel that our journali",
@@ -3553,19 +3610,6 @@
       "location_precision": "country-centroid",
       "location_method": "headline-keyword",
       "location_verified": false
-    },
-    {
-      "title": "Thai police launch trafficking probe as 240 foreigners found on islands",
-      "source": "BBC Asia",
-      "description": "The foreigners paid smugglers to go to Malaysia but were taken to a Thai camp instead, police say.",
-      "category": "Geopolitics",
-      "region": "Asia-Pacific",
-      "regions": [
-        "Asia-Pacific"
-      ],
-      "kind": "news",
-      "url": "https://www.bbc.co.uk/news/articles/ck9qqgn3gy10o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-21T04:56:57Z"
     },
     {
       "title": "Frankie Valli: The Four Seasons falsetto star who rose to the top",
@@ -3739,19 +3783,6 @@
       "kind": "news",
       "url": "https://www.bbc.co.uk/news/articles/crgj3p62pw05o?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-20T01:15:27Z"
-    },
-    {
-      "title": "Let’s dance! Calls grow for South Korea to shake up small-club dancing ban",
-      "source": "The Guardian Asia",
-      "description": "The restriction goes back decades but venue owners, musicians and club-goers are demanding the right to boogie When district officials earlier this year visited Ovantgarde, a basement music club in South Korea’s port city of Busan, they found tables and chairs cleared away and people on their feet. Within weeks, the venue was shut down. The offence? Letting customers dance. Continue reading...",
-      "category": "Geopolitics",
-      "region": "Asia-Pacific",
-      "regions": [
-        "Asia-Pacific"
-      ],
-      "kind": "news",
-      "url": "https://www.theguardian.com/world/2026/dec/20/lets-dance-calls-grow-for-south-korea-to-shake-up-small-club-dancing-ban",
-      "published": "2026-12-20T00:36:24Z"
     },
     {
       "title": "Watch: Why thousands of protesters have taken to streets of Tel Aviv",
@@ -4015,19 +4046,6 @@
       "kind": "news",
       "url": "https://www.theguardian.com/environment/2026/dec/17/food-insecurity-is-a-serious-and-existential-threat-but-our-governments-are-failing-us",
       "published": "2026-12-18T07:00:02Z"
-    },
-    {
-      "title": "India coalmine explosion kills 42 as toxic gases impede rescue mission",
-      "source": "The Guardian World",
-      "description": "Reaching the far end of the mine could take ‌up to five more days with hopes of finding any survivors fading Rescuers battled toxic gases on the sixth day of operations ⁠at an underground coalmine in eastern India on Friday where dozens of workers are trapped after an explosion that has killed 42 people, the government said. A ​1.2km (nearly 1 mile) stretch of a passage in the mine is proving difficult for the rescue teams to cross because of ⁠the presence of carbon monoxide and methane and the ",
-      "category": "Geopolitics",
-      "region": "Asia-Pacific",
-      "regions": [
-        "Asia-Pacific"
-      ],
-      "kind": "news",
-      "url": "https://www.theguardian.com/world/2026/dec/18/india-coal-mine-blast-explosion-dozens-killed-toxic-gases-rescue-mission",
-      "published": "2026-12-18T05:33:27Z"
     },
     {
       "title": "Best of 2026: ‘The devil’s child’: the rise and fall of the only female yakuza – podcast",
@@ -4483,19 +4501,6 @@
       "published": "2026-12-15T00:03:13Z"
     },
     {
-      "title": "Once a democratic darling, has Zambia under new president become a 'ruthless state'?",
-      "source": "BBC Africa",
-      "description": "Opposition arrests and tensions with the Catholic Church fuel fears for Zambia's democratic future.",
-      "category": "Geopolitics",
-      "region": "Africa",
-      "regions": [
-        "Africa"
-      ],
-      "kind": "news",
-      "url": "https://www.bbc.co.uk/news/articles/crz9dln5z720o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-14T17:53:53Z"
-    },
-    {
       "title": "Tearful fans gather to mourn Punch the monkey at Ichikawa zoo – video",
       "source": "The Guardian Asia",
       "description": "Fans flocked to Ichikawa city zoo in Japan on Saturday to mourn the death of Punch, a young Japanese macaque whose abandonment by his mother and attachment to a stuffed orangutan captured hearts worldwide. Two flower memorial stations were set up, one at the zoo's main gate and another near the monkey enclosure, with visitors bringing flowers and apples – one of Punch's favourite foods. Punch died aged one year and four months while being treated for a suspected intestinal infection. Punch the m",
@@ -4526,19 +4531,6 @@
       "kind": "news",
       "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cwp9d3pem08zo?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-14T16:25:43Z"
-    },
-    {
-      "title": "In pictures: Lagos holds pet carnival in bid for Guinness World Record",
-      "source": "BBC Africa",
-      "description": "Organisers attempted to break the record for the largest gathering of pets in Africa.",
-      "category": "Geopolitics",
-      "region": "Africa",
-      "regions": [
-        "Africa"
-      ],
-      "kind": "news",
-      "url": "https://www.bbc.co.uk/news/articles/cqlykmdj3w28o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-14T14:56:59Z"
     },
     {
       "title": "Syria finds two more suspected chemical bombs, watchdog tells Security Council",
