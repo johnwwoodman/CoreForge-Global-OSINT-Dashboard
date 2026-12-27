@@ -1,6 +1,265 @@
 {
-  "updated": "2026-12-27T13:12:56.474775Z",
+  "updated": "2026-12-27T19:44:34.808347Z",
   "records": [
+    {
+      "title": "Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services",
+      "source": "BBC Business",
+      "description": "Rail authorities have warned of \"severe disruption\" on popular routes in northern England and into Scotland.",
+      "category": "Economics",
+      "region": "all",
+      "regions": [],
+      "kind": "news",
+      "url": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-27T19:16:26Z"
+    },
+    {
+      "title": "Astronauts complete six-hour spacewalk to fix faulty pump on ISS",
+      "source": "BBC World",
+      "description": "Anil Menon and Joshua Kutryk spent several hours trying to fix a faulty pump on the International Space Station.",
+      "category": "Geopolitics",
+      "region": "all",
+      "regions": [],
+      "kind": "news",
+      "url": "https://www.bbc.co.uk/news/videos/cm700qxlwqylo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-27T19:07:14Z"
+    },
+    {
+      "title": "Demonstrators clash with police in violent Israel protests – video",
+      "source": "The Guardian Middle East",
+      "description": "Protests in Tel Aviv have led to a clash with police and blocked a major highway. Benjamin Netanyahu has told supporters to continue demonstrations until the new government falls. Israel's new prime minister, Gadi Eisenkot, has pledged ‘firm action against those who resort to violence, injure people and engage in dangerous incitement’ Eisenkot promises ‘firm action’ after more violent protests by Netanyahu supporters Continue reading...",
+      "category": "Geopolitics",
+      "region": "Middle East",
+      "regions": [
+        "Middle East"
+      ],
+      "kind": "news",
+      "url": "https://www.theguardian.com/world/video/2026/dec/27/demonstrators-clash-with-police-in-violent-israel-protests-video",
+      "published": "2026-12-27T18:22:59Z",
+      "lat": 31.05,
+      "lon": 34.85,
+      "place": "Israel",
+      "location_precision": "country-centroid",
+      "location_method": "headline-keyword",
+      "location_verified": false
+    },
+    {
+      "title": "Israel escalates military action in Lebanon with airstrikes aimed at Hezbollah",
+      "source": "The Guardian World",
+      "description": "Officials said arms store was among targets in Bekaa region, one day after killing of Hezbollah’s military commander Israel has launched a wave of airstrikes in Lebanon’s eastern Bekaa region, a Hezbollah stronghold, in a further escalation of Israeli military action in Lebanon since Gadi Eisenkot took over as prime minister earlier this ⁠month. Two airstrikes targeted a building in the village ⁠of Nabi Chit and followed an Israeli military evacuation warning – the first in Lebanon since early S",
+      "category": "Defence",
+      "region": "Middle East",
+      "regions": [
+        "Middle East"
+      ],
+      "kind": "news",
+      "url": "https://www.theguardian.com/world/2026/dec/27/israel-escalates-military-action-in-lebanon-with-airstrikes-aimed-at-hezbollah",
+      "published": "2026-12-27T18:18:58Z"
+    },
+    {
+      "title": "Record Himalayan snow and rain raises threat of avalanches and landslides",
+      "source": "BBC World",
+      "description": "At least 12 people have died in the region in the past 48 hours, with experts linking El Niño to the heavier precipitation.",
+      "category": "Disasters",
+      "region": "all",
+      "regions": [],
+      "kind": "news",
+      "url": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-27T18:18:37Z"
+    },
+    {
+      "title": "Scene cut from Bollywood blockbuster after protests from Hindu nationalists",
+      "source": "The Guardian World",
+      "description": "King – starring Shah Rukh Khan – has fight sequence removed that showed women dressed as goddess Durga Controversy has hit the latest Bollywood blockbuster starring the Indian cinema idol Shah Rukh Khan, barely a week after its global premiere . The makers of the much-anticipated action film King decided to remove a fight scene showing women dressed as the Hindu goddess Durga after protests from rightwing Hindu groups. Continue reading...",
+      "category": "Geopolitics",
+      "region": "Asia-Pacific",
+      "regions": [
+        "Asia-Pacific"
+      ],
+      "kind": "news",
+      "url": "https://www.theguardian.com/film/2026/dec/27/scene-cut-bollywood-shah-rukh-khan-king-protests-hindu-nationalists",
+      "published": "2026-12-27T18:09:21Z"
+    },
+    {
+      "title": "Funeral held for Hezbollah commander killed in Israeli strike",
+      "source": "BBC World",
+      "description": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
+      "category": "Geopolitics",
+      "region": "Middle East",
+      "regions": [
+        "Middle East"
+      ],
+      "kind": "news",
+      "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-27T17:51:10Z"
+    },
+    {
+      "title": "US northeast braces for another powerful winter storm",
+      "source": "BBC Americas",
+      "description": "Major cities including New York, Philadelphia and Washington are under flood watches ahead of a powerful nor'easter forecast to sweep through the region.",
+      "category": "Disasters",
+      "region": "Americas",
+      "regions": [
+        "Americas"
+      ],
+      "kind": "news",
+      "url": "https://www.bbc.co.uk/news/articles/c3x22jev7rpqo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-27T17:48:06Z"
+    },
+    {
+      "title": "The Guardian view on gerontocracy: no shortage of countries for old men",
+      "source": "The Guardian Asia",
+      "description": "Over the holiday period, the Guardian leader column is looking ahead at the themes of 2027. Today we look at how ageing political leaders have become the norm in much of the world in recent years – and why it matters When Xi Jinping became China’s leader 14 years ago, the assumption was that he would step down after two five-year terms. Yet next autumn, Mr Xi is expected to commence his fourth term at 74, with no exit date in sight and no heir apparent evident. Younger figures once seen as poten",
+      "category": "Geopolitics",
+      "region": "Asia-Pacific",
+      "regions": [
+        "Asia-Pacific"
+      ],
+      "kind": "news",
+      "url": "https://www.theguardian.com/commentisfree/2026/dec/27/the-guardian-view-on-gerontocracy-no-shortage-of-countries-for-old-men",
+      "published": "2026-12-27T17:30:56Z"
+    },
+    {
+      "title": "Eisenkot promises ‘firm action’ after more violent protests by Netanyahu supporters",
+      "source": "The Guardian World",
+      "description": "Demonstrators clashed with police after ex-leader told them to keep protesting till new Israeli government falls Israel’s new prime minister, Gadi Eisenkot, has pledged “firm action against those who resort to violence, injure people and engage in dangerous incitement” after a new night of violent demonstrations in Tel Aviv by supporters of Benjamin Netanyahu. Netanyahu, who lost power after an inconclusive election in October , has called for a campaign of protests to oust Israel’s new governme",
+      "category": "Geopolitics",
+      "region": "Middle East",
+      "regions": [
+        "Middle East"
+      ],
+      "kind": "news",
+      "url": "https://www.theguardian.com/world/2026/dec/27/protest-eisenkot-government-israel-violent",
+      "published": "2026-12-27T17:13:32Z",
+      "lat": 31.05,
+      "lon": 34.85,
+      "place": "Israel",
+      "location_precision": "country-centroid",
+      "location_method": "description-lead-keyword",
+      "location_verified": false
+    },
+    {
+      "title": "At least 21 die in Cameroon stadium crush before show by French rapper Tiakola",
+      "source": "The Guardian World",
+      "description": "Thousands tried to pass through small entrances at venue in Yaoundé At ⁠least 21 people have been killed and ⁠31 ⁠others injured in ​a crush at a ⁠stadium in Cameroon as fans ‌queued ‌for a concert ‌by the French-Congolese rapper Tiakola. Witnesses told Reuters the crush happened after thousands of people tried to pass through small entrances at the concert venue, a military stadium in the capital, Yaoundé, on Saturday night. Continue reading...",
+      "category": "Geopolitics",
+      "region": "Europe",
+      "regions": [
+        "Europe"
+      ],
+      "kind": "news",
+      "url": "https://www.theguardian.com/world/2026/dec/27/stadium-crush-tiakola-french-rapper-cameroon",
+      "published": "2026-12-27T16:48:23Z"
+    },
+    {
+      "title": "'This is a show of defiance': Crowds gather for Hezbollah commander's funeral procession",
+      "source": "BBC World",
+      "description": "The funeral comes after Israel's military assassinated Hezbollah's top military commander in an air strike to the south of Beirut.",
+      "category": "Defence",
+      "region": "Middle East",
+      "regions": [
+        "Middle East"
+      ],
+      "kind": "news",
+      "url": "https://www.bbc.co.uk/news/videos/cmjrr8nyyrjyo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-27T16:40:24Z",
+      "lat": 33.89,
+      "lon": 35.5,
+      "place": "Beirut",
+      "location_precision": "city-reference",
+      "location_method": "description-lead-keyword",
+      "location_verified": false
+    },
+    {
+      "title": "Historic Paris BHV department store closes after 170 years",
+      "source": "BBC World",
+      "description": "The closure of the famous store, which opened in 1856, follows years of difficulties and recent failed takeover bids.",
+      "category": "Geopolitics",
+      "region": "Europe",
+      "regions": [
+        "Europe"
+      ],
+      "kind": "news",
+      "url": "https://www.bbc.co.uk/news/articles/c60rrq5gnxpro?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-27T16:09:39Z",
+      "lat": 48.86,
+      "lon": 2.35,
+      "place": "Paris",
+      "location_precision": "city-reference",
+      "location_method": "headline-keyword",
+      "location_verified": false
+    },
+    {
+      "title": "Atkinson keeps England alive in gripping Test",
+      "source": "BBC Africa",
+      "description": "Gus Atkinson’s swashbuckling counter-attack keeps England alive on a thrilling second day of the second Test against South Africa at Centurion Park.",
+      "category": "Geopolitics",
+      "region": "Africa",
+      "regions": [
+        "Africa"
+      ],
+      "kind": "news",
+      "url": "https://www.bbc.co.uk/sport/cricket/articles/cm4ggxdxr5rpo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-27T15:54:26Z"
+    },
+    {
+      "title": "More than 20 killed in crush at Cameroon stadium before Tiakola concert",
+      "source": "BBC World",
+      "description": "People started pushing at the entrance of the venue, resulting in some falling and being trampled on, witnesses say.",
+      "category": "Geopolitics",
+      "region": "all",
+      "regions": [],
+      "kind": "news",
+      "url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-27T15:37:15Z"
+    },
+    {
+      "title": "‘No basis’ to suggest majority in Northern Ireland wish to leave union, says UK government",
+      "source": "The Guardian World",
+      "description": "Ireland’s incoming taoiseach, Simon Harris, has said there is momentum towards Irish reunification and ‘it would be irresponsible not to plan’ The UK government has said there is “no basis” to suggest there is a majority in Northern Ireland who wish to leave the UK, after Ireland’s incoming taoiseach said he would step up planning for reunification. Simon Harris, the tánaiste (deputy leader) who is to take over as taoiseach in late 2027 under the terms of the coalition deal, has said there is mo",
+      "category": "Geopolitics",
+      "region": "all",
+      "regions": [],
+      "kind": "news",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/27/northern-ireland-leave-uk-nio-simon-harris-reunification",
+      "published": "2026-12-27T15:25:24Z"
+    },
+    {
+      "title": "Landslide in Indonesia causes hillside to collapse on Christmas Day – video",
+      "source": "The Guardian Asia",
+      "description": "CCTV footage captured the moment a landslide crashed down a hillside in the Indonesian province of West Sumatra. The country's National Disaster Management Agency confirmed the Christmas Day landslide, which was accompanied by flooding in the area of Mandeh Continue reading...",
+      "category": "Disasters",
+      "region": "Asia-Pacific",
+      "regions": [
+        "Asia-Pacific"
+      ],
+      "kind": "news",
+      "url": "https://www.theguardian.com/world/video/2026/dec/27/landslide-indonesia-hillside-collapse-christmas-day-video",
+      "published": "2026-12-27T14:41:33Z"
+    },
+    {
+      "title": "There were dark clouds over Australia’s economy this year. Will the sun finally break through in 2027?",
+      "source": "The Guardian World",
+      "description": "Is a recession on the cards – and where next for house prices? Let’s unpack the big economy questions for the year ahead Get our breaking news email , free app or daily news podcast One year of angst about the economy ends, and another begins. It’s been tough in 2026, and the outlook is for an uncertain and potentially equally tough 2027. Continue reading...",
+      "category": "Economics",
+      "region": "Asia-Pacific",
+      "regions": [
+        "Asia-Pacific"
+      ],
+      "kind": "news",
+      "url": "https://www.theguardian.com/business/2026/dec/28/dark-clouds-australian-economy-questions-2027-outlook",
+      "published": "2026-12-27T14:00:56Z"
+    },
+    {
+      "title": "El Niño-linked heatwave in Bolivia kills 13, president says",
+      "source": "BBC World",
+      "description": "President Rodrigo Paz says he's \"deeply saddened\" by the deaths, as temperatures reached 40C.",
+      "category": "Geopolitics",
+      "region": "all",
+      "regions": [],
+      "kind": "news",
+      "url": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-27T13:34:38Z"
+    },
     {
       "title": "Natural return: New Yorkers can now choose to be composted after death",
       "source": "The Guardian Environment",
@@ -17,19 +276,6 @@
       "location_precision": "city-reference",
       "location_method": "description-lead-keyword",
       "location_verified": false
-    },
-    {
-      "title": "Funeral procession taking place for Hezbollah commander killed in Israeli strike",
-      "source": "BBC World",
-      "description": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
-      "category": "Geopolitics",
-      "region": "Middle East",
-      "regions": [
-        "Middle East"
-      ],
-      "kind": "news",
-      "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-27T12:53:59Z"
     },
     {
       "title": "Burnham vows to speed up efforts to hand frozen Russian assets to Kyiv",
@@ -83,6 +329,44 @@
       "published": "2026-12-27T12:00:49Z"
     },
     {
+      "title": "Escalating violence forces thousands to flee in Sudan",
+      "source": "UN News",
+      "description": "An apparent escalation of conflict between rival militaries in the Gedaref state in Sudan poses a direct threat to the safety and wellbeing of the civilian population in those areas, the top UN official in the country said on Sunday.",
+      "category": "Humanitarian",
+      "region": "Africa",
+      "regions": [
+        "Africa"
+      ],
+      "kind": "news",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169076",
+      "published": "2026-12-27T12:00:00Z",
+      "lat": 12.86,
+      "lon": 30.22,
+      "place": "Sudan",
+      "location_precision": "country-centroid",
+      "location_method": "headline-keyword",
+      "location_verified": false
+    },
+    {
+      "title": "‘My baby cries day and night’: Mothers go hungry as famine threatens South Sudan",
+      "source": "UN News",
+      "description": "As conflict, extreme weather, shrinking humanitarian assistance and challenges reaching people, deepen hunger across South Sudan, three women reveal the human cost of a crisis pushing families towards catastrophe.",
+      "category": "Humanitarian",
+      "region": "Africa",
+      "regions": [
+        "Africa"
+      ],
+      "kind": "news",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169072",
+      "published": "2026-12-27T12:00:00Z",
+      "lat": 12.86,
+      "lon": 30.22,
+      "place": "Sudan",
+      "location_precision": "country-centroid",
+      "location_method": "headline-keyword",
+      "location_verified": false
+    },
+    {
       "title": "Economic hardship bites as Nigeria’s president ‘T-Pain’ seeks re-election",
       "source": "The Guardian World",
       "description": "Cost of living, deteriorating security and power cuts among voters’ frustrations under Bola Tinubu’s administration On a recent Tuesday morning, Sgt Sunday flagged down a private car on the border of the Nigerian states of Rivers and Bayelsa. The police officer was seeking a free ride from the security checkpoint to a nearby market to charge several rechargeable torches he and his colleagues use for duty. It was only three days to Christmas and Sunday, who asked that only his first name be used,",
@@ -94,25 +378,6 @@
       "kind": "news",
       "url": "https://www.theguardian.com/world/2026/dec/26/nigera-election-economic-hardship-bola-tinubu",
       "published": "2026-12-27T11:27:19Z"
-    },
-    {
-      "title": "Israeli minister to hold emergency meeting with PM after latest night of violent protests",
-      "source": "The Guardian World",
-      "description": "Crowds in Tel Aviv lit fireworks and threw metal barricades at mounted police on Saturday night, after speech by former leader Benjamin Netanyahu Israel’s national security minister, Yair Golan, will ​hold an emergency meeting with ‌the country’s new prime minister, Gadi Eisenkot, on Sunday, after a night of violent protests in Tel Aviv by supporters of Benjamin Netanyahu. Netanyahu, who lost power after an inconclusive election in October , has called for a campaign of protests to oust Israel’s",
-      "category": "Geopolitics",
-      "region": "Middle East",
-      "regions": [
-        "Middle East"
-      ],
-      "kind": "news",
-      "url": "https://www.theguardian.com/world/2026/dec/27/protest-eisenkot-government-israel-violent",
-      "published": "2026-12-27T09:45:53Z",
-      "lat": 31.05,
-      "lon": 34.85,
-      "place": "Israel",
-      "location_precision": "country-centroid",
-      "location_method": "description-lead-keyword",
-      "location_verified": false
     },
     {
       "title": "Beirut flights to resume after street protests stopped air travel",
@@ -173,6 +438,17 @@
       "published": "2026-12-27T08:33:11Z"
     },
     {
+      "title": "Record rush to court before no-fault evictions ended",
+      "source": "BBC Business",
+      "description": "No-fault evictions were abolished in May but landlords who had served notice had until 31 July to start court proceedings.",
+      "category": "Economics",
+      "region": "all",
+      "regions": [],
+      "kind": "news",
+      "url": "https://www.bbc.co.uk/news/articles/cqvg2y8lz9pdo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-27T08:03:38Z"
+    },
+    {
       "title": "Hot springs, hot tubs and hygiene rules: Iceland’s bathing culture",
       "source": "The Guardian Europe",
       "description": "Unesco added Iceland’s swimming pool culture to its list of intangible cultural heritage in December 2025. Photographer Jonathan Browning documented how this looks in reality at public pools, tourist lagoons and a natural spring in the hills At half past six on an October morning, Vesturbæjarlaug in Reykjavík is already thick with steam and small talk. A group of regulars are first through the doors at opening time. They swim lengths or simply float in the warm water, then at 7.30am on the dot t",
@@ -205,15 +481,15 @@
       "location_verified": false
     },
     {
-      "title": "Nine people killed in crush at Cameroon stadium before Tiakola concert",
+      "title": "Police use stun grenades and water cannon on Tel Aviv protesters",
       "source": "BBC World",
-      "description": "People started pushing at the entrance of the venue, resulting in some falling and being trampled on.",
+      "description": "Former Israeli Prime Minister Benjamin Netanyahu said rallies would continue until Gadi Eisenkot's new government was ousted.",
       "category": "Geopolitics",
       "region": "all",
       "regions": [],
       "kind": "news",
-      "url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-27T07:26:19Z"
+      "url": "https://www.bbc.co.uk/news/videos/cqvgge7yl0x4o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-27T07:58:57Z"
     },
     {
       "title": "The woman who went from bankruptcy to helping others with money woes",
@@ -437,7 +713,7 @@
     },
     {
       "title": "Watch: Landslide captured on CCTV in Indonesia",
-      "source": "BBC World",
+      "source": "BBC Asia",
       "description": "The landslide in the Mandeh area caused power outages and damage to roads and vehicles.",
       "category": "Disasters",
       "region": "Asia-Pacific",
@@ -555,11 +831,13 @@
     },
     {
       "title": "US storm continues to disrupt holiday travel",
-      "source": "BBC World",
+      "source": "BBC Americas",
       "description": "The US northeast was hardest hit on Christmas, and flight delays and cancellations continue into Saturday morning.",
       "category": "Geopolitics",
-      "region": "all",
-      "regions": [],
+      "region": "Americas",
+      "regions": [
+        "Americas"
+      ],
       "kind": "news",
       "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-26T15:12:08Z"
@@ -576,39 +854,6 @@
       "kind": "news",
       "url": "https://www.theguardian.com/uk-news/2026/dec/26/shabana-mahmood-immigration-uk-europe-chaity",
       "published": "2026-12-26T15:00:25Z"
-    },
-    {
-      "title": "Kyiv hit with missiles shortly after Christmas ceasefire ends, mayor says",
-      "source": "The Guardian World",
-      "description": "One killed and at least 12 reported injured as hostilities resume after first of three holiday truces between Russia and Ukraine Russian strikes on Kyiv killed one person and injured at least 12 shortly after a 48-hour Christmas ceasefire ended with Moscow ignoring calls to extend a Christmas truce that had led to a lull in fighting. The first ⁠of three ​planned holiday pauses in fighting between Russia and Ukraine ended at 11.01pm local time on Friday, just over an hour ⁠before the mayor of Kyi",
-      "category": "Defence",
-      "region": "Europe",
-      "regions": [
-        "Europe"
-      ],
-      "kind": "news",
-      "url": "https://www.theguardian.com/world/2026/dec/26/kyiv-hit-missiles-after-christmas-ceasefire-ends-russia",
-      "published": "2026-12-26T14:39:23Z",
-      "lat": 50.45,
-      "lon": 30.52,
-      "place": "Kyiv",
-      "location_precision": "city-reference",
-      "location_method": "headline-keyword",
-      "location_verified": false
-    },
-    {
-      "title": "‘It is never the same work’: The field veterans behind the UN’s biggest emergency aid hub - UN News",
-      "source": "UN News Middle East (news index)",
-      "description": "‘It is never the same work’: The field veterans behind the UN’s biggest emergency aid hub UN News",
-      "category": "Humanitarian",
-      "region": "Middle East",
-      "regions": [
-        "Middle East"
-      ],
-      "kind": "news",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1nY2JsVVFXcnJFdlhLSjZ0Mzl1aXl0ak5Pd05mdVZodGVCYU9HX3NfV2VMTWt2czRPMldUb05jVlROSjZfXzZfQjBKbDd0VFIxZEVCWDBZOA?oc=5",
-      "published": "2026-12-26T14:00:00Z",
-      "collection_method": "Third-party news index; not direct UN RSS"
     },
     {
       "title": "Pakistan bans Al Jazeera from operating in country in move that ‘undermines press freedom’",
@@ -641,25 +886,6 @@
       "kind": "news",
       "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-26T13:05:14Z"
-    },
-    {
-      "title": "At least 14 elderly people killed in retirement home fire in Brazil",
-      "source": "BBC World",
-      "description": "A number of others were rescued from the facility in the southern Santa Catarina state, officials say.",
-      "category": "Geopolitics",
-      "region": "Americas",
-      "regions": [
-        "Americas"
-      ],
-      "kind": "news",
-      "url": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-26T12:10:29Z",
-      "lat": -14.24,
-      "lon": -51.93,
-      "place": "Brazil",
-      "location_precision": "country-centroid",
-      "location_method": "headline-keyword",
-      "location_verified": false
     },
     {
       "title": "‘It is never the same work’: The field veterans behind the UN’s biggest emergency aid hub",
@@ -804,11 +1030,12 @@
     },
     {
       "title": "Al Jazeera network banned from operating in Pakistan",
-      "source": "BBC World",
+      "source": "BBC Asia",
       "description": "The broadcaster says the move, made in part because of its coverage of a militant attack, undermines press freedom.",
       "category": "Geopolitics",
-      "region": "Middle East",
+      "region": "Asia-Pacific",
       "regions": [
+        "Asia-Pacific",
         "Middle East"
       ],
       "kind": "news",
@@ -874,7 +1101,7 @@
     },
     {
       "title": "Japan's defence minister admits failures over soldier's death",
-      "source": "BBC World",
+      "source": "BBC Asia",
       "description": "The case of a young soldier allegedly beaten to death during a training session has shocked Japan.",
       "category": "Defence",
       "region": "Asia-Pacific",
@@ -916,17 +1143,6 @@
       "published": "2026-12-26T04:12:09Z"
     },
     {
-      "title": "Rescuers search for survivors after deadly Ecuador landslides",
-      "source": "BBC World",
-      "description": "At least 17 people have been killed in Esmeraldas province following landslides caused by torrential rain, the country's government says.",
-      "category": "Disasters",
-      "region": "all",
-      "regions": [],
-      "kind": "news",
-      "url": "https://www.bbc.co.uk/news/videos/cklyyvr00yvpo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-26T03:50:18Z"
-    },
-    {
       "title": "Cockroaches, memes and cricket: What got India talking in 2026",
       "source": "BBC World",
       "description": "Here are some of the memes, personalities and moments that defined the Indian internet this year.",
@@ -938,26 +1154,6 @@
       "kind": "news",
       "url": "https://www.bbc.co.uk/news/articles/c6x22n1gle1do?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-26T02:46:24Z"
-    },
-    {
-      "title": "Iran designates Australian navy as terrorist organisation in political retaliation",
-      "source": "The Guardian World",
-      "description": "Move is in response to Australia’s classification of the Islamic Revolutionary Guards Corps as a state sponsor of terrorism Get our breaking news email , free app or daily news podcast The Iranian government has declared the Royal Australian Navy a terrorist organisation in response to Australia’s classification of the Islamic Revolutionary Guards Corps as a state sponsor of terrorism. In a statement on Friday, Iran’s foreign minister said the move from Australia violated “the fundamental princi",
-      "category": "Geopolitics",
-      "region": "Middle East",
-      "regions": [
-        "Middle East",
-        "Asia-Pacific"
-      ],
-      "kind": "news",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/26/iran-designates-australian-navy-as-terrorist-organisation-in-political-retaliation-ntwnfb",
-      "published": "2026-12-26T02:14:08Z",
-      "lat": 32.43,
-      "lon": 53.69,
-      "place": "Iran",
-      "location_precision": "country-centroid",
-      "location_method": "headline-keyword",
-      "location_verified": false
     },
     {
       "title": "German voice actors who fear being dubbed out of existence by AI",
@@ -974,7 +1170,7 @@
     },
     {
       "title": "Love Is Blind South Africa fuels debate over paying bride prices",
-      "source": "BBC World",
+      "source": "BBC Africa",
       "description": "While some say it is part of tradition, others argue that paying lobola can leave women feeling owned.",
       "category": "Geopolitics",
       "region": "Africa",
@@ -1006,18 +1202,20 @@
     },
     {
       "title": "Bruce Willis' wife calls for US dementia registry",
-      "source": "BBC World",
+      "source": "BBC Americas",
       "description": "Emma Heming Willis says it would increase research into the condition that has taken her husband's ability to say his famous movie line.",
       "category": "Geopolitics",
-      "region": "all",
-      "regions": [],
+      "region": "Americas",
+      "regions": [
+        "Americas"
+      ],
       "kind": "news",
       "url": "https://www.bbc.co.uk/news/articles/cm4ggpd407ljo?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-25T21:01:04Z"
     },
     {
       "title": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
-      "source": "BBC World",
+      "source": "BBC Africa",
       "description": "Police say Mpisane, a fitness influencer and reality TV star, had been stabbed.",
       "category": "Geopolitics",
       "region": "Africa",
@@ -1042,19 +1240,8 @@
       "published": "2026-12-25T19:25:43Z"
     },
     {
-      "title": "Harry Potter fans and critics give their verdicts on new TV show",
-      "source": "BBC World",
-      "description": "After years of waiting, the first two episodes of the new Harry Potter TV show are finally here.",
-      "category": "Geopolitics",
-      "region": "all",
-      "regions": [],
-      "kind": "news",
-      "url": "https://www.bbc.co.uk/news/articles/c6dj1vp210eeo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-25T17:42:42Z"
-    },
-    {
       "title": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
-      "source": "BBC World",
+      "source": "BBC Europe",
       "description": "The pontiff spoke of the darkness of ongoing conflicts, as well as that experienced by the lonely and the homeless.",
       "category": "Geopolitics",
       "region": "Middle East",
@@ -1074,28 +1261,8 @@
       "location_verified": false
     },
     {
-      "title": "Christmas in Gaza: Wishes of peace and justice for all - UN News",
-      "source": "UN News Middle East (news index)",
-      "description": "Christmas in Gaza: Wishes of peace and justice for all UN News",
-      "category": "Humanitarian",
-      "region": "Middle East",
-      "regions": [
-        "Middle East"
-      ],
-      "kind": "news",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE0wLVFNTmdCZk5lVHB1RDNjc2w2c2xZY2lsLTBVdi1FT2VPWWx6VnFlOEJjNHFyTjZjdVRaXzVydlNhQ3piblZvNnNFc2I4LWFwODV4Q3hDcw?oc=5",
-      "published": "2026-12-25T15:50:12Z",
-      "lat": 31.5,
-      "lon": 34.47,
-      "place": "Gaza",
-      "location_precision": "city-reference",
-      "location_method": "headline-keyword",
-      "location_verified": false,
-      "collection_method": "Third-party news index; not direct UN RSS"
-    },
-    {
       "title": "China warns of global economic chaos over US chip law",
-      "source": "BBC World",
+      "source": "BBC Asia",
       "description": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
       "category": "Economics",
       "region": "Asia-Pacific",
@@ -1139,7 +1306,7 @@
     },
     {
       "title": "Christmas in Gaza: Wishes of peace and justice for all",
-      "source": "UN News",
+      "source": "UN News Middle East",
       "description": "At the Church of the Holy Family in the Old City of Gaza, Palestinians gathered to celebrate Christmas Eve mass on Thursday under difficult humanitarian conditions, carrying wishes for peace and for their children to be able to live in safety and security.",
       "category": "Humanitarian",
       "region": "Middle East",
@@ -1158,7 +1325,7 @@
     },
     {
       "title": "Yemen: Women forced into roadside births amid funding cuts",
-      "source": "UN News",
+      "source": "UN News Middle East",
       "description": "As fighting displaces hundreds of thousands and humanitarian access becomes increasingly restricted in Yemen, pregnant women are delivering babies without medical care while funding shortages threaten vital services for survivors of gender-based violence.",
       "category": "Humanitarian",
       "region": "Middle East",
@@ -1176,26 +1343,6 @@
       "location_verified": false
     },
     {
-      "title": "Yemen: Women forced into roadside births amid funding cuts - UN News",
-      "source": "UN News Middle East (news index)",
-      "description": "Yemen: Women forced into roadside births amid funding cuts UN News",
-      "category": "Humanitarian",
-      "region": "Middle East",
-      "regions": [
-        "Middle East"
-      ],
-      "kind": "news",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBkSGRtaWhQZ3Fwa2hhNHZmcE9pb3dnMVdpeW8zRmNKdUZmTm1fTjlkNUFZV252Wi1SS1F4aUItTzV1OTdwNTRVbmowMkEzRF81SjNLOEFGaw?oc=5",
-      "published": "2026-12-25T11:00:00Z",
-      "lat": 15.55,
-      "lon": 48.52,
-      "place": "Yemen",
-      "location_precision": "country-centroid",
-      "location_method": "headline-keyword",
-      "location_verified": false,
-      "collection_method": "Third-party news index; not direct UN RSS"
-    },
-    {
       "title": "No turkey and a dip in the hot tub - living off-grid over the festive season",
       "source": "BBC Business",
       "description": "Christmas Day for this family involves, pies, prawn rings and - weather permitting - tree lights.",
@@ -1209,8 +1356,19 @@
       "published": "2026-12-25T08:19:46Z"
     },
     {
+      "title": "Christmas shows 'our fears can be met with hope beyond measure'",
+      "source": "BBC Business",
+      "description": "Isle of Man bishop Tricia Hillas says a message of hope for the future is at the heart of Christmas.",
+      "category": "Economics",
+      "region": "all",
+      "regions": [],
+      "kind": "news",
+      "url": "https://www.bbc.co.uk/news/articles/cqn447klkwgdo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-25T07:52:16Z"
+    },
+    {
       "title": "Alarm at US building new Jerusalem embassy on Palestinian land",
-      "source": "The Guardian World",
+      "source": "The Guardian Middle East",
       "description": "Landowners’ families fear no change under Gadi Eisenkot after approval of 3,000 homes in occupied West Bank Israel has been engaged in the steady appropriation of land owned by Palestinians for decades as part of a pattern of annexation that goes back to 1948. There may be no greater illustration of the US’s endorsement of that policy than Washington now building its embassy in East Jerusalem on land that was taken from some of the city’s most prominent Palestinian families. Continue reading...",
       "category": "Geopolitics",
       "region": "Middle East",
@@ -1298,7 +1456,7 @@
     },
     {
       "title": "Best of 2026: ‘Lawrence is karma’: the gangster who became an icon of Modi’s India – podcast",
-      "source": "The Guardian Asia",
+      "source": "The Guardian Long Read",
       "description": "To celebrate the winter edition of the Long Read magazine, every Monday and Friday for the rest of December we’re publishing some of our favourite crime-themed audio long reads of 2026, or an archive story from the magazine. Each episode features an introduction from one of the long read editors. This week from April: Lawrence Bishnoi has been in high-security custody for more than a decade. During that time, he has been linked to multiple high-profile killings, both in India and as far afield a",
       "category": "Geopolitics",
       "region": "Asia-Pacific",
@@ -1308,17 +1466,6 @@
       "kind": "podcast",
       "url": "https://www.theguardian.com/news/audio/2026/dec/25/best-of-2026-lawrence-is-karma-the-gangster-who-became-an-icon-of-modis-india-podcast",
       "published": "2026-12-25T05:00:43Z"
-    },
-    {
-      "title": "As Bangladesh's ousted leader says she'll return any minute, people fear violence",
-      "source": "BBC World",
-      "description": "Sheikh Hasina insists she will return, in spite of being sentenced to death after she was found guilty of crimes against humanity.",
-      "category": "Geopolitics",
-      "region": "all",
-      "regions": [],
-      "kind": "news",
-      "url": "https://www.bbc.co.uk/news/articles/cqj33m7vg8exo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-25T00:22:28Z"
     },
     {
       "title": "The Nairobi roundabout home to 50 churches",
@@ -1352,11 +1499,13 @@
     },
     {
       "title": "Where's Santa? Trump answers kids' calls to Norad tracker",
-      "source": "BBC World",
+      "source": "BBC Americas",
       "description": "The Norad tradition began 71 years ago when a child accidentally called a military hotline after seeing a misprinted department store ad for Santa.",
       "category": "Defence",
-      "region": "all",
-      "regions": [],
+      "region": "Americas",
+      "regions": [
+        "Americas"
+      ],
       "kind": "news",
       "url": "https://www.bbc.co.uk/news/videos/cmd99ngq5yz0o?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-24T22:55:49Z"
@@ -1376,11 +1525,13 @@
     },
     {
       "title": "'The silence frightens us': Ceasefire brings uneasy Christmas calm for Ukrainians",
-      "source": "BBC World",
+      "source": "BBC Europe",
       "description": "A family tells the BBC's Paul Adams how the Christmas truce brings little reprieve for the war-weary city of Sumy.",
       "category": "Defence",
-      "region": "all",
-      "regions": [],
+      "region": "Europe",
+      "regions": [
+        "Europe"
+      ],
       "kind": "news",
       "url": "https://www.bbc.co.uk/news/videos/c37004k7zk2ro?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-24T19:53:56Z"
@@ -1403,48 +1554,6 @@
       "location_precision": "country-centroid",
       "location_method": "headline-keyword",
       "location_verified": false
-    },
-    {
-      "title": "Index on Censorship blocked by countries named on its ‘tyrant of the year’ list",
-      "source": "The Guardian Asia",
-      "description": "Non-profit’s chief executive says political youth movements in Serbia and Nepal may explain ‘unprecedented’ response Index on Censorship said it had been blocked in Vietnam and Turkey after publishing its “tyrant of the year” list and had faced threats that it had reported to UK police. The London-based organisation published its annual list this month. It featured Vietnam’s president, Tô Lâm, and Turkey’s justice minister, Akin Gürlek, alongside nine others including the UK Home Office. Continu",
-      "category": "Geopolitics",
-      "region": "Middle East",
-      "regions": [
-        "Middle East",
-        "Asia-Pacific"
-      ],
-      "kind": "news",
-      "url": "https://www.theguardian.com/world/2026/dec/24/index-on-censorship-blocked-turkey-vietnam-tyrant-of-the-year-list",
-      "published": "2026-12-24T18:00:30Z"
-    },
-    {
-      "title": "King review – Shah Rukh Khan as funny-charming as ever in glorious festive-season dadsploitation",
-      "source": "The Guardian Asia",
-      "description": "The Bollywood star returns after a three-year break – starring alongside his daughter Suhana as he plays a hitman seeking vengeance Shah Rukh Khan’s all-star Christmas action extravaganza runs to three hours 20 minutes, because the success of March’s four-hour Dhurandhar sequel shows that overriding your editors doesn’t preclude having a hit. Siddharth Anand’s film inhabits two timeframes at once. Fifteen years back, Khan’s Vijay was a globetrotting assassin with a bullet lodged in his head, bus",
-      "category": "Geopolitics",
-      "region": "Asia-Pacific",
-      "regions": [
-        "Asia-Pacific"
-      ],
-      "kind": "news",
-      "url": "https://www.theguardian.com/film/2026/dec/24/king-review-shah-rukh-khan-glorious-dadsploitation-suhana-khan",
-      "published": "2026-12-24T17:51:08Z"
-    },
-    {
-      "title": "UN rights chief ‘appalled’ by US plan to deport Somali refugees - UN News",
-      "source": "UN News Middle East (news index)",
-      "description": "UN rights chief ‘appalled’ by US plan to deport Somali refugees UN News",
-      "category": "Humanitarian",
-      "region": "Middle East",
-      "regions": [
-        "Middle East",
-        "Africa"
-      ],
-      "kind": "news",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1QeWY5VUp1a3VZMGEyXzZDQjFzTjBqV0VkdjNOUHNTOGV2a0JLblU1ZTFEcmQzaFBHMVo5UkJDZDVDX3FuekNmUkFYTFNvNnNfT3FqTUd0MA?oc=5",
-      "published": "2026-12-24T17:39:39Z",
-      "collection_method": "Third-party news index; not direct UN RSS"
     },
     {
       "title": "Belgium's king uses Christmas message to call for end to political crisis",
@@ -1751,20 +1860,6 @@
       "published": "2026-12-24T12:00:00Z"
     },
     {
-      "title": "UN urges ratification of cybercrime treaty as threat grows - UN News",
-      "source": "UN News Middle East (news index)",
-      "description": "UN urges ratification of cybercrime treaty as threat grows UN News",
-      "category": "Cyber",
-      "region": "Middle East",
-      "regions": [
-        "Middle East"
-      ],
-      "kind": "news",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9QbnJLVlFLNThfTDZ5bjV4M2NFcVloUGJPQ2tOLU1vUzZvc1lERTFzX3Z2NXhBVFF6LXVRMHJzUDhUWG9pWFZzbkdfMUJMOWl3UnIwMVBvaw?oc=5",
-      "published": "2026-12-24T10:51:01Z",
-      "collection_method": "Third-party news index; not direct UN RSS"
-    },
-    {
       "title": "Israeli military data shows it has held back vital aid to Gaza in breach of Trump plan",
       "source": "The Guardian Middle East",
       "description": "Humanitarian supplies reaching territory are far below agreed minimum thresholds Israel has been choking off aid to Gaza for months, its own military data shows, keeping shipments far below minimum thresholds agreed under Donald Trump’s plan for the territory. That 20-point agreement the US president brokered in October 2025 specifies Israel must allow a minimum of 600 trucks of aid and commercial goods into the territory each day, or an average 4,200 trucks a week. Continue reading...",
@@ -1907,17 +2002,6 @@
       "published": "2026-12-24T03:20:17Z"
     },
     {
-      "title": "Ousted Bangladesh PM Sheikh Hasina plans to return home on Saturday, her aide says",
-      "source": "The Guardian World",
-      "description": "Hasina was sentenced to death in absentia for crimes against humanity over a crackdown on protesters in 2024 Fugitive Bangladeshi former prime minister Sheikh Hasina will return home from exile on Saturday by crossing over the border from India by land, her political aide has said. Despite facing a death sentence, Hasina has “expressed her determination and outlined plans” for a “homecoming” via the Benapole-Petrapole land crossing, the aide, Abu Obaidha Arin, told AFP on Wednesday. Continue rea",
-      "category": "Geopolitics",
-      "region": "all",
-      "regions": [],
-      "kind": "news",
-      "url": "https://www.theguardian.com/world/2026/dec/24/ousted-bangladesh-pm-sheikh-hasina-to-return-home",
-      "published": "2026-12-24T02:00:38Z"
-    },
-    {
       "title": "The doctor taking on India's healthcare giants to save children",
       "source": "BBC Asia",
       "description": "An Indian paediatrician has become a public figure by taking on powerful pharmaceutical companies.",
@@ -1966,20 +2050,6 @@
       "kind": "news",
       "url": "https://www.theguardian.com/us-news/2026/dec/23/judge-blocks-somali-refugee-deportations-trump",
       "published": "2026-12-23T20:55:41Z"
-    },
-    {
-      "title": "UN General Assembly appoints Catherine Pollard as Caretaker Secretary-General - UN News",
-      "source": "UN News Middle East (news index)",
-      "description": "UN General Assembly appoints Catherine Pollard as Caretaker Secretary-General UN News",
-      "category": "Humanitarian",
-      "region": "Middle East",
-      "regions": [
-        "Middle East"
-      ],
-      "kind": "news",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9jZ3E0NVhGR3dZT2VjeGtqZXJHcUxfYmpFMDFZODVXcWhqOTR3dEhGTm83SzRWaEJsUFdOYnRyZllpclJTNzNSOWs0NDZXM3hCNUZGc0VLWQ?oc=5",
-      "published": "2026-12-23T20:38:04Z",
-      "collection_method": "Third-party news index; not direct UN RSS"
     },
     {
       "title": "Ex-Syrian military police chief sentenced to death over Saydnaya prison torture",
@@ -2131,20 +2201,6 @@
       "published": "2026-12-23T15:14:00Z"
     },
     {
-      "title": "UN chief: ‘Choose peace’ as millions face war this holiday season - UN News",
-      "source": "UN News Middle East (news index)",
-      "description": "UN chief: ‘Choose peace’ as millions face war this holiday season UN News",
-      "category": "Humanitarian",
-      "region": "Middle East",
-      "regions": [
-        "Middle East"
-      ],
-      "kind": "news",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE82LW80S2dSdm5GaXctTVZxaDR1T1VCSE0wNXBCUTVYTWdLLUhPenpCbVk0cU85RG9BOFBUeUxPWHgzeXVrRWRQek9EdVFUcHN6ZVpjNndsQQ?oc=5",
-      "published": "2026-12-23T15:09:05Z",
-      "collection_method": "Third-party news index; not direct UN RSS"
-    },
-    {
       "title": "Oil price falls after Trump says no immediate plans for strikes on Iran",
       "source": "The Guardian Middle East",
       "description": "Brent crude slips about 3% to $91.01 a barrel, bringing five-day run of rising prices to end The price of oil has fallen after Donald Trump said there were no “immediate” plans for US military action against Iran, and there are forecasts of a further slide in 2027. The price of Brent crude slipped by about 3% on Wednesday to $91.01 a barrel, ending a five-day run of rising prices that had lifted it from $83.10 a week ago. Continue reading...",
@@ -2216,26 +2272,6 @@
       "published": "2026-12-23T13:44:37Z"
     },
     {
-      "title": "Iran: Repression intensifies a year after protest crackdown - UN News",
-      "source": "UN News Middle East (news index)",
-      "description": "Iran: Repression intensifies a year after protest crackdown UN News",
-      "category": "Humanitarian",
-      "region": "Middle East",
-      "regions": [
-        "Middle East"
-      ],
-      "kind": "news",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1vcVR5MFMwTTJJeDR6VHhaU0g3NEk2U2RLRWl2ZHlVMWlZTUhOaGM0S2hSNG5oWkZveW9uT2dHQTlJRlhWZ25sMDY4NGhmU2hoSC0yRjh2Zw?oc=5",
-      "published": "2026-12-23T12:49:35Z",
-      "lat": 32.43,
-      "lon": 53.69,
-      "place": "Iran",
-      "location_precision": "country-centroid",
-      "location_method": "headline-keyword",
-      "location_verified": false,
-      "collection_method": "Third-party news index; not direct UN RSS"
-    },
-    {
       "title": "From cheese bread to Mackeson punch, the festive traditions that make hearts and tastebuds sing",
       "source": "The Guardian Africa",
       "description": "Our writers and colleagues pick the food fixations of the season that bring nostalgia, comfort, and decadent bingeing • Don’t get The Long Wave delivered to your inbox? Sign up here It’s one of our favourite times of the year here at the Long Wave, because we get to speak to colleagues about their festive rituals across the diaspora. It has become our own seasonal tradition. This year, something close to my heart: the idiosyncratic food fixations that rekindle nostalgia, comfort and, let’s be ho",
@@ -2273,25 +2309,23 @@
       "published": "2026-12-23T12:36:17Z"
     },
     {
-      "title": "Sudan: 380,000 people now displaced by the escalation amid ‘colossal’ needs - UN News",
-      "source": "UN News Middle East (news index)",
-      "description": "Sudan: 380,000 people now displaced by the escalation amid ‘colossal’ needs UN News",
+      "title": "Iran: Repression intensifies a year after protest crackdown",
+      "source": "UN News Middle East",
+      "description": "Nearly a year after Iran’s brutal crackdown on nationwide protests over economic hardship, a UN Independent International Fact-Finding Mission warned on Wednesday that the violent repression has continued and intensified.",
       "category": "Humanitarian",
       "region": "Middle East",
       "regions": [
-        "Middle East",
-        "Africa"
+        "Middle East"
       ],
       "kind": "news",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5zVi1XTnI0STU2V2FIaUtRWG43LTBGdzZWelF3S1NkN1Jwbi1DelJYOWdTNXlRQi1jY21qOG1KR0FMbWMxd0VBNmdzZlBNTTdsY3ktRWdoNA?oc=5",
-      "published": "2026-12-23T12:29:38Z",
-      "lat": 12.86,
-      "lon": 30.22,
-      "place": "Sudan",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169062",
+      "published": "2026-12-23T12:00:00Z",
+      "lat": 32.43,
+      "lon": 53.69,
+      "place": "Iran",
       "location_precision": "country-centroid",
       "location_method": "headline-keyword",
-      "location_verified": false,
-      "collection_method": "Third-party news index; not direct UN RSS"
+      "location_verified": false
     },
     {
       "title": "World News in Brief: Deadly attacks in Ukraine, civilians killed in Afghanistan airstrike, Haiti appeal, record West Bank settler attacks",
@@ -2339,25 +2373,6 @@
       "place": "New York",
       "location_precision": "city-reference",
       "location_method": "description-lead-keyword",
-      "location_verified": false
-    },
-    {
-      "title": "Iran: Repression intensifies a year after protest crackdown",
-      "source": "UN News",
-      "description": "Nearly a year after Iran’s brutal crackdown on nationwide protests over economic hardship, a UN Independent International Fact-Finding Mission warned on Wednesday that the violent repression has continued and intensified.",
-      "category": "Humanitarian",
-      "region": "Middle East",
-      "regions": [
-        "Middle East"
-      ],
-      "kind": "news",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169062",
-      "published": "2026-12-23T12:00:00Z",
-      "lat": 32.43,
-      "lon": 53.69,
-      "place": "Iran",
-      "location_precision": "country-centroid",
-      "location_method": "headline-keyword",
       "location_verified": false
     },
     {
@@ -2423,21 +2438,6 @@
       "kind": "news",
       "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-23T10:54:54Z"
-    },
-    {
-      "title": "WHO congratulates Kenya on ending Ebola, but upholds need for vigilance - UN News",
-      "source": "UN News Middle East (news index)",
-      "description": "WHO congratulates Kenya on ending Ebola, but upholds need for vigilance UN News",
-      "category": "Humanitarian",
-      "region": "Middle East",
-      "regions": [
-        "Middle East",
-        "Africa"
-      ],
-      "kind": "news",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBzeDJaQ2pTdmlPcHM2MzVlNDNyb2dlYzE1TkJ4VU9Tb2doc1Q5S2NuYTdhMnpWcEhuSno2VEw3TkRldEw2X2RSS1VOeUd5WHBPOHBNbVczQQ?oc=5",
-      "published": "2026-12-23T10:43:21Z",
-      "collection_method": "Third-party news index; not direct UN RSS"
     },
     {
       "title": "Burnham urged to act after jailed Hong Kong media tycoon reportedly taken to hospital",
@@ -2635,7 +2635,7 @@
     },
     {
       "title": "US homeland security orders Somali refugees to leave country or be deported",
-      "source": "The Guardian World",
+      "source": "The Guardian Africa",
       "description": "Department, led by Markwayne Mullin, said Somali nationals had until 15 February to leave The Department of Homeland Security has ordered Somali refugees to leave the country by 15 February, or face deportation. Markwayne Mullin, homeland security secretary, said in a social media post on Tuesday: “Somali nationals ​with refugee status have until February 15th to self-deport, collect $3,000 and a free flight home, or face immediate deportation and ​removal.” Continue reading...",
       "category": "Humanitarian",
       "region": "Africa",
@@ -2701,27 +2701,6 @@
       "published": "2026-12-22T22:30:00Z"
     },
     {
-      "title": "World News in Brief: UN aid reaches 95 million people in 2026,Yemen displacement could double, DR Congo Ebola response disrupted - UN News",
-      "source": "UN News Middle East (news index)",
-      "description": "World News in Brief: UN aid reaches 95 million people in 2026,Yemen displacement could double, DR Congo Ebola response disrupted UN News",
-      "category": "Humanitarian",
-      "region": "Middle East",
-      "regions": [
-        "Middle East",
-        "Africa"
-      ],
-      "kind": "news",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE01RXl6aVY3cXVpbVFfNE9rZWVFejFid3pvOURvYV8xUllaRkZPY2NmdFZUMnlJeW1fZ3MxVWYza3A0Sm0tUUpLYkRjd1BQYzdlQ0xPTnZwZw?oc=5",
-      "published": "2026-12-22T20:59:27Z",
-      "lat": 15.55,
-      "lon": 48.52,
-      "place": "Yemen",
-      "location_precision": "country-centroid",
-      "location_method": "headline-keyword",
-      "location_verified": false,
-      "collection_method": "Third-party news index; not direct UN RSS"
-    },
-    {
       "title": "What we know about Ukraine's new ballistic missile",
       "source": "BBC Europe",
       "description": "President Zelensky claims a ballistic missile developed in the country hit a Russian target successfully for the first time.",
@@ -2739,20 +2718,6 @@
       "location_precision": "country-centroid",
       "location_method": "headline-keyword",
       "location_verified": false
-    },
-    {
-      "title": "Catherine Pollard: A career behind the scenes at the United Nations - UN News",
-      "source": "UN News Middle East (news index)",
-      "description": "Catherine Pollard: A career behind the scenes at the United Nations UN News",
-      "category": "Humanitarian",
-      "region": "Middle East",
-      "regions": [
-        "Middle East"
-      ],
-      "kind": "news",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1qcTVwckZBNUZnMlE4WnVCanRqTnFYT19PdUZ0YmRrbDRQemhJQnFNUnRYYXZhWGhJaUt3cEtaenZrVmVSRTdLaENSdHFpQTBYUlhoUjd4WQ?oc=5",
-      "published": "2026-12-22T18:57:38Z",
-      "collection_method": "Third-party news index; not direct UN RSS"
     },
     {
       "title": "Source of Mers virus cases in China remains unexplained",
@@ -2836,27 +2801,6 @@
       "location_verified": false
     },
     {
-      "title": "Childhood goes underground in Ukraine as fifth Christmas of full-scale war nears - UN News",
-      "source": "UN News Middle East (news index)",
-      "description": "Childhood goes underground in Ukraine as fifth Christmas of full-scale war nears UN News",
-      "category": "Humanitarian",
-      "region": "Middle East",
-      "regions": [
-        "Middle East",
-        "Europe"
-      ],
-      "kind": "news",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBwbFdBM1JkS1BKREFpR1g0TTVXVmIzbE1CUUl3MlJtX3YtaVhCOXpXdUYxVkdyV0dZUDZMLU5LQWpvaGxHWmNFbWh5ZUVkRlRQQWQ5MmVSQQ?oc=5",
-      "published": "2026-12-22T17:08:38Z",
-      "lat": 48.38,
-      "lon": 31.17,
-      "place": "Ukraine",
-      "location_precision": "country-centroid",
-      "location_method": "headline-keyword",
-      "location_verified": false,
-      "collection_method": "Third-party news index; not direct UN RSS"
-    },
-    {
       "title": "Spain's Supreme Court upholds Luis Rubiales conviction over World Cup kiss",
       "source": "BBC Europe",
       "description": "Rubiales was convicted for kissing captain Jenni Hermoso without her consent after the 2023 World Cup final.",
@@ -2898,26 +2842,6 @@
       "location_precision": "country-centroid",
       "location_method": "headline-keyword",
       "location_verified": false
-    },
-    {
-      "title": "Worsening conditions in Gaza, West Bank require $4.6 billion in aid: UN - UN News",
-      "source": "UN News Middle East (news index)",
-      "description": "Worsening conditions in Gaza, West Bank require $4.6 billion in aid: UN UN News",
-      "category": "Humanitarian",
-      "region": "Middle East",
-      "regions": [
-        "Middle East"
-      ],
-      "kind": "news",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5BaGNNTmQ4VjVsdG02RERYeWxMdE45Yzdzc0YwZTNLTUJkWVE3eXg0SHM4NmVRN2NMQm52QWZ0eFlFNC01RmNLdGk0ekJ1V0hkYjJ6VkNiUQ?oc=5",
-      "published": "2026-12-22T14:31:19Z",
-      "lat": 31.5,
-      "lon": 34.47,
-      "place": "Gaza",
-      "location_precision": "city-reference",
-      "location_method": "headline-keyword",
-      "location_verified": false,
-      "collection_method": "Third-party news index; not direct UN RSS"
     },
     {
       "title": "Tehran vows ‘painful revenge’ after US strike kills three Iranians inside Iraq",
@@ -3001,6 +2925,25 @@
       "published": "2026-12-22T12:00:04Z"
     },
     {
+      "title": "Worsening conditions in Gaza, West Bank require $4.6 billion in aid: UN",
+      "source": "UN News Middle East",
+      "description": "Conditions are worsening and needs climbing sharply in war-ravaged Gaza and the West Bank, Ramiz Alakbarov, acting UN Special Coordinator for the Middle East Peace Process, warned on Tuesday in Geneva at the launch a 2027 humanitarian needs and response plan.",
+      "category": "Humanitarian",
+      "region": "Middle East",
+      "regions": [
+        "Middle East"
+      ],
+      "kind": "news",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169046",
+      "published": "2026-12-22T12:00:00Z",
+      "lat": 31.5,
+      "lon": 34.47,
+      "place": "Gaza",
+      "location_precision": "city-reference",
+      "location_method": "headline-keyword",
+      "location_verified": false
+    },
+    {
       "title": "UN80: What’s changed, what’s next and why UN reform matters",
       "source": "UN News",
       "description": "As the UN80 Initiative reaches the end of its initial phase, Under-Secretary-General for Policy Guy Ryder reflects on efforts to make the UN more efficient, improve cooperation across the system and lay the groundwork for future reform.",
@@ -3062,25 +3005,6 @@
       "location_verified": false
     },
     {
-      "title": "Worsening conditions in Gaza, West Bank require $4.6 billion in aid: UN",
-      "source": "UN News",
-      "description": "Conditions are worsening and needs climbing sharply in war-ravaged Gaza and the West Bank, Ramiz Alakbarov, acting UN Special Coordinator for the Middle East Peace Process, warned on Tuesday in Geneva at the launch a 2027 humanitarian needs and response plan.",
-      "category": "Humanitarian",
-      "region": "Middle East",
-      "regions": [
-        "Middle East"
-      ],
-      "kind": "news",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169046",
-      "published": "2026-12-22T12:00:00Z",
-      "lat": 31.5,
-      "lon": 34.47,
-      "place": "Gaza",
-      "location_precision": "city-reference",
-      "location_method": "headline-keyword",
-      "location_verified": false
-    },
-    {
       "title": "As super El Niño peaks, impact will last through 2027",
       "source": "UN News",
       "description": "As 2026 comes to an end, the super El Niño phenomenon is approaching its peak before gradually weakening, the World Meteorological Organization (WMO) announced on Tuesday.",
@@ -3101,20 +3025,6 @@
       "kind": "news",
       "url": "https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-22T11:56:42Z"
-    },
-    {
-      "title": "As super El Niño peaks, impact will last through 2027 - UN News",
-      "source": "UN News Middle East (news index)",
-      "description": "As super El Niño peaks, impact will last through 2027 UN News",
-      "category": "Humanitarian",
-      "region": "Middle East",
-      "regions": [
-        "Middle East"
-      ],
-      "kind": "news",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE8xNm1jdjI5eVRHbUlyM0NLeFQwcWtJdjBKaW52RFFaMWRDWGlyT3ZueFBQT2FJUzZVTDNMRXRyZFFsM1F6OExXdERVM1BYaEE3LTU4Y3l0QQ?oc=5",
-      "published": "2026-12-22T11:23:29Z",
-      "collection_method": "Third-party news index; not direct UN RSS"
     },
     {
       "title": "Man fined €150 for early alarm clock in Austria",
@@ -3174,20 +3084,6 @@
       "published": "2026-12-22T09:00:03Z"
     },
     {
-      "title": "Deal to unify Libya after 15 years of east-west division falters over incendiary report",
-      "source": "The Guardian Middle East",
-      "description": "Man proposed by US to become president allegedly linked to destabilisation plot against western Libya this summer A deal to end to 15 years of military and political divisions between east and west Libya has been put in jeopardy by an internal military report claiming the man proposed by the US to become president of a united Libya was linked to a plot in August to destabilise the country’s west and assassinate some of its key leaders. The report, seen by the Guardian, names those involved in th",
-      "category": "Defence",
-      "region": "Middle East",
-      "regions": [
-        "Middle East",
-        "Africa"
-      ],
-      "kind": "news",
-      "url": "https://www.theguardian.com/world/2026/dec/22/deal-unify-libya-after-15-years-east-west-division-falters-incendiary-report",
-      "published": "2026-12-22T08:00:03Z"
-    },
-    {
       "title": "Inside the fight to stop Ebola spreading in DR Congo",
       "source": "BBC Africa",
       "description": "Dr Geraldine O'Hara, who specialises in infectious diseases has been helping tackle the outbreak of the virus.",
@@ -3223,25 +3119,6 @@
       "kind": "news",
       "url": "https://www.theguardian.com/world/2026/dec/22/sweden-highest-rate-post-brexit-residency-rejections-eu-data",
       "published": "2026-12-22T07:00:56Z"
-    },
-    {
-      "title": "Human rights experts urge Oman to call off deportation of Guantánamo Yemenis",
-      "source": "The Guardian Middle East",
-      "description": "UN panel says moving the 11 men to Yemen despite the dire security conditions would put their lives at grave risk A UN panel of human rights experts has called on Oman to halt the proposed deportation of 11 former Guantánamo prisoners to Yemen, saying it would put their lives at “grave risk”. The 11 Yemeni men have been living in Oman for two years after they were transferred there from the Guantánamo Bay prison camp by the US in the last days of the Biden administration in January 2025. Continu",
-      "category": "Geopolitics",
-      "region": "Middle East",
-      "regions": [
-        "Middle East"
-      ],
-      "kind": "news",
-      "url": "https://www.theguardian.com/world/2026/dec/22/human-rights-experts-oman-deportation-guantanamo-yemenis",
-      "published": "2026-12-22T06:00:55Z",
-      "lat": 15.55,
-      "lon": 48.52,
-      "place": "Yemen",
-      "location_precision": "country-centroid",
-      "location_method": "description-lead-keyword",
-      "location_verified": false
     },
     {
       "title": "'They want to traumatise a generation': Iranians tell of escalating torture and executions",
@@ -3387,9 +3264,9 @@
     },
     {
       "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
-      "source": "BBC Business",
+      "source": "BBC Technology",
       "description": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.",
-      "category": "Economics",
+      "category": "Cyber",
       "region": "all",
       "regions": [],
       "kind": "news",
@@ -3429,41 +3306,6 @@
       "published": "2026-12-21T22:13:31Z"
     },
     {
-      "title": "World News in Brief: Deadly attacks on Zaporizhzhia, drone strikes in Darfur, concern over MERS deaths in China - UN News",
-      "source": "UN News Middle East (news index)",
-      "description": "World News in Brief: Deadly attacks on Zaporizhzhia, drone strikes in Darfur, concern over MERS deaths in China UN News",
-      "category": "Defence",
-      "region": "Middle East",
-      "regions": [
-        "Middle East",
-        "Asia-Pacific"
-      ],
-      "kind": "news",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBJS2xFQUotWC02XzY3cVdtcW90WGNLRlhWaHg0NHhLbk1icWc3TVV4azQ1YjdSaXlJeGl3Rk9Bdk1McUJzYWJ5Tld1ZHIyekJaUWJZODZ4bw?oc=5",
-      "published": "2026-12-21T21:46:17Z",
-      "lat": 35.86,
-      "lon": 104.2,
-      "place": "China",
-      "location_precision": "country-centroid",
-      "location_method": "headline-keyword",
-      "location_verified": false,
-      "collection_method": "Third-party news index; not direct UN RSS"
-    },
-    {
-      "title": "Security Council recommends Catherine Pollard as Caretaker UN Secretary-General - UN News",
-      "source": "UN News Middle East (news index)",
-      "description": "Security Council recommends Catherine Pollard as Caretaker UN Secretary-General UN News",
-      "category": "Humanitarian",
-      "region": "Middle East",
-      "regions": [
-        "Middle East"
-      ],
-      "kind": "news",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5YMEUtS1oxNU9CNDM0YVczN2g3V00zNFdWYm9kTUQ5bmRZM1l0YzBkZmk5d3BxZVg3VnFlVTVZT3Zlc2pfVEtoMUcwZ05mNFRmQXVFZGVqNA?oc=5",
-      "published": "2026-12-21T21:14:19Z",
-      "collection_method": "Third-party news index; not direct UN RSS"
-    },
-    {
       "title": "Microsoft boss calls out 'ever-increasing tax' created by new AI models",
       "source": "BBC Business",
       "description": "Satya Nadella criticised major AI-focused companies for creating more cyber problems than they fix.",
@@ -3473,26 +3315,6 @@
       "kind": "news",
       "url": "https://www.bbc.co.uk/news/articles/cwm22n3r0575o?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-21T20:46:23Z"
-    },
-    {
-      "title": "‘Real’ risk of security vacuum as UN peacekeepers prepare to leave Lebanon - UN News",
-      "source": "UN News Middle East (news index)",
-      "description": "‘Real’ risk of security vacuum as UN peacekeepers prepare to leave Lebanon UN News",
-      "category": "Humanitarian",
-      "region": "Middle East",
-      "regions": [
-        "Middle East"
-      ],
-      "kind": "news",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE44Ykp3blB5VVItU2RDdDIyY01WdTRBcHA1TFQtNGs3MllNV3lEejY3YzFlMEl5RmdkcHd4OUJpZzBkVW5wTGVVc0RQREtyd3h0MHQwV2FNYw?oc=5",
-      "published": "2026-12-21T19:24:03Z",
-      "lat": 33.85,
-      "lon": 35.86,
-      "place": "Lebanon",
-      "location_precision": "country-centroid",
-      "location_method": "headline-keyword",
-      "location_verified": false,
-      "collection_method": "Third-party news index; not direct UN RSS"
     },
     {
       "title": "Ukrainians in 'tormented city' see life upended by Russian strikes",
@@ -3571,27 +3393,6 @@
       "location_verified": false
     },
     {
-      "title": "Famine projected in three areas of South Sudan by March - UN News",
-      "source": "UN News Middle East (news index)",
-      "description": "Famine projected in three areas of South Sudan by March UN News",
-      "category": "Humanitarian",
-      "region": "Middle East",
-      "regions": [
-        "Middle East",
-        "Africa"
-      ],
-      "kind": "news",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE52M0g0UzZTTGo3TEZkeUYxdnFZaGNnNDI2M2RoVURhb25vN2VmRTVoY2NLRmJFWU9acnVwQ1EtOVFmYkstTEl2QThmT0t4ZEFlSTRBRlJnOA?oc=5",
-      "published": "2026-12-21T17:15:39Z",
-      "lat": 12.86,
-      "lon": 30.22,
-      "place": "Sudan",
-      "location_precision": "country-centroid",
-      "location_method": "headline-keyword",
-      "location_verified": false,
-      "collection_method": "Third-party news index; not direct UN RSS"
-    },
-    {
       "title": "King of Egyptian pop Mohamed Mounir dies aged 72",
       "source": "The Guardian Africa",
       "description": "Singer’s hits had a mix of Nubian melodies and rhythms influenced by pop, jazz, reggae and other genres The Egyptian singer Mohamed Mounir, whose distinctive voice and fusion of Nubian melodies with contemporary music made him one of the Arab world’s most influential performers, died on Monday aged 72. In a statement announcing his death, Egypt’s culture ministry described Mounir as a unique artist whose music had resonated across generations. Continue reading...",
@@ -3622,27 +3423,6 @@
       "location_precision": "country-centroid",
       "location_method": "headline-keyword",
       "location_verified": false
-    },
-    {
-      "title": "Security Council LIVE: Drones, displacement and a widening war in Sudan - UN News",
-      "source": "UN News Middle East (news index)",
-      "description": "Security Council LIVE: Drones, displacement and a widening war in Sudan UN News",
-      "category": "Humanitarian",
-      "region": "Middle East",
-      "regions": [
-        "Middle East",
-        "Africa"
-      ],
-      "kind": "news",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE43Vk1WNk1vR3kxV1ZfV2JNWVpKU3RGcmJ4bUwxamVjX1FXc0V0UDhST3hINFY5aG5nS0tzUm1zdXdFdl9HQVMteUxDM0dlYXRFR3dTaEo1cw?oc=5",
-      "published": "2026-12-21T14:39:18Z",
-      "lat": 12.86,
-      "lon": 30.22,
-      "place": "Sudan",
-      "location_precision": "country-centroid",
-      "location_method": "headline-keyword",
-      "location_verified": false,
-      "collection_method": "Third-party news index; not direct UN RSS"
     },
     {
       "title": "Hormuz ship attacks reach new weekly record",
@@ -3796,17 +3576,6 @@
       "published": "2026-12-21T11:35:03Z"
     },
     {
-      "title": "South East Water shareholders exploring possible sale",
-      "source": "BBC Business",
-      "description": "South East Water says shareholders are exploring options and \"discussions are at an early stage\".",
-      "category": "Economics",
-      "region": "all",
-      "regions": [],
-      "kind": "news",
-      "url": "https://www.bbc.co.uk/news/articles/c5j99l1rz8zmo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-21T10:50:14Z"
-    },
-    {
       "title": "Dogs, donkeys, denim: How William and Harry's Christmas cards compare with Europe's royals",
       "source": "BBC Europe",
       "description": "There are friendship bracelets, pets and Scandi noir vibes among this year's collection of royal Christmas cards.",
@@ -3871,25 +3640,6 @@
       "kind": "news",
       "url": "https://www.theguardian.com/membership/2026/dec/21/big-tech-fines-political-falls-and-fixing-mega-methane-leaks-how-guardian-reporting-helped-shape-2026",
       "published": "2026-12-21T06:00:29Z"
-    },
-    {
-      "title": "China confirms first Mers virus cases since 2015, including one death",
-      "source": "The Guardian Asia",
-      "description": "Virus infected three people over 50 with underlying medical conditions in Urumqi, the WHO says China has confirmed three cases of Middle East respiratory syndrome coronavirus (Mers-CoV) infection, including one death, the World Health Organization said. The cases – confirmed in Urumqi, the capital of China’s arid north-western Xinjiang region – were the first reported in China since 2015, the WHO said. Continue reading...",
-      "category": "Geopolitics",
-      "region": "Asia-Pacific",
-      "regions": [
-        "Asia-Pacific"
-      ],
-      "kind": "news",
-      "url": "https://www.theguardian.com/world/2026/dec/21/china-confirms-mers-virus-cases-one-death",
-      "published": "2026-12-21T05:58:56Z",
-      "lat": 35.86,
-      "lon": 104.2,
-      "place": "China",
-      "location_precision": "country-centroid",
-      "location_method": "headline-keyword",
-      "location_verified": false
     },
     {
       "title": "Watch: A look back at Frankie Valli's life and biggest hits",
@@ -3977,21 +3727,6 @@
       "published": "2026-12-21T04:50:40Z"
     },
     {
-      "title": "‘We need peace to stop Ebola’: WHO chief warns of violence in DR Congo - UN News",
-      "source": "UN News Middle East (news index)",
-      "description": "‘We need peace to stop Ebola’: WHO chief warns of violence in DR Congo UN News",
-      "category": "Humanitarian",
-      "region": "Middle East",
-      "regions": [
-        "Middle East",
-        "Africa"
-      ],
-      "kind": "news",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE0yREQ5a3hjMUtRRER6MTN0OXVBLXZxbXByTHlhY0JUQm0xRkdma3BfcDFhMjVSUVlWRkNmLXZwVFJzejVlRkkyVmFvdG0yMXlVak43b21CVQ?oc=5",
-      "published": "2026-12-21T03:25:10Z",
-      "collection_method": "Third-party news index; not direct UN RSS"
-    },
-    {
       "title": "Many at Stanford want to know why a student charged with rape returned to class",
       "source": "BBC Americas",
       "description": "It comes after a case at another elite US university, Cornell, went viral and reignited a nationwide conversation about campus sexual assault.",
@@ -4033,25 +3768,6 @@
       "lat": 30.38,
       "lon": 69.35,
       "place": "Pakistan",
-      "location_precision": "country-centroid",
-      "location_method": "description-lead-keyword",
-      "location_verified": false
-    },
-    {
-      "title": "'Dunesday' helps smash US box office record with $465m weekend",
-      "source": "BBC Business",
-      "description": "Avengers: Doomsday and Dune: Part Three joins forces to drive a massive weekend in the US and Canada cinema ticket sales, despite the Disney movie's poor reviews.",
-      "category": "Economics",
-      "region": "Americas",
-      "regions": [
-        "Americas"
-      ],
-      "kind": "news",
-      "url": "https://www.bbc.co.uk/news/articles/cr3eejvq1z2jo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-20T20:05:13Z",
-      "lat": 56.13,
-      "lon": -106.35,
-      "place": "Canada",
       "location_precision": "country-centroid",
       "location_method": "description-lead-keyword",
       "location_verified": false
@@ -4189,17 +3905,6 @@
       "published": "2026-12-19T13:00:38Z"
     },
     {
-      "title": "Deepfakes: When proving the truth becomes harder than creating a lie",
-      "source": "UN News",
-      "description": "A schoolgirl in a sexually explicit photograph she never took. Parents watching a video of a kidnapping that never happened. A foreign minister apparently speaking words he never uttered. Welcome to the world of deepfakes, where even the evidence of our own eyes and ears can no longer be taken for granted.",
-      "category": "Humanitarian",
-      "region": "all",
-      "regions": [],
-      "kind": "news",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169022",
-      "published": "2026-12-19T12:00:00Z"
-    },
-    {
       "title": "British man deported from Sweden ended up sleeping rough in UK",
       "source": "The Guardian Europe",
       "description": "Charles lived in Sweden for nearly a decade before he was forcibly separated from his wife and home A 65-year-old British man ended up sleeping rough in the UK after being deported from Sweden and forcibly separated from his wife and his home. Although born in Britain, Charles, an only child with no children himself, does not have family in the UK and had no home to go to when he was expelled from Sweden, where he had lived for almost 10 years. Continue reading...",
@@ -4318,7 +4023,7 @@
     },
     {
       "title": "Newborn dies from extreme cold as storms batter displacement sites in Gaza",
-      "source": "UN News",
+      "source": "UN News Middle East",
       "description": "The UN aid coordination office (OCHA) on Friday reported the death of an 11-day-old baby, who passed away from exposure to extreme cold in Gaza on 10 December – the second such child death so far this winter.",
       "category": "Humanitarian",
       "region": "Middle East",
@@ -4332,6 +4037,25 @@
       "lon": 34.47,
       "place": "Gaza",
       "location_precision": "city-reference",
+      "location_method": "headline-keyword",
+      "location_verified": false
+    },
+    {
+      "title": "Lebanon warns of ‘vacuum we must avoid’ as UN peacekeepers prepare to leave",
+      "source": "UN News Middle East",
+      "description": "UN peacekeepers will be allowed to keep clearing explosives and supporting the Lebanese Navy as they leave southern Lebanon over the coming year, after the Security Council voted on Friday to shape the final phase of a mission that began in 1978.",
+      "category": "Humanitarian",
+      "region": "Middle East",
+      "regions": [
+        "Middle East"
+      ],
+      "kind": "news",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169034",
+      "published": "2026-12-18T12:00:00Z",
+      "lat": 33.85,
+      "lon": 35.86,
+      "place": "Lebanon",
+      "location_precision": "country-centroid",
       "location_method": "headline-keyword",
       "location_verified": false
     },
@@ -4404,26 +4128,6 @@
       "kind": "news",
       "url": "https://www.bbc.co.uk/news/articles/c65y1nn50jdgo?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-18T00:17:57Z"
-    },
-    {
-      "title": "Egypt to train new police force in Gaza after deal with Trump’s Board of Peace",
-      "source": "The Guardian Africa",
-      "description": "The new civilian police force is a step towards security arrangements to replace Hamas rule in the territory Donald Trump’s Board of Peace and a US-backed Palestinian administration have signed an agreement with ⁠Egypt to train a new ⁠civilian police force ​for Gaza, the board said on Thursday, a step toward establishing security arrangements to replace Hamas rule of the war-ravaged territory. The US-backed National Committee for the Administration of Gaza (NCAG), established ⁠to take over the t",
-      "category": "Geopolitics",
-      "region": "Middle East",
-      "regions": [
-        "Middle East",
-        "Africa"
-      ],
-      "kind": "news",
-      "url": "https://www.theguardian.com/world/2026/dec/17/gaza-police-egypt-trump",
-      "published": "2026-12-17T21:58:47Z",
-      "lat": 31.5,
-      "lon": 34.47,
-      "place": "Gaza",
-      "location_precision": "city-reference",
-      "location_method": "headline-keyword",
-      "location_verified": false
     },
     {
       "title": "'An astonishing moment' - Congress overrides Trump's veto on Epstein files bill",
@@ -4507,6 +4211,44 @@
       "published": "2026-12-17T12:00:38Z"
     },
     {
+      "title": "Security Council LIVE: From Golan to Gaza, Middle East remains on edge",
+      "source": "UN News Middle East",
+      "description": "A day after an Israeli strike killed four UN peacekeepers and injured 11 others in the Golan, the Security Council met on Thursday to discuss the UN force that has watched over the Israel-Syria ceasefire since 1974, patrolling a designated buffer zone. Members will then turn to Israel’s occupation of Palestinian territory as families in Gaza shelter in flooded tents and settler violence continues in the West Bank.",
+      "category": "Humanitarian",
+      "region": "Middle East",
+      "regions": [
+        "Middle East"
+      ],
+      "kind": "news",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169019",
+      "published": "2026-12-17T12:00:00Z",
+      "lat": 31.5,
+      "lon": 34.47,
+      "place": "Gaza",
+      "location_precision": "city-reference",
+      "location_method": "headline-keyword",
+      "location_verified": false
+    },
+    {
+      "title": "UN rights chief warns of humanitarian catastrophe in besieged Taiz",
+      "source": "UN News Middle East",
+      "description": "Civilians living under siege in Yemen’s Taiz City are on the brink of a humanitarian catastrophe, with one million people effectively trapped in a war zone, UN human rights chief Volker Türk warned on Thursday.",
+      "category": "Humanitarian",
+      "region": "Middle East",
+      "regions": [
+        "Middle East"
+      ],
+      "kind": "news",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169020",
+      "published": "2026-12-17T12:00:00Z",
+      "lat": 15.55,
+      "lon": 48.52,
+      "place": "Yemen",
+      "location_precision": "country-centroid",
+      "location_method": "description-lead-keyword",
+      "location_verified": false
+    },
+    {
       "title": "Museveni’s son calls for repeal of Uganda’s draconian anti-gay laws",
       "source": "The Guardian Global Development",
       "description": "Gen Muhoozi Kainerugaba says Jesus told him to remove legislation but critics say it reflects presidential ambitions Uganda’s army chief and potential presidential candidate has surprised critics and supporters alike by calling for the repeal of the country’s controversial anti-gay laws . Gen Muhoozi Kainerugaba, the 52-year-old son of Uganda’s autocratic president, Yoweri Museveni, made the comments in a series of posts on his official X account this week, describing the Anti-Homosexuality Act ",
@@ -4516,26 +4258,6 @@
       "kind": "news",
       "url": "https://www.theguardian.com/global-development/2026/dec/17/musevenis-son-calls-for-repeal-of-ugandas-draconian-anti-gay-laws",
       "published": "2026-12-17T09:45:09Z"
-    },
-    {
-      "title": "Security Council LIVE: From Golan to Gaza, Middle East remains on edge - UN News",
-      "source": "UN News Middle East (news index)",
-      "description": "Security Council LIVE: From Golan to Gaza, Middle East remains on edge UN News",
-      "category": "Humanitarian",
-      "region": "Middle East",
-      "regions": [
-        "Middle East"
-      ],
-      "kind": "news",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE4zdW9IeERFcnJIQkdObGh2NkcxcGkxUUVhMHVpRThxTEtwcTdYdWUyM3M0NnFFUDJBTjRYczhmaWhSY3hGTm5UYnc4aHlFOU5XeXdBdE1nMA?oc=5",
-      "published": "2026-12-17T08:00:00Z",
-      "lat": 31.5,
-      "lon": 34.47,
-      "place": "Gaza",
-      "location_precision": "city-reference",
-      "location_method": "headline-keyword",
-      "location_verified": false,
-      "collection_method": "Third-party news index; not direct UN RSS"
     },
     {
       "title": "Thailand says goodbye to Queen Sirikit – in pictures",
@@ -4642,6 +4364,19 @@
       "location_verified": false
     },
     {
+      "title": "Four Nepalese peacekeepers killed after Israeli military strikes UN position in the Golan",
+      "source": "UN News Middle East",
+      "description": "Four Nepalese peacekeepers were killed early on Wednesday when their position in the Golan – a demilitarised zone along the Israel-Syria border – was struck by fire from the Israel Defence Forces.",
+      "category": "Defence",
+      "region": "Middle East",
+      "regions": [
+        "Middle East"
+      ],
+      "kind": "news",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169017",
+      "published": "2026-12-16T12:00:00Z"
+    },
+    {
       "title": "Tuna sourced from fishery accused of forced labour should have ecolabel suspended, say campaigners",
       "source": "The Guardian Environment",
       "description": "Unions and rights groups call on the UK’s Marine Stewardship Council to act, saying ‘a blue tick must never hide human rights abuses’ A UK-based “blue tick” seafood sustainability label is under pressure from unions, migrant workers and rights groups to suspend a large tuna fishery from its certification assessment , after widespread allegations of forced labour onboard its distant water vessels. The Trans-Pacific tuna longline fishery supplies tuna to StarKist, a leading US canned tuna brand, a",
@@ -4682,25 +4417,6 @@
       "place": "Sudan",
       "location_precision": "country-centroid",
       "location_method": "description-lead-keyword",
-      "location_verified": false
-    },
-    {
-      "title": "Clashes erupt in Beirut amid Hezbollah crackdown threat",
-      "source": "BBC Middle East",
-      "description": "As the government in Lebanon vows to disarm Hezbollah, the militia and political party has been mobilising its supporters, sparking street protests in the capital, Beirut.",
-      "category": "Geopolitics",
-      "region": "Middle East",
-      "regions": [
-        "Middle East"
-      ],
-      "kind": "news",
-      "url": "https://www.bbc.co.uk/news/videos/cwkgr51gxm90o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-16T06:13:18Z",
-      "lat": 33.89,
-      "lon": 35.5,
-      "place": "Beirut",
-      "location_precision": "city-reference",
-      "location_method": "headline-keyword",
       "location_verified": false
     },
     {
@@ -4836,6 +4552,25 @@
       "published": "2026-12-14T16:25:43Z"
     },
     {
+      "title": "Syria finds two more suspected chemical bombs, watchdog tells Security Council",
+      "source": "UN News Middle East",
+      "description": "Syrian authorities have found two more large chemical bombs of the type used in the deadly 2017 sarin attack on Khan Shaykhun, the head of the global chemical weapons watchdog told the UN Security Council on Monday, hailing the work as “successful multilateralism in action”.",
+      "category": "Humanitarian",
+      "region": "Middle East",
+      "regions": [
+        "Middle East"
+      ],
+      "kind": "news",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169002",
+      "published": "2026-12-14T12:00:00Z",
+      "lat": 34.8,
+      "lon": 38.99,
+      "place": "Syria",
+      "location_precision": "country-centroid",
+      "location_method": "headline-keyword",
+      "location_verified": false
+    },
+    {
       "title": "The rest is chat: how we became obsessed with watching people talk – podcast",
       "source": "The Guardian Long Read",
       "description": "Why have our media diets become so dominated by videos of people with microphones sitting in armchairs explaining things to each other? By William Davies. Read by Aaron Neil Read the text version here The crime issue of the Long Read magazine is out now. Click here to order Support the Guardian today: theguardian.com/longreadpod Archive: The News Agents (26 Nov 2026, 8 Dec 2026); The Romesh Ranganathan Show (7 Dec 2026); Table Manners Podcast (8 Dec 2026) Continue reading...",
@@ -4871,6 +4606,25 @@
       "kind": "news",
       "url": "https://www.bbc.co.uk/news/articles/cw80820g2ppko?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-13T00:03:30Z"
+    },
+    {
+      "title": "Bringing war-torn Gaza’s historic Firas Market back to life",
+      "source": "UN News Middle East",
+      "description": "Palestinians of all ages are eagerly anticipating the re-opening of Gaza City’s historic Firas Market, which turned into a waste and debris dump during the devastating two-year-long Hamas-Israel war.",
+      "category": "Economics",
+      "region": "Middle East",
+      "regions": [
+        "Middle East"
+      ],
+      "kind": "news",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168987",
+      "published": "2026-12-12T12:00:00Z",
+      "lat": 31.5,
+      "lon": 34.47,
+      "place": "Gaza",
+      "location_precision": "city-reference",
+      "location_method": "headline-keyword",
+      "location_verified": false
     },
     {
       "title": "Tech Now",
@@ -4934,6 +4688,25 @@
       "kind": "news",
       "url": "https://www.bbc.co.uk/sport/football/articles/ck05322ln8jro?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-11T13:44:45Z"
+    },
+    {
+      "title": "Security Council LIVE: Syria’s fragile progress",
+      "source": "UN News Middle East",
+      "description": "Syria continues to grapple with peace, humanitarian needs and a fragile security landscape two years after the fall of the Bashar Al-Assad regime following more than a decade of war. The Security Council heard the latest updates from top UN officials on Friday afternoon.",
+      "category": "Humanitarian",
+      "region": "Middle East",
+      "regions": [
+        "Middle East"
+      ],
+      "kind": "news",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168990",
+      "published": "2026-12-11T12:00:00Z",
+      "lat": 34.8,
+      "lon": 38.99,
+      "place": "Syria",
+      "location_precision": "country-centroid",
+      "location_method": "headline-keyword",
+      "location_verified": false
     },
     {
       "title": "‘The numbers are very stark’: This primary school is the heart of a Welsh village. Can it be saved? – podcast",
@@ -5161,6 +4934,19 @@
       "location_verified": false
     },
     {
+      "title": "Nearly 4 million Syrians return home two years after political transition",
+      "source": "UN News Middle East",
+      "description": "Nearly four million Syrian refugees and internally displaced people have returned home in the two years since the political transition in the country, the UN refugee agency (UNHCR) said on Tuesday, calling for sustained international support as humanitarian funding falls short.",
+      "category": "Humanitarian",
+      "region": "Middle East",
+      "regions": [
+        "Middle East"
+      ],
+      "kind": "news",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168961",
+      "published": "2026-12-08T12:00:00Z"
+    },
+    {
       "title": "Two years after Assad, optimism gives way to realism in Syria",
       "source": "BBC Middle East",
       "description": "It may be more stable and secure, but many Syrians say life is now harder than it was under the Assads.",
@@ -5189,6 +4975,63 @@
       "kind": "research",
       "url": "https://www.theguardian.com/news/2026/dec/08/what-are-onlyfans-creators-really-selling",
       "published": "2026-12-08T05:00:50Z"
+    },
+    {
+      "title": "Security Council LIVE: Updates on Iran’s nuclear programme",
+      "source": "UN News Middle East",
+      "description": "The Security Council heard a briefing on Iran on Monday with the latest updates on monitoring and verifying Tehran’s nuclear programme.",
+      "category": "Humanitarian",
+      "region": "Middle East",
+      "regions": [
+        "Middle East"
+      ],
+      "kind": "news",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168949",
+      "published": "2026-12-07T12:00:00Z",
+      "lat": 32.43,
+      "lon": 53.69,
+      "place": "Iran",
+      "location_precision": "country-centroid",
+      "location_method": "headline-keyword",
+      "location_verified": false
+    },
+    {
+      "title": "General Assembly reaffirms support for UNRWA and warns against dismantling agency",
+      "source": "UN News Middle East",
+      "description": "The UN General Assembly on Monday adopted a resolution reaffirming its support for the UN agency for Palestine refugees (UNRWA), demanding that Israel lift restrictions on its operations and urging Member States to address its critical funding crisis.",
+      "category": "Humanitarian",
+      "region": "Middle East",
+      "regions": [
+        "Middle East"
+      ],
+      "kind": "news",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168950",
+      "published": "2026-12-07T12:00:00Z",
+      "lat": 31.05,
+      "lon": 34.85,
+      "place": "Israel",
+      "location_precision": "country-centroid",
+      "location_method": "description-lead-keyword",
+      "location_verified": false
+    },
+    {
+      "title": "Lebanon: Two years after conflict, return is not recovery for displaced families",
+      "source": "UN News Middle East",
+      "description": "Despite the massive destruction of war all around them, schoolchildren in the southern Lebanon village of Zawtar al-Gharbiyeh are eager to catch up on all the lessons they have missed, because of the Hezbollah-Israel conflict.",
+      "category": "Humanitarian",
+      "region": "Middle East",
+      "regions": [
+        "Middle East"
+      ],
+      "kind": "news",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168946",
+      "published": "2026-12-07T12:00:00Z",
+      "lat": 33.85,
+      "lon": 35.86,
+      "place": "Lebanon",
+      "location_precision": "country-centroid",
+      "location_method": "headline-keyword",
+      "location_verified": false
     },
     {
       "title": "Death threats, disinformation and denial: the global attack on sex education",
@@ -5247,6 +5090,44 @@
       "kind": "news",
       "url": "https://www.theguardian.com/global-development/2026/dec/04/caribbean-trinidad-and-tobago-us-cuba-embargo",
       "published": "2026-12-04T12:00:53Z"
+    },
+    {
+      "title": "Gaza: Suspected meningitis cases quadruple",
+      "source": "UN News Middle East",
+      "description": "More than 570 suspected cases of meningitis have been reported in war-torn Gaza since mid-October, the World Health Organization (WHO) said on Friday, highlighting a worsening humanitarian situation as temperatures plummet.",
+      "category": "Humanitarian",
+      "region": "Middle East",
+      "regions": [
+        "Middle East"
+      ],
+      "kind": "news",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168934",
+      "published": "2026-12-04T12:00:00Z",
+      "lat": 31.5,
+      "lon": 34.47,
+      "place": "Gaza",
+      "location_precision": "city-reference",
+      "location_method": "headline-keyword",
+      "location_verified": false
+    },
+    {
+      "title": "Born amid the floods of Gaza: UN calls for removal of aid barriers",
+      "source": "UN News Middle East",
+      "description": "In a camp for displaced Palestinians just west of war-ravaged Gaza City, Nour Khalifa holds her baby, born just a day earlier, surrounded by rainwater that has flooded her tent where she and her children are staying.",
+      "category": "Humanitarian",
+      "region": "Middle East",
+      "regions": [
+        "Middle East"
+      ],
+      "kind": "news",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168930",
+      "published": "2026-12-04T12:00:00Z",
+      "lat": 31.5,
+      "lon": 34.47,
+      "place": "Gaza",
+      "location_precision": "city-reference",
+      "location_method": "headline-keyword",
+      "location_verified": false
     },
     {
       "title": "‘Deeply emotional’ day as Naga lay their repatriated ancestors’ remains to rest",
@@ -5350,6 +5231,25 @@
       "published": "2026-12-03T16:26:47Z"
     },
     {
+      "title": "Gaza floods claim child’s life as UN raises alarm over killing of Palestinian grandfather in West Bank",
+      "source": "UN News Middle East",
+      "description": "A five-year-old boy reportedly drowned in floodwater in Gaza as winter storms worsen living conditions in Gaza, while Palestinian civilians continue to be targeted in the West Bank, with reports of a grandfather being shot dead in front of his family by Israeli soldiers on Saturday.",
+      "category": "Disasters",
+      "region": "Middle East",
+      "regions": [
+        "Middle East"
+      ],
+      "kind": "news",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168928",
+      "published": "2026-12-03T12:00:00Z",
+      "lat": 31.5,
+      "lon": 34.47,
+      "place": "Gaza",
+      "location_precision": "city-reference",
+      "location_method": "headline-keyword",
+      "location_verified": false
+    },
+    {
       "title": "'It used to be against my morals': The young defence entrepreneurs",
       "source": "BBC Business",
       "description": "The war in Ukraine has sparked a global growth in young people forming defence sector start-ups.",
@@ -5409,6 +5309,25 @@
       "location_verified": false
     },
     {
+      "title": "Security Council LIVE: Yemen’s renewed war drives record hunger and mass displacement",
+      "source": "UN News Middle East",
+      "description": "The relative calm that followed Yemen’s 2022 truce has collapsed. Renewed fighting, economic freefall and shrinking aid budgets are pushing needs ever higher. The Security Council is in session to discuss the faltering peace effort and a humanitarian crisis that aid agencies warn is getting worse by the week. Follow below for live coverage.",
+      "category": "Humanitarian",
+      "region": "Middle East",
+      "regions": [
+        "Middle East"
+      ],
+      "kind": "news",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168917",
+      "published": "2026-12-02T12:00:00Z",
+      "lat": 15.55,
+      "lon": 48.52,
+      "place": "Yemen",
+      "location_precision": "country-centroid",
+      "location_method": "headline-keyword",
+      "location_verified": false
+    },
+    {
       "title": "Trapped, duped, coerced: the 50m people living in modern slavery",
       "source": "The Guardian Global Development",
       "description": "A century on from a League of Nations promise to abolish slavery in all its forms, forced labour, debt bondage and forced marriage are among the practices ensuring one in every 160 people still suffers When the League of Nations adopted the slavery convention in September 1926, it vowed to “bring about, progressively and as soon as possible, the complete abolition of slavery in all its forms”. One hundred years later, the global community has yet to keep its promise. There are an estimated 50 mi",
@@ -5464,6 +5383,44 @@
       "published": "2026-12-01T12:08:26Z"
     },
     {
+      "title": "Search for Syria’s 250,000 missing crucial for peace and stability",
+      "source": "UN News Middle East",
+      "description": "Around 250,000 people are still missing in Syria and determining what happened to them is critical for the country’s progress.",
+      "category": "Humanitarian",
+      "region": "Middle East",
+      "regions": [
+        "Middle East"
+      ],
+      "kind": "news",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168908",
+      "published": "2026-12-01T12:00:00Z",
+      "lat": 34.8,
+      "lon": 38.99,
+      "place": "Syria",
+      "location_precision": "country-centroid",
+      "location_method": "headline-keyword",
+      "location_verified": false
+    },
+    {
+      "title": "Lebanon: UN's Türk urges accountability for Israel ‘crimes against humanity’",
+      "source": "UN News Middle East",
+      "description": "UN human rights chief Volker Türk issued an urgent call to Israel on Tuesday to allow displaced Lebanese to return to their homes in the country’s shattered south, alleging that their forced displacement and many other grave abuses likely amounted to crimes against humanity.",
+      "category": "Humanitarian",
+      "region": "Middle East",
+      "regions": [
+        "Middle East"
+      ],
+      "kind": "news",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168906",
+      "published": "2026-12-01T12:00:00Z",
+      "lat": 31.05,
+      "lon": 34.85,
+      "place": "Israel",
+      "location_precision": "country-centroid",
+      "location_method": "description-lead-keyword",
+      "location_verified": false
+    },
+    {
       "title": "The retired Israeli generals protecting Palestinians from West Bank settler attacks",
       "source": "BBC Middle East",
       "description": "They are trying to prevent attacks on Palestinians harvesting olives after a surge in settler violence this year.",
@@ -5486,6 +5443,25 @@
       "kind": "research",
       "url": "https://www.theguardian.com/news/2026/dec/01/the-rest-is-chat-how-we-became-obsessed-with-watching-people-talk",
       "published": "2026-12-01T05:00:14Z"
+    },
+    {
+      "title": "Yemen: WFP scales up emergency aid as conflict fuels hunger and displacement",
+      "source": "UN News Middle East",
+      "description": "The UN World Food Programme (WFP) is ramping up emergency food and nutrition assistance in three governorates in southern Yemen as escalating conflict drives up hunger and displacement, it said on Monday.",
+      "category": "Humanitarian",
+      "region": "Middle East",
+      "regions": [
+        "Middle East"
+      ],
+      "kind": "news",
+      "url": "https://news.un.org/feed/view/en/story/2026/11/1168898",
+      "published": "2026-11-30T12:00:00Z",
+      "lat": 15.55,
+      "lon": 48.52,
+      "place": "Yemen",
+      "location_precision": "country-centroid",
+      "location_method": "headline-keyword",
+      "location_verified": false
     },
     {
       "title": "‘We can’t be at the bottom indefinitely’: Can Britain’s most maligned service station be turned around? – podcast",
@@ -5512,6 +5488,25 @@
       "kind": "news",
       "url": "https://www.bbc.co.uk/news/articles/ckregv25130do?at_medium=RSS&at_campaign=rss",
       "published": "2026-11-30T00:20:52Z"
+    },
+    {
+      "title": "UN relief chief ‘outraged’ by killing of two MSF workers in Gaza clinic strike",
+      "source": "UN News Middle East",
+      "description": "UN Secretary-General António Guterres has expressed his shock and sadness following the killing of two Médecins Sans Frontières (MSF) staff members in an Israeli strike on one of the medical charity’s clinics in Gaza City on Friday.",
+      "category": "Humanitarian",
+      "region": "Middle East",
+      "regions": [
+        "Middle East"
+      ],
+      "kind": "news",
+      "url": "https://news.un.org/feed/view/en/story/2026/11/1168896",
+      "published": "2026-11-29T12:00:00Z",
+      "lat": 31.5,
+      "lon": 34.47,
+      "place": "Gaza",
+      "location_precision": "city-reference",
+      "location_method": "headline-keyword",
+      "location_verified": false
     },
     {
       "title": "How making documentaries is changing the lives of Nigeria’s teenage brides",
@@ -5655,6 +5650,63 @@
       "published": "2026-11-25T20:00:34Z"
     },
     {
+      "title": "Türk warns of widening risk of atrocity crimes against Palestinians",
+      "source": "UN News Middle East",
+      "description": "UN human rights chief Volker Türk on Wednesday warned of a widening risk of further atrocity crimes by Israel against Palestinians, saying violence in the occupied West Bank in recent months has heightened existential fears.",
+      "category": "Humanitarian",
+      "region": "Middle East",
+      "regions": [
+        "Middle East"
+      ],
+      "kind": "news",
+      "url": "https://news.un.org/feed/view/en/story/2026/11/1168879",
+      "published": "2026-11-25T12:00:00Z",
+      "lat": 31.05,
+      "lon": 34.85,
+      "place": "Israel",
+      "location_precision": "country-centroid",
+      "location_method": "description-lead-keyword",
+      "location_verified": false
+    },
+    {
+      "title": "Gaza’s widows raise their families alone: ‘We do our duties twice over, but where are our rights?’",
+      "source": "UN News Middle East",
+      "description": "For women in Gaza who lost their husbands in the war, providing for a family no longer means just putting food on the table. Now it also means finding shelter, hauling water and keeping children in school – all from a tent.",
+      "category": "Humanitarian",
+      "region": "Middle East",
+      "regions": [
+        "Middle East"
+      ],
+      "kind": "news",
+      "url": "https://news.un.org/feed/view/en/story/2026/11/1168875",
+      "published": "2026-11-25T12:00:00Z",
+      "lat": 31.5,
+      "lon": 34.47,
+      "place": "Gaza",
+      "location_precision": "city-reference",
+      "location_method": "headline-keyword",
+      "location_verified": false
+    },
+    {
+      "title": "Yemen war: Emergency aid chief calls for access to war-hit communities",
+      "source": "UN News Middle East",
+      "description": "The UN’s top aid official, Tom Fletcher, arrived in Yemen on Wednesday warning that the war there is preventing families from accessing the food and medicine they need to survive, particularly those in Taiz City.",
+      "category": "Humanitarian",
+      "region": "Middle East",
+      "regions": [
+        "Middle East"
+      ],
+      "kind": "news",
+      "url": "https://news.un.org/feed/view/en/story/2026/11/1168872",
+      "published": "2026-11-25T12:00:00Z",
+      "lat": 15.55,
+      "lon": 48.52,
+      "place": "Yemen",
+      "location_precision": "country-centroid",
+      "location_method": "headline-keyword",
+      "location_verified": false
+    },
+    {
       "title": "‘The only free thing is a bed’: hospital patients forced to pay as Malawi runs out of medicines",
       "source": "The Guardian Global Development",
       "description": "Poor rural families forced to find basic medical supplies as scarcity of foreign exchange paralyses healthcare provision Two days into her stay at Salima district hospital, Maureen Msukwa is still waiting for a painkiller that the hospital pharmacy cannot provide. In the shade of the acacia trees outside the brick maternity block, dozens of relatives sit on woven mats among plastic buckets, cooking pots and basins of laundry. Inside, Msukwa, 25, a pregnant mother from Kasache village in central ",
@@ -5680,6 +5732,25 @@
       "published": "2026-11-25T11:00:00Z"
     },
     {
+      "title": "Gaza war has undone 77 years of human development, UN warns",
+      "source": "UN News Middle East",
+      "description": "The UN deputy chief urged renewed international support for a two-State solution to the Israel-Palestine conflict on Monday, warning that Palestinians continue to face violence, displacement and dire living conditions despite the October 2025 ceasefire in Gaza.",
+      "category": "Humanitarian",
+      "region": "Middle East",
+      "regions": [
+        "Middle East"
+      ],
+      "kind": "news",
+      "url": "https://news.un.org/feed/view/en/story/2026/11/1168862",
+      "published": "2026-11-23T12:00:00Z",
+      "lat": 31.5,
+      "lon": 34.47,
+      "place": "Gaza",
+      "location_precision": "city-reference",
+      "location_method": "headline-keyword",
+      "location_verified": false
+    },
+    {
       "title": "Ukraine shares video of strikes on Russian ships off Libya",
       "source": "BBC Africa",
       "description": "President Zelensky said a Russia warship was sunk, with a Russian cargo ship also hit.",
@@ -5695,6 +5766,25 @@
       "lat": 48.38,
       "lon": 31.17,
       "place": "Ukraine",
+      "location_precision": "country-centroid",
+      "location_method": "headline-keyword",
+      "location_verified": false
+    },
+    {
+      "title": "‘We escaped with only our lives’: Fighting to give birth in war-torn Yemen",
+      "source": "UN News Middle East",
+      "description": "When fighting suddenly escalated around Taiz, in southwestern Yemen two months ago, midwife Anisa Fadhl had no time to pack a bag before she fled, leaving behind her home and her clinic. Both were later looted and destroyed.",
+      "category": "Humanitarian",
+      "region": "Middle East",
+      "regions": [
+        "Middle East"
+      ],
+      "kind": "news",
+      "url": "https://news.un.org/feed/view/en/story/2026/11/1168851",
+      "published": "2026-11-21T12:00:00Z",
+      "lat": 15.55,
+      "lon": 48.52,
+      "place": "Yemen",
       "location_precision": "country-centroid",
       "location_method": "headline-keyword",
       "location_verified": false
@@ -5756,6 +5846,25 @@
       "place": "Mexico",
       "location_precision": "country-centroid",
       "location_method": "description-lead-keyword",
+      "location_verified": false
+    },
+    {
+      "title": "West Bank: Record settler attacks mar olive harvest as UN urges Israel to protect farmers",
+      "source": "UN News Middle East",
+      "description": "Israeli settlers have carried out more than 400 attacks causing casualties or property damage during this year’s olive harvest in the occupied West Bank – more than in any previous season, UN agencies and humanitarian NGOs said on Friday.",
+      "category": "Humanitarian",
+      "region": "Middle East",
+      "regions": [
+        "Middle East"
+      ],
+      "kind": "news",
+      "url": "https://news.un.org/feed/view/en/story/2026/11/1168849",
+      "published": "2026-11-20T12:00:00Z",
+      "lat": 31.05,
+      "lon": 34.85,
+      "place": "Israel",
+      "location_precision": "country-centroid",
+      "location_method": "headline-keyword",
       "location_verified": false
     },
     {
@@ -7323,26 +7432,6 @@
       "location_verified": false
     },
     {
-      "title": "From Lebanon to the Strait of Hormuz, a Middle East hanging on fragile peace talks - UN News",
-      "source": "UN News Middle East (news index)",
-      "description": "From Lebanon to the Strait of Hormuz, a Middle East hanging on fragile peace talks UN News",
-      "category": "Humanitarian",
-      "region": "Middle East",
-      "regions": [
-        "Middle East"
-      ],
-      "kind": "news",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE50Z2ZiRG5jVjlvYVlvR09rWndiQy1FcnIyd19qRFpyeTR4VzlOTnZLRGtYeFRYVkNlaExuSWFrTDNUY19WWmVadXBMX1Z1RzRXcGpyQWxTRQ?oc=5",
-      "published": "2026-06-25T07:00:00Z",
-      "lat": 33.85,
-      "lon": 35.86,
-      "place": "Lebanon",
-      "location_precision": "country-centroid",
-      "location_method": "headline-keyword",
-      "location_verified": false,
-      "collection_method": "Third-party news index; not direct UN RSS"
-    },
-    {
       "title": "Women in Power, With Linda Robinson",
       "source": "CFR The President Inbox",
       "description": "This episode unpacks the unique challenges faced by women leaders, their contributions to democracy, and the critical lessons they offer in the fight against authoritarianism. Enter the CFR book giveaway by July 8, 2026, for the chance to win one of ten free copies of Women in Power by Linda Robinson. You can read the terms and conditions of the offer here . Host: James M. Lindsay , Mary and David Boies Distinguished Senior Fellow in U.S. Foreign Policy, CFR Guest: Linda Robinson , Senior Fellow",
@@ -8185,20 +8274,6 @@
       "location_verified": false
     },
     {
-      "title": "Guterres warns of ‘wider war’ as Middle East conflict enters second month - UN News",
-      "source": "UN News Middle East (news index)",
-      "description": "Guterres warns of ‘wider war’ as Middle East conflict enters second month UN News",
-      "category": "Humanitarian",
-      "region": "Middle East",
-      "regions": [
-        "Middle East"
-      ],
-      "kind": "news",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9OYkE2SHdOVEJBd1Fmc2luZ2MzWFVHTWxVTlVKcXVXMVMtX2JCY0NNdTFSMWF2Sk1yUm41NDZqLWl5RHVoWGJRLTRxRGN5R01lckZIV0tiUQ?oc=5",
-      "published": "2026-04-02T07:00:00Z",
-      "collection_method": "Third-party news index; not direct UN RSS"
-    },
-    {
       "title": "Gulf States Under Fire, With Mina Al-Oraibi",
       "source": "CFR The President Inbox",
       "description": "This episode unpacks how the war with Iran will affect the future of the Gulf countries’ security and economic prosperity. Host: James M. Lindsay , Mary and David Boies Distinguished Senior Fellow in U.S. Foreign Policy, CFR Guest: Mina Al-Oraibi , Editor-in-Chief, The National We Discuss: Whether Gulf states supported or opposed the war with Iran and their role in the intensive diplomatic efforts to avoid conflict before it began. How Iran’s retaliation expanded the war into the Gulf, targeting",
@@ -8218,20 +8293,6 @@
       "location_precision": "country-centroid",
       "location_method": "description-lead-keyword",
       "location_verified": false
-    },
-    {
-      "title": "Middle East war: UN’s Türk decries ‘severe restrictions’ on free speech - UN News",
-      "source": "UN News Middle East (news index)",
-      "description": "Middle East war: UN’s Türk decries ‘severe restrictions’ on free speech UN News",
-      "category": "Humanitarian",
-      "region": "Middle East",
-      "regions": [
-        "Middle East"
-      ],
-      "kind": "news",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE54NWQ4NmNDR1lZY1o5ZmFkdU04RXExWjFRSkJiQXpXcFhGYkV6NGhqczd2dW00Tk9JRHVMWnpNSjh1NFR5ZHQwRW4xR29UeUl4UXN6Wm9WUQ?oc=5",
-      "published": "2026-04-01T07:00:00Z",
-      "collection_method": "Third-party news index; not direct UN RSS"
     },
     {
       "title": "From Bad to Disastrous: Will Trump Escalate in Iran?",
@@ -8275,20 +8336,6 @@
       "location_verified": false
     },
     {
-      "title": "MIDDLE EAST LIVE 25 March: All eyes on Strait of Hormuz; war is ‘out of control’, UN chief warns - UN News",
-      "source": "UN News Middle East (news index)",
-      "description": "MIDDLE EAST LIVE 25 March: All eyes on Strait of Hormuz; war is ‘out of control’, UN chief warns UN News",
-      "category": "Humanitarian",
-      "region": "Middle East",
-      "regions": [
-        "Middle East"
-      ],
-      "kind": "news",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9iY216eWFVa0QyRG53ajZGNDUxOXppbHJRb3prem4wUGNObHZnSGozemNNVkVkY0Q5RHRFY3dGTk11VGc0ZnlTZlFNVkFLR3lXaThJNFBtNA?oc=5",
-      "published": "2026-03-25T07:00:00Z",
-      "collection_method": "Third-party news index; not direct UN RSS"
-    },
-    {
       "title": "Is Cuba Next?",
       "source": "Crisis Group Hold Your Fire",
       "description": "In this episode of Hold Your Fire! , Richard Atwood speaks with Crisis Group’s Latin America director, Renata Segura and senior policy director, Ivan Briscoe, about what the Trump administration is trying to achieve in Cuba and recent developments in Venezuela. They discuss Washington’s pressure campaign on Cuba, the effects of the U.S. oil blockade, popular frustration on the island and the inner workings of the Cuban regime and the reported talks between Washington and figures within the Cuban",
@@ -8321,20 +8368,6 @@
       "location_precision": "country-centroid",
       "location_method": "headline-keyword",
       "location_verified": false
-    },
-    {
-      "title": "MIDDLE EAST LIVE 17 March: Crisis impact ripples across region - UN News",
-      "source": "UN News Middle East (news index)",
-      "description": "MIDDLE EAST LIVE 17 March: Crisis impact ripples across region UN News",
-      "category": "Humanitarian",
-      "region": "Middle East",
-      "regions": [
-        "Middle East"
-      ],
-      "kind": "news",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5PdVUtcENScFJFaDdGZGdHaEZ0aktKU20tN1lsSXdCSWZBVmFIS2VmTDlhS0RTYm82NXJiR3Exb0F4WkNld2JfV1BWTTBLMGVhdG5zTEhBWQ?oc=5",
-      "published": "2026-03-17T07:00:00Z",
-      "collection_method": "Third-party news index; not direct UN RSS"
     },
     {
       "title": "Escalation or off-Ramp in the Gulf? And What Hope for a Ceasefire in Lebanon?",
@@ -8416,20 +8449,6 @@
       "location_precision": "country-centroid",
       "location_method": "headline-keyword",
       "location_verified": false
-    },
-    {
-      "title": "MIDDLE EAST LIVE 3 March: Escalating conflict between US, Israel and Iran - UN News",
-      "source": "UN News Middle East (news index)",
-      "description": "MIDDLE EAST LIVE 3 March: Escalating conflict between US, Israel and Iran UN News",
-      "category": "Humanitarian",
-      "region": "Middle East",
-      "regions": [
-        "Middle East"
-      ],
-      "kind": "news",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9BUWRyTHk3QWlEem5RMHFOYVJMNE5PdlhiQ3dJN3pKSGd0ekVDZjVPbkZvalRPRWRDcUNaWTVEOHRsVk5XeDZNZEpNZUFqX2M0UEhoVWV2UQ?oc=5",
-      "published": "2026-03-03T08:00:00Z",
-      "collection_method": "Third-party news index; not direct UN RSS"
     },
     {
       "title": "Special Episode: Regime Change or Regional War? U.S. and Israel Kill Iran’s Supreme Leader",
@@ -8996,54 +9015,6 @@
       "published": "2025-04-09T21:30:00Z"
     },
     {
-      "title": "Middle East crisis spirals amid mounting civilian deaths, aid blockade - UN News",
-      "source": "UN News Middle East (news index)",
-      "description": "Middle East crisis spirals amid mounting civilian deaths, aid blockade UN News",
-      "category": "Humanitarian",
-      "region": "Middle East",
-      "regions": [
-        "Middle East"
-      ],
-      "kind": "news",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1jejYySVJ4RHJRYW01a0NMZ0J5VWh4NHhSdzNiWjNGVkZPS0xvNGJzcVZ2aUFYRk9mN0ZLdDBwUUg4ZGM3bF9KWkZDa1lDMWpoLTBpUmZQSQ?oc=5",
-      "published": "2025-03-21T07:00:00Z",
-      "collection_method": "Third-party news index; not direct UN RSS"
-    },
-    {
-      "title": "Forging Peace in Syria: Great opportunities, grave risks - UN News",
-      "source": "UN News Middle East (news index)",
-      "description": "Forging Peace in Syria: Great opportunities, grave risks UN News",
-      "category": "Humanitarian",
-      "region": "Middle East",
-      "regions": [
-        "Middle East"
-      ],
-      "kind": "news",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE0yTFI1b016UWFNRXJPYThXSHlaUXBfQnJVQzE3Rk43clZkLXNHbG14VGJrTFNyYjMtVTdzTW9SZGFycnBiaTZVQ2VKOEhacGxkVWI1clRGZw?oc=5",
-      "published": "2024-12-10T08:00:00Z",
-      "lat": 34.8,
-      "lon": 38.99,
-      "place": "Syria",
-      "location_precision": "country-centroid",
-      "location_method": "headline-keyword",
-      "location_verified": false,
-      "collection_method": "Third-party news index; not direct UN RSS"
-    },
-    {
-      "title": "UNICEF warns against escalating violence in the Middle East - UN News",
-      "source": "UN News Middle East (news index)",
-      "description": "UNICEF warns against escalating violence in the Middle East UN News",
-      "category": "Humanitarian",
-      "region": "Middle East",
-      "regions": [
-        "Middle East"
-      ],
-      "kind": "news",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBZM3F2dXVNbWVxdnRnN0tDSGRCYmRwRVU5WjNqNVZJbUxlWVFxcjI0RzdCNUlQbW1YUFdtSUk1Rl9mMUpoamNWcDZJaG12OUNXSTF3a0VJOA?oc=5",
-      "published": "2024-08-08T07:00:00Z",
-      "collection_method": "Third-party news index; not direct UN RSS"
-    },
-    {
       "title": "Sign up for Global Dispatch: our global development email",
       "source": "The Guardian Global Development Analysis",
       "description": "Get a different world view with a roundup of the best news, features, opinion and photography, curated by our global development team Discover our top stories from around the world, uncovered by our correspondents across Africa, Asia, the Middle East and South and Central America. We bring you the voices and opinions of people living under extraordinary circumstances, expert analysis of key development and human rights issues, thought-provoking features and recommended reads, watches and listens",
@@ -9115,26 +9086,6 @@
       "location_verified": false
     },
     {
-      "title": "UAE expresses hopes for Middle East peace talks following ‘historic’ accord with Israel - UN News",
-      "source": "UN News Middle East (news index)",
-      "description": "UAE expresses hopes for Middle East peace talks following ‘historic’ accord with Israel UN News",
-      "category": "Humanitarian",
-      "region": "Middle East",
-      "regions": [
-        "Middle East"
-      ],
-      "kind": "news",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1EUkJBZjFFd3pfMTd5d1pySkhTT0VGcGNqaUs1MkN0Wm1FME1FbVlTUjZGeGZ2VHR5bTh4Tk5DLXJzdXgtTlZrRWVmSXpJYVA5ZlZoQTZ2QQ?oc=5",
-      "published": "2020-09-29T07:00:00Z",
-      "lat": 31.05,
-      "lon": 34.85,
-      "place": "Israel",
-      "location_precision": "country-centroid",
-      "location_method": "headline-keyword",
-      "location_verified": false,
-      "collection_method": "Third-party news index; not direct UN RSS"
-    },
-    {
       "title": "A Mezze: Dodging a Bullet",
       "source": "CSIS Babel",
       "description": "Young people across the Arab World are resorting to extreme measures—like cutting off limbs, or faking being kidnapped—to avoid mandatory military service.",
@@ -9147,60 +9098,6 @@
       "audio_url": "https://traffic.megaphone.fm/CSIS4773348104.mp3",
       "url": "https://www.csis.org/podcasts/babel",
       "published": "2019-12-10T20:27:00Z"
-    },
-    {
-      "title": "'The time to act is now;' end children's suffering in Iraq and across the Middle East – UNICEF - UN News",
-      "source": "UN News Middle East (news index)",
-      "description": "'The time to act is now;' end children's suffering in Iraq and across the Middle East – UNICEF UN News",
-      "category": "Humanitarian",
-      "region": "Middle East",
-      "regions": [
-        "Middle East"
-      ],
-      "kind": "news",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1CV21iUTBWSHBEcF85M3VsQ2RvM2ZONWEzY3RSTVRUUGxWa29wTEptTzhleFRmOHloTjVxdlJhNnNYdTBLVXFZcWtNa1dWcDdUX2pRbVdR?oc=5",
-      "published": "2017-07-22T07:00:00Z",
-      "lat": 33.22,
-      "lon": 43.68,
-      "place": "Iraq",
-      "location_precision": "country-centroid",
-      "location_method": "headline-keyword",
-      "location_verified": false,
-      "collection_method": "Third-party news index; not direct UN RSS"
-    },
-    {
-      "title": "FEATURE: At UN film screening, animal heist fable serves as poignant metaphor for Middle East relations - UN News",
-      "source": "UN News Middle East (news index)",
-      "description": "FEATURE: At UN film screening, animal heist fable serves as poignant metaphor for Middle East relations UN News",
-      "category": "Humanitarian",
-      "region": "Middle East",
-      "regions": [
-        "Middle East"
-      ],
-      "kind": "news",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1Ld2tsVC1kTW5xWWs4QkFRN3BsMjFyajQ3TDdWcUZaaC1RVk1iSExTNzV0UGw2ZGNneWZKWS1BM282MVdFemduRmREdUxySm1iSUUzQXh3?oc=5",
-      "published": "2016-04-13T07:00:00Z",
-      "collection_method": "Third-party news index; not direct UN RSS"
-    },
-    {
-      "title": "UN Chief discusses situation in Syria and Middle East with Iranian leader - UN News",
-      "source": "UN News Middle East (news index)",
-      "description": "UN Chief discusses situation in Syria and Middle East with Iranian leader UN News",
-      "category": "Humanitarian",
-      "region": "Middle East",
-      "regions": [
-        "Middle East"
-      ],
-      "kind": "news",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0zSk0wWHI0enl3ZF8tSDV3U1N2MnhlVlB4WW9vWlBmRHEtN0FRck9pYlpvLTBTX0tLSE9odDd2UXg0NFZQbFNYV2hqTnllQVBTeXJsWHZn?oc=5",
-      "published": "2012-09-23T07:00:00Z",
-      "lat": 34.8,
-      "lon": 38.99,
-      "place": "Syria",
-      "location_precision": "country-centroid",
-      "location_method": "headline-keyword",
-      "location_verified": false,
-      "collection_method": "Third-party news index; not direct UN RSS"
     }
   ],
   "errors": [],
@@ -9210,7 +9107,7 @@
   "classification_method": "keyword-heuristic",
   "location_method": "headline-or-lead-reference",
   "content_counts": {
-    "news": 390,
+    "news": 384,
     "podcast": 192,
     "research": 16
   },
@@ -9246,11 +9143,6 @@
       "episodes": 35
     }
   ],
-  "warnings": [
-    {
-      "source": "UN News Middle East",
-      "message": "Direct UN RSS unavailable; 35 attributed headlines collected from a third-party news index, not publisher RSS."
-    }
-  ],
+  "warnings": [],
   "feed_health": "See errors for failed source names"
 }
